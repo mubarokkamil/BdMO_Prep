@@ -1,0 +1,674 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Triangles – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a class="active" href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="angles.html">❮ Previous</a><a class="nav-btn" href="quadrilaterals-polygons.html">Next ❯</a></div>
+<h1>Triangles <span class="h-bn">ত্রিভুজ</span></h1>
+<p class="lead">Lengths and areas in triangles: Pythagoras, similarity, area ratios, medians and special triangles.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>Pythagoras: a² + b² = c² in a right triangle</li><li>Similar triangles: corresponding sides are in proportion; areas in the square of that ratio</li><li>Triangles with the same height: area ratio = base ratio</li><li>Area = ½ ab sin C; Heron&#x27;s formula for three sides</li></ul></div>
+<div class="stats">
+  <div><b>28</b> questions</div>
+  <div><b>5</b> easy</div><div><b>15</b> medium</div><div><b>8</b> hard</div>
+  <div class="progress" data-sec="triangles"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2016">2016</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2020">2020</option><option value="2021">2021</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2016-026" data-level="1" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 4 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2016-026"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If all the triangles in the figure are right angled triangle and AB=AC=CD=DE=EF=2, what will be the value of BF?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">যদি পাশের চিত্রের সবগুলো ত্রিভুজ সমকোণী হয় এবং AB=AC=CD=DE=EF=2 হয়,তাহলে BF এর মান কত ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2016-026.png" alt="Original printed question 2016-026 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-100" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Faridpur Q4, Khulna Q4</span>
+    <label class="done"><input type="checkbox" data-id="2017-100"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Here, if AP=2; AQ=4;<br>PB=6; QC=12.<br>PQ=3, then BC=?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">এখানে,AP=2; AQ=4;<br>PB=6; QC=12.<br>PQ=3 হলে BC=?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2017-100.png" alt="Original printed question 2017-100 from BdMO 2017">
+  </details>
+</article><article class="q" id="2021-236" data-level="1" data-year="2021">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2021</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q2</span>
+    <label class="done"><input type="checkbox" data-id="2021-236"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In △ABC, D, E and F are the midpoints of BC, CA and AB respectively. BE and DF intersect at G. What is the area of AFGE if the area of △ABC is 512? (2 points)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">△ABC-এ D, E আর F হলো যথাক্রমে BC, CA আর AB-এর মধ্যবিন্দু। BE আর DF G বিন্দুতে ছেদ করে। তাহলে AFGE-এর ক্ষেত্রফল কত যদি △ABC-এর ক্ষেত্রফল 512 হয়? (2 পয়েন্ট)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2021-236.png" alt="Original printed question 2021-236 from BdMO 2021">
+  </details>
+</article><article class="q" id="2024-354" data-level="1" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q1, Feni Q1, Rajshahi Q1</span>
+    <label class="done"><input type="checkbox" data-id="2024-354"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If AB = 3, BC = √3 and ∠ACD = 120°, then find the value of AC² .</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">AB = 3, BC = √3 এবং ∠ACD = 120° হলে, AC² এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-354.png" alt="Original printed question 2024-354 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-502" data-level="1" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh &amp; Barishal Q4</span>
+    <label class="done"><input type="checkbox" data-id="2026-502"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The height of A above BC is 5/3 times the height of D. If (Area of ABDC)/(Area of BDC) = b/a , where a and b are coprime. Then find the value of (2b + a).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">BC এর উপর A বিন্দুর উচ্চতা D বিন্দুর উচ্চতার 5/3 গুন। যদি (ABDC এর ক্ষেত্রফল)/(BDC এর ক্ষেত্রফল) = b/a হয়, যেখানে a, b পরস্পর সহমৌলিক।<br>তবে (2b + a) এর মান বের কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2026-502.png" alt="Original printed question 2026-502 from BdMO 2026">
+  </details>
+</article><article class="q" id="2016-004" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 1 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2016-004"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In triangle ΔPQR, ∠R = 90° and QR = 21. T is a point on the side PR such that RT = 47. S and Q are situated in opposite regions with respect to PR in such a way so that ∠PST = 90°. If PS = 20, ST = 15, find the length of QS.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ΔPQR এ ∠R = 90° এবং QR = 21। PR বাহুর ওপর T এমন একটি বিন্দু যেন RT = 47। PR এর যেপাশে Q আছে তার বিপরীত পাশে S এমন একটি বিন্দু যেন ∠PST = 90°। PS = 20, ST = 15। QS এর দৈর্ঘ্য কত ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-004.png" alt="Original printed question 2016-004 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-013" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2016-013"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the triangle ABC the length of the three sides are respectively 9, 8 and 14. If a line DE is drawn parallel to the side of length 14 units such that triangle ADE = quadrilateral BCDE. DE = a√bcan be written. What will be the value of a+bfor the minimum value of b?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ABC ত্রিভুজের তিন বাহুর দৈর্ঘ্য যথাক্রমে 9, 8, 14 একক। 14 একক দৈর্ঘ্যের বাহুর সমান্তরাল একটি রেখা DE টানা হলো, যেনো ত্রিভুজ ADE =চতুর্ভুজ BCDE হয়। DE = a√b আকারে লিখা যায়। bএর সর্বনিম্ন মানের জন্য a+b এর মান কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2016-013.png" alt="Original printed question 2016-013 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-035" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 5 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2016-035"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">ΔABC has sides AB = 5, BC = 3, CA = 4. Keeping the point B fixed, if the triangle is rotated and space occupied of area aπ , then a= ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ΔABCএর বাহু AB =13, BC = 12, CA = 5। Bবিন্দুকে স্থির রেখে ত্রিভুজকে ঘুরালে তা যে জায়গা দখল করবে তার ক্ষেত্রফল aπ হলে a কত ?</p></div>
+    <div class="note"><b>Note:</b> The Bangla and English versions of this question give different side lengths.</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-035.png" alt="Original printed question 2016-035 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-047" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q2, Mymensingh Q2</span>
+    <label class="done"><input type="checkbox" data-id="2017-047"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">D is a point inside ΔABC such that ∠DAC = ∠DBC. From D two perpendicular lines are drawn on AC, BC which intersect AC, BC in P, Q points respectively. OP=2017 unit and O is the midpoint of AB. Then, OQ=?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ΔABC এর অভ্যন্তরে D এমন একটি বিন্দু যেন ∠DAC = ∠DBC। D থেকে AC, BC এর ওপর দুটি লম্ব টানা হল যারা AC, BC কে যথাক্রমে P, Q বিন্দুতে ছেদ করে। O, AB এর মধ্যবিন্দু এবং OP = 2017 একক। OQ =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-047.png" alt="Original printed question 2017-047 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-057" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q2</span>
+    <label class="done"><input type="checkbox" data-id="2017-057"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A Fibonacci printer is built that always prints equilateral triangle having area of a Fibonacci number. But for some problem in the printer it can’t print the equilateral triangle instead prints an “isosceles” triangle having the area of the next Fibonacci number but the same height as the equilateral triangle it supposed to print. For example, if it is given to print 3 square centimeter equilateral triangle, it prints 5 square centimeter isosceles triangle of the same height.<br>If 5 square centimeter equilateral triangle in given as input what is the length of the base of the output triangle?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি ফিবোনাক্কি প্রিন্টার বানানো হয়েছে যেখানে এমন সব সমবাহু ত্রিভুজ প্রিন্ট করা হয় যাদের ক্ষেত্রফল একেকটি ফিবোনাক্কি সংখ্যা। কিন্তু প্রিন্টারে গোলমাল দেখা দেয়ায় এতে যে ফিবোনাক্কি সংখ্যার ক্ষেত্রফল বিশিষ্ট সমবাহু ত্রিভুজ করতে দেয়া হয়, সে তার পরবর্তী ফিবোনাক্কি সংখ্যার “সমদ্বিবাহু” ত্রিভুজ প্রিন্ট করে ফেলে, কিন্তু ত্রিভুজ দুইটির উচ্চতা আবার একই থাকে। যেমনঃ 3 বর্গসেমি ক্ষেত্রফলের সমবাহু ত্রিভুজ প্রিন্ট করতে দিলে 5 বর্গ সেমি ক্ষেত্রফলের সমদ্বিবাহু ত্রিভুজ প্রিন্ট আউট পাওয়া যায়।<br>5 বর্গ সেমি একটি সমবাহু ত্রিভুজ ইনপুট দিলে আউটপুট হিসেবে পাওয়া ত্রিভুজটির ভূমির দৈর্ঘ্য কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-057.png" alt="Original printed question 2017-057 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-143" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 1 Q9</span>
+    <label class="done"><input type="checkbox" data-id="2018-143"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">AB = BC = CA<br>∠ABE = ∠ADB = ∠DFE = π/2, DF = √3<br>What is the length of the radius of the incircle of ΔABC ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">AB = BC = CA<br>∠ABE = ∠ADB = ∠DFE = π/2, DF = 1<br>ΔABC এর অন্তঃবৃত্তের ব্যাসার্ধ কত ?</p></div>
+    <div class="note"><b>Note:</b> The Bangla version gives DF = 1; the English version gives DF = √3.</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2018-143.png" alt="Original printed question 2018-143 from BdMO 2018">
+  </details>
+</article><article class="q" id="2018-162" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2018-162"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">ΔBPL is an acute angle triangle. M and N are on BP so that BM=MN=NP. X and Y are on PL so that PX=XY=YL. S and T are on LB so that LS=ST=TB. If the area of the triangle ΔMSX is 2018. What is the area of the triangle ΔBPL ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ΔBPL একটি সূক্ষ্মকোণী ত্রিভুজ। BP এর উপর দুইটি বিন্দু M ও N যেন BM=MN=NP, BP এর উপর X ও Y দুইটি বিন্দু যেন PX=XY=YL, LB এর উপর S ও T দুইটি বিন্দু যেন LS=ST=TB, যদি ΔMSX এর ক্ষেত্রফল 2018 হয় তবে ΔBPL এর ক্ষেত্রফল কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-162.png" alt="Original printed question 2018-162 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-227" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q9</span>
+    <label class="done"><input type="checkbox" data-id="2019-227"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Sakal Da has a math club which consists of 5 right angled triangular shaped rooms (shown as in the figure). He wants to separate the rooms with walls. Every room has same shape. Shortest side of every room is 1m. He has to make a wall of length a + b√c to complete the whole separation, then find a + b + c = ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সকাল দার গণিত ক্লাবের পাঁচটি ঘর সমকোণী ত্রিভুজ আকৃতির (পাশের চিত্রে)। তিনি ঘর পাঁচটিকে আলাদা করার জন্য কত মিটার দেয়াল দিতে হবে সেটি জানতে চান। প্রতিটি ঘর একই মাপের ঘরের সবচেয়ে ছোট বাহুর দৈর্ঘ্য 1m। তাকে মোট যতটুকু দেয়াল দিতে হবে, সেটির দৈর্ঘ্য a + b√c হলে, a + b + c = ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2019-227.png" alt="Original printed question 2019-227 from BdMO 2019">
+  </details>
+</article><article class="q" id="2020-442" data-level="2" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q1</span>
+    <label class="done"><input type="checkbox" data-id="2020-442"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In a triangle ABC, AB=30, BC=50 and AC=60. length of CF = k × length of BE. Find k?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ABC একটি ত্রিভুজে AB=30, BC=50 এবং AC=60 . CF এর দৈর্ঘ্য= k × BE এর দৈর্ঘ্য। k এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2020-442.png" alt="Original printed question 2020-442 from BdMO 2020">
+  </details>
+</article><article class="q" id="2020-455" data-level="2" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q14</span>
+    <label class="done"><input type="checkbox" data-id="2020-455"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the greatest possible perimeter of a right-angled triangle with two sides of integer lengths and the other side has length 12?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">যদি সমকোণী ত্রিভুজের একটি বাহুর দৈর্ঘ্য 12 এবং অপর দুই বাহুর দৈর্ঘ্য পূর্ণসাংখ্যিক হয় তাহলে সমকোণী ত্রিভুজের পরিসীমা সর্বোচ্চ কত হতে পারে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-455.png" alt="Original printed question 2020-455 from BdMO 2020">
+  </details>
+</article><article class="q" id="2022-247" data-level="2" data-year="2022">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2022</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q5</span>
+    <label class="done"><input type="checkbox" data-id="2022-247"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In △ABC, AD is perpendicular to the bisector of ∠ABC. The line drawn through D and parallel to the side BC intersects the side AC at E. If the length of AC is 12 cm, what is the length of AE (in cm)?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">△ABC ত্রিভুজে AD, ∠ABC এর অন্তর্দ্বিখণ্ডকের সাথে লম্ব। D বিন্দু দিয়ে BC বাহুর সমান্তরাল করে অঙ্কিত রেখা AC বাহুকে E বিন্দুতে ছেদ করে। যদি AC এর দৈর্ঘ্য 12 সেমি হয়, তাহলে AE এর দৈর্ঘ্য (সেমিতে) কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2022-247.png" alt="Original printed question 2022-247 from BdMO 2022">
+  </details>
+</article><article class="q" id="2023-257" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 1 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2023-257"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the figure, AB||EF||CD, ΔBEC is an equilateral triangle, EF, CM and BN are the three medians of the triangle. If the area of, ΔBEC is 3√3 ,then AM + ND =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে AB||EF||CD, ΔBEC একটি সমবাহু ত্রিভুজ। EF, CM এবং BN হল ত্রিভুজের তিনটি মধ্যমা। যদি, ΔBEC এর ক্ষেত্রফল 3√3 হয়, তাহলে AM + ND =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-257.png" alt="Original printed question 2023-257 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-341" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q18</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 17 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2023-341"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the figure, ΔABC is a triangle with right angle at C. BD = BC, AE = AC, EF ⊥ BC and DG ⊥ AC. DG = 11 and EF = 12. Find the length of DE.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে ΔABC এ C সমকোণ। BD = BC, AE = AC, EF ⊥ BC এবং DG ⊥ AC। DG = 11 এবং EF = 12। DE এর দৈর্ঘ্য নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-341.png" alt="Original printed question 2023-341 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-407" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q19</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Jashore Q6, Narsingdi Q6</span>
+    <label class="done"><input type="checkbox" data-id="2024-407"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The perpendicular bisector of BC intersects AC at point D. Bisector of ∠ABC is BD. If AD = 9 and CD = 7, then the area of ΔABD can be written as a√b. Find the value of a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">BC এর লম্ব সমদ্বিখন্ডক AC কে D বিন্দুতে ছেদ করেছে। BD হলো ∠ABC এর সমদ্বিখন্ডক। যদি AD = 9 এবং CD = 7 হয়, তাহলে ΔABD এর ক্ষেত্রফলকে a√b আকারে লেখা যায়। a + b এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-407.png" alt="Original printed question 2024-407 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-415" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q20</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q6, Rangpur Q6</span>
+    <label class="done"><input type="checkbox" data-id="2024-415"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The lengths of three sides of triangle ABC are given AB=10, BC=20, CA=15. Incenter of the triangle is K. Two points D, E are taken on AB and BC respectively such that AC||DE and DE passes through the point K. What is the perimeter of BDE?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ABC ত্রিভুজের তিন বাহুর দৈর্ঘ্য দেয়া আছে: AB=10, BC=20, CA=15। ত্রিভুজটির অন্তঃকেন্দ্র K। D, E বিন্দু দুটি যথাক্রমে AB ও BC এর ওপর এমনভাবে নেয়া হলো যেন AC||DE হয় এবং DE, K বিন্দু দিয়ে অতিক্রম করে। BDE এর পরিসীমা কতো?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-415.png" alt="Original printed question 2024-415 from BdMO 2024">
+  </details>
+</article><article class="q" id="2016-007" data-level="3" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q21</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 1 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2016-007"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In triangle ΔABC , ∠B = 90° and every side has positive integer valued length. ΔDEF is inside of ΔABC in such a way so that AB ∥ DE, BC ∥ EF, AC ∥ DF and the distance between the parallel sides of the triangles are always 2. How many triangles ΔABC can be formed so that the area of ΔABC is 9 times of ΔDEF ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ΔABC এ ∠B = 90° এবং প্রতিটি বাহুর দৈর্ঘ্য ধনাত্মক পূর্ণসংখ্যা। ΔABC এর অভ্যন্তরে ΔDEF এমনভাবে অবস্থান করে যেন AB ∥ DE, BC ∥ EF, AC ∥ DF এবং ত্রিভুজ দুটির পরস্পর সমান্তরাল বাহুদ্বয়ের মধ্যবর্তী দূরত্ব সবক্ষেত্রে 2। এমন কতটি ΔABC সম্ভব যার ক্ষেত্রফল ΔDEF এর ক্ষেত্রফলের 9 গুণ হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-007.png" alt="Original printed question 2016-007 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-029" data-level="3" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q22</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 4 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2016-029"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In triangle ABC, angle A=50°, angle C=65°. Point F is on AC such that, BF is perpendicular to AC. D is a point on BF (extended) such that AD=AB. E is a point CD such that, AE is perpendicular to CD. If BC=14, what is the length of EF?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ত্রিভুজ ABC এ, কোণ A=50°, কোণ C=65°। F বিন্দু AC এর উপর এমন ভাবে অবস্থিত যাতে BF, AC এর উপর লম্ব হয়। D, BF(বর্ধিত) এর উপর এমন একটি বিন্দু যাতে AD=AB হয় । E, CD এর উপর এমন একটি বিন্দু যাতে AE, CDএর উপর লম্ব হয় । যদি BC=14 হয়, তাহলে EFএর দৈর্ঘ্য কত ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2016-029.png" alt="Original printed question 2016-029 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-069" data-level="3" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q23</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q4, Cumilla Q4</span>
+    <label class="done"><input type="checkbox" data-id="2017-069"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Say in ΔABC, D, E, F are three points on BC, CA, AB respectively, such that AE: EC = 1: 3, DC: DB = 2: 1 , BF: FA = 3: 2.<br>What is the area of ΔHIG?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ΔABC এ D, E, F বিন্দু তিনটি যথাক্রমে BC, CA, AB বাহুর উপর এমনভাবে অবস্থিত যেন AE: EC = 1: 3, DC: DB = 2: 1 , BF: FA = 3: 2. ।তাহলে ΔHIG এর ক্ষেত্রফল কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2017-069.png" alt="Original printed question 2017-069 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-183" data-level="3" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q24</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 5 Q9</span>
+    <label class="done"><input type="checkbox" data-id="2018-183"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In ΔABC, ∠ABC = 90°, D is the midpoint of line BC. Point P is on AD line. PM &amp; PN are respectively perpendicular on AB &amp; AC. PM = 2PN, AB = 5, BC = a√b, where a, b are positive integers. a-b=?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ΔABC এ ∠ABC = 90°, D বিন্দু BC বাহুর মধ্যবিন্দু । P বিন্দু AD এর উপর অবস্থিত এবং PM ও PN যথাক্রমে AB ও AC এর উপর লম্ব। PM = 2PN, AB = 6, BC = a√b, যেখানে a, b ধনাত্মক পূর্ণসংখ্যা । a-b=?</p></div>
+    <div class="note"><b>Note:</b> The Bangla version gives AB = 6; the English version gives AB = 5.</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-183.png" alt="Original printed question 2018-183 from BdMO 2018">
+  </details>
+</article><article class="q" id="2024-373" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q25</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q4, Faridpur Q4</span>
+    <label class="done"><input type="checkbox" data-id="2024-373"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">ΔACE is a Right-angled triangle and PQRS is a square. AB = 40/3, BC = 10, BR = ER and ∠BEC = 45°. Perpendicular distance of AC from E and F are the same. If SR∥AC, then find is the area of the square?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ΔACE একটি সমকোণী ত্রিভুজ এবং PQRS একটি বর্গ। AB = 40/3, BC = 10, BR = ER এবং ∠BEC = 45°। E ও F থেকে AC এর লম্ব দূরত্ব সমান। SR∥AC হলে, বর্গটির ক্ষেত্রফল নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-373.png" alt="Original printed question 2024-373 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-389" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q26</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q4</span>
+    <label class="done"><input type="checkbox" data-id="2024-389"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">ΔABC and ΔBDE are two equilateral triangles. The extension of CE and the normal at D intersects at point F. If AD = DF, then the value of tan²(∠BFD) can be written as a/√b. Find the value of a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ΔABC ও ΔBDE দুইটি সমবাহু ত্রিভুজ। CE এর বর্ধিতাংশ ও D বিন্দুতে অঙ্কিত লম্ব পরস্পরকে F বিন্দুতে ছেদ করে। যদি AD = DF হয়, তাহলে tan²(∠BFD) এর মান কে a/√b আকারে লেখা যায়। a + b এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-389.png" alt="Original printed question 2024-389 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-498" data-level="3" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q27</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia, Rajshahi &amp; Rangpur Q8</span>
+    <label class="done"><input type="checkbox" data-id="2026-498"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">△ABC is an isosceles triangle with AB = AC = 10 and BC = 12. Points D and P lie on AC and BD respectively such that ∠ABD = ∠BCP and ∠APC = 90°. The length of BD can be expressed in the form a√b/c (where a and c are coprime and b is square-free).<br>Find the value of (a + b − c).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ΔABC একটি সমদ্বিবাহু ত্রিভুজ যার AB = AC = 10 এবং BC = 12। D , AC এর উপর এবং P , BD এর উপর এমন দুইটি বিন্দু যেন ∠ABD = ∠BCP এবং ∠APC = 90° হয়। BD এর মানকে a√b/c আকারে লেখা যায় (যেখানে a ও c পরস্পর সহমৌলিক এবং b বর্গমুক্ত) ।<br>(a + b − c) এর মান বের করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2026-498.png" alt="Original printed question 2026-498 from BdMO 2026">
+  </details>
+</article><article class="q" id="2026-498b" data-level="3" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q28</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q5</span>
+    <label class="done"><input type="checkbox" data-id="2026-498b"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">△ABC is an isosceles triangle with AB = AC = 10 and BC = 12. Points D and P lie on AC and BD respectively such that ∠ABD = ∠BCP and ∠APC = 90°. The length of BD can be expressed in the form a√b/c (where a and c are coprime and b is square-free). Find the value of a³ + b³ + c³.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">△ABC একটি সমদ্বিবাহু ত্রিভুজ যার AB = AC = 10 এবং BC = 12। D, AC এর উপর এবং P, BD এর উপর এমন দুইটি বিন্দু যেন ∠ABD = ∠BCP এবং ∠APC = 90° হয়। BD এর মানকে a√b/c আকারে লেখা যায় (যেখানে a ও c পরস্পর সহমৌলিক এবং b বর্গমুক্ত)। a³ + b³ + c³ এর মান বের করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2026-498b.png" alt="Original printed question 2026-498b from BdMO 2026">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="angles.html">❮ Previous</a><a class="nav-btn" href="quadrilaterals-polygons.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

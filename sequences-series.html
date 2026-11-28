@@ -1,0 +1,758 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sequences &amp; Series – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a class="active" href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="probability.html">❮ Previous</a><a class="nav-btn" href="equations-identities.html">Next ❯</a></div>
+<h1>Sequences &amp; Series <span class="h-bn">অনুক্রম ও ধারা</span></h1>
+<p class="lead">Arithmetic and geometric progressions, telescoping sums, recursions and number patterns.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>AP sum = (number of terms) × (first + last) ÷ 2</li><li>GP sum = a(1 − rⁿ)/(1 − r); infinite: a/(1 − r) when |r| &lt; 1</li><li>Telescoping: 1/(k(k+1)) = 1/k − 1/(k+1)</li><li>Compute the first few terms — many recursions are periodic</li></ul></div>
+<div class="stats">
+  <div><b>32</b> questions</div>
+  <div><b>15</b> easy</div><div><b>13</b> medium</div><div><b>4</b> hard</div>
+  <div class="progress" data-sec="sequences-series"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2016">2016</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2020">2020</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2017-061" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q6</span>
+    <label class="done"><input type="checkbox" data-id="2017-061"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(n) = f(n − 1) + f(n + 1)<br>f(1) = 4<br>f(2) = 3<br>f(2017) =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(n) = f(n − 1) + f(n + 1)<br>f(1) = 4<br>f(2) = 3<br>f(2017) =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-061.png" alt="Original printed question 2017-061 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-092" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Cox&#x27;s Bazar Q6, Feni Q6</span>
+    <label class="done"><input type="checkbox" data-id="2017-092"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">1,9,24,46,75.... What is the next term of the series ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1,9,24,46,75.... এ ধারাটির পরবর্তী পদটি কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-092.png" alt="Original printed question 2017-092 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-129" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Rajshahi Q3, Rangpur Q3</span>
+    <label class="done"><input type="checkbox" data-id="2017-129"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">2, 5, 10, 17, 26, 37 ... ... ... . What is the 100th term of this sequence?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">2, 5, 10, 17, 26, 37 ... ... ...ধারাটির 100 তম পদ কত হবে ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-129.png" alt="Original printed question 2017-129 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-137" data-level="1" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 1 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2018-137"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Sumi made a three step stair using 18 toothpicks. How many toothpicks are needed for making a 5 step stair like this?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সুমি 18 টি টুথপিক দিয়ে চিত্রের ন্যায় তিন ধাপ বিশিষ্ট একটি সিঁড়ি বানায়। এরকম 6 ধাপের সিঁড়ি করতে মোট কয়টি টুথপিক লাগবে?</p></div>
+    <div class="note"><b>Note:</b> The Bangla version asks for a 6-step stair; the English version asks for a 5-step stair.</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2018-137.png" alt="Original printed question 2018-137 from BdMO 2018">
+  </details>
+</article><article class="q" id="2018-152" data-level="1" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2018-152"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">(−1)¹ × 1 + (−1)² × 2 + (−1)³ × 3 ... + (−1)¹⁹⁷¹ × 1971 =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">(−1)¹ × 1 + (−1)² × 2 + (−1)³ × 3 ... + (−1)¹⁹⁷¹ × 1971 =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-152.png" alt="Original printed question 2018-152 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-220" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q2</span>
+    <label class="done"><input type="checkbox" data-id="2019-220"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the difference between the sum of the first 2020 positive odd numbers and sum of the first 2019 positive event numbers? (1, 2, 3, 4, 5……)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">প্রথম 2020 টি ধনাত্মক বিজোড় সংখ্যার যোগফল ও প্রথম 2019 টি ধনাত্মক জোড় সংখ্যার যোগফলের মধ্যে পার্থক্য কত? (1, 2, 3, 4, 5…..)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-220.png" alt="Original printed question 2019-220 from BdMO 2019">
+  </details>
+</article><article class="q" id="2020-450" data-level="1" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q9</span>
+    <label class="done"><input type="checkbox" data-id="2020-450"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(n)=f(n-1)+2n-2 and f(1)=2 then what is the value of f(100)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(n)=f(n-1)+2n-2 এবং f(1)=2 হলে f(100) এর মান কত হবে</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-450.png" alt="Original printed question 2020-450 from BdMO 2020">
+  </details>
+</article><article class="q" id="2023-264" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 2 Q6, Paper 3 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2023-264"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">x/2 + x/6 + x/12 + x/20 + x/30 + ...... x/10100 = 1. If x is a fractional number, then find the numerator and denominator.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">x/2 + x/6 + x/12 + x/20 + x/30 + ...... x/10100 = 1 ধারাটিতে x এর মান একটি ভগ্নাংশ হলে এর লব এবং হর কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-264.png" alt="Original printed question 2023-264 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-305" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 10 Q7, Paper 11 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2023-305"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Find the sum of the numbers: 1² − 2² + 3² − 4² ... ... 2021² − 2022²</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সংখ্যাগুলির যোগফল নির্ণয় করো: 1² − 2² + 3² − 4² ... ... 2021² − 2022²</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-305.png" alt="Original printed question 2023-305 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-343" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 17 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2023-343"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">1/(1 + 1) + 1/(4 + 2) + 1/(9 + 3) + 1/(16 + 4) + · · · + 1/(2023² + 2023)<br>The above expression can be simplified as a/b where a and b are co-prime positive integers. Find a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1/(1 + 1) + 1/(4 + 2) + 1/(9 + 3) + 1/(16 + 4) + · · · + 1/(2023² + 2023)<br>উপরোক্ত রাশিটিকে সরলীকরণ করে a/b আকারে প্রকাশ করা যায় যেখানে a ও b সহমৌলিক। a + b=?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-343.png" alt="Original printed question 2023-343 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-370" data-level="1" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q1, Faridpur Q1</span>
+    <label class="done"><input type="checkbox" data-id="2024-370"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The sum of the first 3 terms of an arithmetic series is 6, where all the terms of the series are positive integers. What is the sum of the first 7 terms of this series?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি সমান্তর ধারার প্রথম 3 টি পদের যোগফল 6, যেখানে ধারাটির প্রতিটি পদই ধনাত্মক পূর্ণসংখ্যা। ধারাটির প্রথম 7 টি পদের যোগফল কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-370.png" alt="Original printed question 2024-370 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-383" data-level="1" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Cumilla Q6, Khulna Q6</span>
+    <label class="done"><input type="checkbox" data-id="2024-383"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(0) = 0 ; f(1) = 1 ;<br>f(n) = f(n − 1) − f(n − 2) ;<br>Find the value of f(0) + f(1) + f(2) + ⋯ + f(2024).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(0) = 0 ; f(1) = 1 ;<br>f(n) = f(n − 1) − f(n − 2) ;<br>f(0) + f(1) + f(2) + ⋯ + f(2024) এর মান বের কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-383.png" alt="Original printed question 2024-383 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-420" data-level="1" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh Q3</span>
+    <label class="done"><input type="checkbox" data-id="2024-420"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If a = 3 and r = 1/3, then<br>∏ᵢ₌₀⁶ (a × rⁱ) = cᵈ<br>Here if c is a prime number, then find the value of c − d.<br>As the notation ∑ represents summation, the notation ∏ represents product. For example: ∏ᵢ₌₁⁴ (2 × i) = 2 × 4 × 6 × 8</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">যদি a = 3 এবং r = 1/3 হয়, তাহলে<br>∏ᵢ₌₀⁶ (a × rⁱ) = cᵈ<br>এখানে c মৌলিক সংখ্যা হলে, c − d এর মান নির্ণয় করো।<br>∑ দ্বারা যেভাবে যোগফলকে বোঝায়, একইভাবে ∏ দ্বারা গুণফলকে বোঝায়। যেমন: ∏ᵢ₌₁⁴ (2 × i) = 2 × 4 × 6 × 8</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-420.png" alt="Original printed question 2024-420 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-436" data-level="1" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Sylhet Q3</span>
+    <label class="done"><input type="checkbox" data-id="2024-436"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A building has 7 floors from 1st , 2nd, 3rd, … … , 7th floor. The number of rooms per floor is 2ⁿ , where n is the floor number. It takes (2ⁿ − 1) number of flowers to decorate each room. How many flowers will be needed to decorate all of the rooms?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি বিল্ডিংয়ে 1st , 2nd, 3rd, … … , 7th পর্যন্ত 7 টি তলা আছে। প্রতি তলায় রুম সংখ্যা 2ⁿ টি, যেখানে, n = তলার সংখ্যা। প্রতিটি রুম সাজাতে (2ⁿ − 1) সংখ্যক ফুল লাগে। সবগুলো রুম সাজাতে মোট কয়টি ফুল লাগবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-436.png" alt="Original printed question 2024-436 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-467" data-level="1" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Khulna &amp; Sirajganj Q2</span>
+    <label class="done"><input type="checkbox" data-id="2026-467"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Find the sum of the following infinite series:<br>1/(1 × 2) + 1/(2 × 3) + 1/(3 × 4) + ...<br>Express the sum as a/b such that a and b are coprime. What is the value of a+b?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">নিচের অসীম ধারার যোগফল নির্ণয় করো:<br>1/(1 × 2) + 1/(2 × 3) + 1/(3 × 4) + ...<br>যোগফলকে a/b আকারে প্রকাশ কর যেন a এবং b সহমৌলিক হয়। a+b এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-467.png" alt="Original printed question 2026-467 from BdMO 2026">
+  </details>
+</article><article class="q" id="2016-043" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 6 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2016-043"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">50 natural numbers are written in such a way so that sum of any four consecutive numbers is 53. First number is 3, the 19th number is eight times of 13th number and 28th number is five times f 37th. Find the 42th number.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">পঞ্চাশটি ধনাত্মক পূর্ণসংখ্যাকে পাশাপাশি লেখা হলো যেখানে পাশাপাশি যেকোন চারটি সংখ্যার যোগফল 53 । প্রথম সংখ্যাটি 3, 19তম সংখ্যাটি 13তম সংখ্যার 8 গুণ এবং 28তম সংখ্যাটি 37তম সংখ্যার 5 গুণ হলে 42তম সংখ্যাটি কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-043.png" alt="Original printed question 2016-043 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-109" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q3, Moulvibazar Q4, Jashore Q3</span>
+    <label class="done"><input type="checkbox" data-id="2017-109"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Tusher and Nadim are playing a game. In the first turn, Tusher tells a positive integer. Then, Nadim multiplies that number by 4, subtracts 4 from it and tells the number. Then, Tusher multiplies the number told by Nadim by 4, subtracts 4 from it and tells that number to Nadim. In this way, the game goes on. What should be the least number told by Tusher in the first turn, so that, one of them ends up with 3644?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তুষার এবং নাদিম একটি গেম খেলছে যেখানে তুষার প্রথমে একটি ধনাত্মক পূর্ণসংখ্যা বলবে, এরপর নাদিম সংখ্যাটিকে 4 দিয়ে গুণ করবে এবং গুনফল থেকে 4 বিয়োগ করবে। আবার তুষার নাদিমের পাওয়া বিয়োগফলকে 4 দিয়ে গুণ করবে এবং গুনফল থেকে 4 বিয়োগ করে বিয়োগফল নাদিমকে বলবে। এভাবে খেলা চলতে থাকলে প্রথমে তুষারের বলা কোন সংখ্যা থেকে খেলা শেষে 3644 পাওয়া যাবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-109.png" alt="Original printed question 2017-109 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-148" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q18</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2018-148"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A ball proceeds 10 meter before touching ground two times one after another and if it touches ground it lifts half of the previous height. If the ball was at 1024 meter height at first, what distance will it run before it enters into a basket of 2 meters height?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি বল একবার পরপর দুইবার মাটি স্পর্শ করার আগে 10 মিটার করে আগায় এবং প্রতিবার মাটি স্পর্শ করলে আগের উচ্চতার অর্ধেক উঠে । শুরুতে বলটি 1024 মিটার উচ্চতায় থাকলে তাকে ছেড়ে দিলে 2 মিটার উচ্চতার কোন বাস্কেট এ ঢুকার আগে সেটি কত দূরত্ব অতিক্রম করবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-148.png" alt="Original printed question 2018-148 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-195" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q19</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q1, Sylhet Q1</span>
+    <label class="done"><input type="checkbox" data-id="2019-195"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A bacteria can make its 2 copies in every minute. In this way it makes its new copies. If a bacteria is kept in a box the number of bacteria increases to 3 after 1 second. How many seconds are needed to fill up the box with at least 1000 bacteria. Answer in integer.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি ব্যাক্টেরিয়া প্রতি সেকেন্ডে নিজের 2টি কপি তৈরী করে। এভাবে ব্যাক্টেরিয়া প্রতি সেকেন্ডে নিজের নতুন কপি তৈরী করতে থাকে।একটি বাক্সে একটি ব্যাকটেরিয়া রেখে দেওয়া হলে 1 সেকেন্ড পরে বাক্সে 3টি ব্যাক্টেরিয়া হয়ে যায়। ব্যাক্টেরিয়ার সংখ্যা 1000 হতে কমপক্ষে পূর্ণ সংখ্যায় কয় সেকেন্ড লাগবে ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-195.png" alt="Original printed question 2019-195 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-212" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q20</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q7, Rajshahi Q7, Rangpur Q7</span>
+    <label class="done"><input type="checkbox" data-id="2019-212"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(1) = 2<br>f(2) = 5<br>f(3) = 10<br>f(x) − f(x − 3) = 2[f(x − 1) − f(x − 2)] where x &gt; 3<br>f(2019) =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(1) = 2<br>f(2) = 5<br>f(3) = 10<br>f(x) − f(x − 3) = 2[f(x − 1) − f(x − 2)] where x &gt; 3<br>f(2019) =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-212.png" alt="Original printed question 2019-212 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-224" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q21</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q6</span>
+    <label class="done"><input type="checkbox" data-id="2019-224"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(x) = log₁₀ x + log₁₀ x² + log₁₀ x³ + log₁₀ x⁴ +…….+ log₁₀ xⁿ<br>f(100)= 56, then what will be the value of n?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(x) = log₁₀ x + log₁₀ x² + log₁₀ x³ + log₁₀ x⁴ +…….+ log₁₀ xⁿ<br>f(100) = 56, হলে n এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-224.png" alt="Original printed question 2019-224 from BdMO 2019">
+  </details>
+</article><article class="q" id="2023-283" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q22</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 7 Q1</span>
+    <label class="done"><input type="checkbox" data-id="2023-283"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Pratyya and Sakal are visiting a chocolate factory. The factory is producing numerous chocolates of various types. At some stage, they thought of playing a game. The game is like this: At first, Pratyya will give 1 candy to Sakal. Then Sakal will give 3 candies to Pratyya. Then again, Pratyya will give 5 candies to Sakal and Sakal will give 7 candies to Pratyya and this will go on until someone gives 2023 candies. At the end, how much candies will Pratyya have except the one he gave to Sakal?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">প্রত্যয় ও সকাল একটি চকলেটের কারখানায় গিয়েছে। সেখানে অনেক রকমের অসংখ্য চকলেট তৈরি হচ্ছে। ঘোরার এক পর্যায়ে তারা একটি খেলার কথা চিন্তা করলো। খেলাটি এরকম, প্রত্যয় প্রথমে সকালকে 1টি ক্যান্ডি দেবে। পরবর্তীতে সকাল প্রত্যয়কে 3 টি ক্যান্ডি দেবে। পরবর্তীতে প্রত্যয় সকালকে 5 টি ক্যান্ডি দেবে, আবার সকাল প্রত্যয়কে 7 টি ক্যান্ডি দেবে এবং এভাবে চলতে থাকবে এবং যখন 2023 টি ক্যান্ডি কেউ দেবে, তখন খেলা শেষ হয়ে যাবে। সকালকে দেয়া ক্যান্ডি বাদে শেষপর্যন্ত প্রত্যয়ের কাছে মোট কতটি ক্যান্ডি থাকবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-283.png" alt="Original printed question 2023-283 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-316" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q23</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 14 Q2, Paper 15 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2023-316"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Consider the function: f(x) = (1/2023)ˣ − (1/2023)ˣ⁺¹<br>f(0) + f(1) + f(2) + ⋯ + f(1510) can be expressed in the form 1 − 1/aᵇ. Find the value of a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ফাংশনটি লক্ষ্য করো: f(x) = (1/2023)ˣ − (1/2023)ˣ⁺¹<br>f(0) + f(1) + f(2) + ⋯ + f(1510) কে 1 − 1/aᵇ আকারে প্রকাশ করা যায়। a + b এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-316.png" alt="Original printed question 2023-316 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-356" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q24</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q3, Feni Q3, Rajshahi Q3</span>
+    <label class="done"><input type="checkbox" data-id="2024-356"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Niloy drew a pattern similar to that shown in the figure, the horizontal distance between the points M and N is ‘a’ and the vertical distance between the points M and N is ‘b’. This pattern is drawn from 1 to 2028 and the value of a, b is extracted. Find the value of b/a in the latter case.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">নিলয় চিত্রের মতো প্যাটার্ন আঁকলে M বিন্দু এবং N বিন্দুর মাঝে পাশাপাশি দূরত্ব a এবং উপরে নিচে দূরত্ব b পায়। এই প্যাটার্নে 1 থেকে 2028 পর্যন্ত আঁকা হলো এবং a, b এর মান বের করা হলো। পরবর্তী ক্ষেত্রে b/a এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-356.png" alt="Original printed question 2024-356 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-377" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q25</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q8, Faridpur Q8</span>
+    <label class="done"><input type="checkbox" data-id="2024-377"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If f(n) = 3 × f(n + 1) − 2 × f(n − 1), f(0) = 0 and f(1) = 1 , then find the value of 2 × f(2023) + 3 × f(2024).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(n) = 3 × f(n + 1) − 2 × f(n − 1), f(0) = 0 ও f(1) = 1 হলে, 2 × f(2023) + 3 × f(2024) এর মান নির্ণয় কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-377.png" alt="Original printed question 2024-377 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-380" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q26</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Cumilla Q3, Khulna Q3</span>
+    <label class="done"><input type="checkbox" data-id="2024-380"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">1 + 1/2 + 1/4 + 1/8 + 1/16 + ⋯ the series is a geometric series. If the sum from the 81th term to the 100th term can be expressed by (2ˣ−1)/2ʸ, then find the positive difference between x and y.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1 + 1/2 + 1/4 + 1/8 + 1/16 + ⋯ ধারাটি একটি গুণোত্তর ধারা। ধারাটির 81 তম পদ থেকে শুরু করে 100 তম পদের যোগফলকে যদি (2ˣ−1)/2ʸ আকারে লিখা যায়, তবে x ও y এর ধনাত্মক পার্থক্য কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-380.png" alt="Original printed question 2024-380 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-399" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q27</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q6, Gazipur Q6</span>
+    <label class="done"><input type="checkbox" data-id="2024-399"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">F(x + 1) = 1/(F(x)−1) ; F(1) = 0 ;<br>∏ᵢ₌₂¹⁹ F(i) = a/b<br>If a and b are coprime, then find the value of a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">F(x + 1) = 1/(F(x)−1) ; F(1) = 0 ;<br>∏ᵢ₌₂¹⁹ F(i) = a/b<br>যদি a এবং b পরস্পর সহমৌলিক হয়, তাহলে a + b এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-399.png" alt="Original printed question 2024-399 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-403" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q28</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Jashore Q2, Narsingdi Q2</span>
+    <label class="done"><input type="checkbox" data-id="2024-403"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If f(x) = 256^(2^−(x+1)) then, find the value of ∏ᵢ₌₁^∞ f(i)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">যদি f(x) = 256^(2^−(x+1)) হয়, তাহলে ∏ᵢ₌₁^∞ f(i) এর মান নির্ণয় কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-403.png" alt="Original printed question 2024-403 from BdMO 2024">
+  </details>
+</article><article class="q" id="2023-314" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q29</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 12 Q8, Paper 13 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2023-314"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A = {a₁, a₂, a₃, ⋯ , a₇}<br>A₁ = {a₁ + a₂, a₂ + a₃, a₃ + a₄, ⋯ , a₆ + a₇}<br>A₂ = {a₁ + a₂ + a₂ + a₃, a₂ + a₃ + a₃ + a₄, ⋯ , a₅ + a₆ + a₆ + a₇}<br>……………<br>……………<br>Here elements of set A are positive integers. Set Aₘ is formed in given ways such that the set has only one element. What is the value of m? Find the maximum value of the element of set Aₘ such that element of set does not exceed 2022.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">A = {a₁, a₂, a₃, ⋯ , a₇}<br>A₁ = {a₁ + a₂, a₂ + a₃, a₃ + a₄, ⋯ , a₆ + a₇}<br>A₂ = {a₁ + a₂ + a₂ + a₃, a₂ + a₃ + a₃ + a₄, ⋯ , a₅ + a₆ + a₆ + a₇}<br>……………<br>……………<br>যেখানে A সেটের উপাদানগুলো ধনাত্মক পূর্ণসংখ্যা। এভাবে ক্রামান্বয়ে Aₘ সেট গঠন করা হলো যার উপাদান একটি। m এর মান কত? A সেটের সর্বোচ্চ সংখ্যা কত হতে পারে যাতে Aₘ সেট এর একমাত্র উপাদান এর মান 2022 অতিক্রম না করে।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-314.png" alt="Original printed question 2023-314 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-360" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q30</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q7, Feni Q7, Rajshahi Q7</span>
+    <label class="done"><input type="checkbox" data-id="2024-360"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">1 − 3!/(2! 1! 2¹) + 4!/(2! 2! 2²) − 5!/(2! 3! 2³) + ⋯<br>If the infinite sum of the series is expressed as m/n, then find the value of mn. (where m, n are co-prime)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1 − 3!/(2! 1! 2¹) + 4!/(2! 2! 2²) − 5!/(2! 3! 2³) + ⋯<br>ধারাটির অসীমতক সমষ্টিকে m/n আকারে প্রকাশ করা গেলে, mn এর মান নির্ণয় করো। (যেখানে m, n পরস্পর সহমৌলিক)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-360.png" alt="Original printed question 2024-360 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-430" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q31</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Narayanganj Q5</span>
+    <label class="done"><input type="checkbox" data-id="2024-430"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">⌈(n+(n+1))/(n+2)⌉ + ⌈((n+1)+(n+2))/(n+3)⌉ + ⌈((n+2)+(n+3))/(n+4)⌉ + ⋯ + ⌈((n+m−2)+(n+m−1))/(n+m)⌉ = 201<br>Where, 0 &lt; n &lt; 1. Find the value of m.<br>⌈ ⌉ means ceiling function that represents the value of any number with decimal points is equal to next integer value. For example, ⌈2.1⌉ = 3, ⌈3⌉ = 3, ⌈2.6⌉ = 3</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">⌈(n+(n+1))/(n+2)⌉ + ⌈((n+1)+(n+2))/(n+3)⌉ + ⌈((n+2)+(n+3))/(n+4)⌉ + ⋯ + ⌈((n+m−2)+(n+m−1))/(n+m)⌉ = 201,<br>যেখানে 0 &lt; n &lt; 1 । m এর মান নির্ণয় কর।<br>⌈ ⌉ দ্বারা সিলিং ফাংশন বুঝায়, যার মান কোনো দশমিক সংখ্যার পরবর্তী পূর্ণসংখ্যা বুঝায়। যেমন, ⌈2.1⌉ = 3, ⌈3⌉ = 3, ⌈2.6⌉ = 3</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-430.png" alt="Original printed question 2024-430 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-440" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q32</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Sylhet Q7</span>
+    <label class="done"><input type="checkbox" data-id="2024-440"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Sₙ = ∑ₖ₌₁⁵⁰ (−1)ᵏk/(4k² − 1)<br>Sₙ can be written as −a/b, where a and b are co-prime. Find the value of a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">Sₙ = ∑ₖ₌₁⁵⁰ (−1)ᵏk/(4k² − 1)<br>Sₙ কে −a/b আকারে লেখা যায়, যেখানে a ও b পরস্পর সহমৌলিক। a + b এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-440.png" alt="Original printed question 2024-440 from BdMO 2024">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="probability.html">❮ Previous</a><a class="nav-btn" href="equations-identities.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

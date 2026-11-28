@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Logic, Games &amp; Pigeonhole – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a class="active" href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="advanced-counting.html">❮ Previous</a><a class="nav-btn" href="polynomials-roots.html">Next ❯</a></div>
+<h1>Logic, Games &amp; Pigeonhole <span class="h-bn">যুক্তি, খেলা ও পিজিয়নহোল</span></h1>
+<p class="lead">Logic puzzles, strategy games, invariants and the pigeonhole principle.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>Pigeonhole: n + 1 objects in n boxes — some box has two</li><li>Work backwards from the end of a game</li><li>Look for something that never changes (an invariant)</li><li>Try small versions of the puzzle first</li></ul></div>
+<div class="stats">
+  <div><b>17</b> questions</div>
+  <div><b>3</b> easy</div><div><b>8</b> medium</div><div><b>6</b> hard</div>
+  <div class="progress" data-sec="logic-games-pigeonhole"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2016">2016</option><option value="2017">2017</option><option value="2019">2019</option><option value="2020">2020</option><option value="2021">2021</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2019-190" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Bagerhat Q6, Bogura Q6, Cumilla Q6, Mymensingh Q9, Faridpur Q6</span>
+    <label class="done"><input type="checkbox" data-id="2019-190"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the minimum number of people in a single room so that it can be said to make sure the statement &quot;There are two people in this room whose birthday is in February &quot;</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">কোনো একটি রুমে সর্বনিম্ন কতজন মানুষ থাকলে নিশ্চিত করা বলা যাবে যে &quot; এই রুম এ এমন দুইজন মানুষ আছেন যাদের জন্মদিন ফেব্রুয়ারী মাসে&quot;</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-190.png" alt="Original printed question 2019-190 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-208" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q3, Rajshahi Q3, Rangpur Q3</span>
+    <label class="done"><input type="checkbox" data-id="2019-208"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Fuad, Swargo, and Nishat are discussing the results of their last math test. And their marks were different and one digit-odd prime numbers. Fuad shows Swargo and Nishat his test score, but Swargo and Nishat don&#x27;t show theirs to anyone.<br>Swargo says, &#x27;I didn&#x27;t get the lowest score in our class,&#x27; and<br>Nishat adds, &#x27;I didn&#x27;t get the highest score.&#x27;<br>How many score Nishat got in her math test?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ফুয়াদ,স্বর্গ এবং নিশাত নিজেদের মধ্যে তাদের পরিক্ষায় প্রাপ্ত নম্বর নিয়ে আলোচনা করছে। তাদের প্রত্যেকের প্রাপ্ত নম্বর ভিন্ন ভিন্ন এবং একটি এক অঙ্কের বিজোড় মৌলিক সংখ্যা । ফুয়াদ তার নিজের প্রাপ্ত নম্বর বাকিদেরকে জানিয়েছে কিন্তু বাকিরা কেউ কাউকে কিছু বলে নি।<br>স্বর্গঃ আমাদের তিন জনের মধ্যে আমি সর্বনিম্ন নম্বর পাই নি।<br>নিশাতঃ আমাদের তিন জনের মধ্যে আমি সর্বোচ্চ নম্বর পাই নি। তাহলে নিশাত কত নম্বর পেয়েছে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-208.png" alt="Original printed question 2019-208 from BdMO 2019">
+  </details>
+</article><article class="q" id="2023-254" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 1 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2023-254"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Payel is standing at point 0 on a number line. He can move a maximum of 2 steps right or left per jump. After 2022 consecutive jumps at how many different points on the number line can Payel be?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">পায়েল একটি সংখ্যারেখার 0 বিন্দুতে দাঁড়িয়ে আছে। সে প্রতি লাফে সর্বোচ্চ 2 ঘর ডানে অথবা বামে যেতে পারে। টানা 2022 টি লাফ দেয়ার পর পায়েল সংখ্যারেখার কতটি ভিন্ন ভিন্ন বিন্দুতে অবস্থান করতে পারে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-254.png" alt="Original printed question 2023-254 from BdMO 2023">
+  </details>
+</article><article class="q" id="2016-044" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 6 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2016-044"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In a 100x100 chess board, a pawn is placed in the lowest row, 50th box from the left. A pawn can only move one box straight or diagonally in forward direction. The pawn is moved for 20 times. What is the maximum number of box where can this pawn be? [Count the initial position too.]</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি 100×100 দাবা বোর্ডের একদম নিচের সারিতে বাম দিক থেকে 50 তম ঘরে একটি সৈন্য রাখা হল। একটি সৈন্য শুধুমাত্র সোজা সামনে অথবা কোণাকুণি সামনে এক ঘর যেতে পারে। এই সৈন্যটি 20 বার চালা হল। ওই দাবা বোর্ডে সর্বোচ্চ কতগুলো ঘর আছে যেগুলো সৈন্যের গতিপথে পড়তে পারে? এক্ষেত্রে সৈন্যের প্রাথমিক অবস্থানও গণনার অংশ হবে।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-044.png" alt="Original printed question 2016-044 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-107" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q1, Jashore Q1</span>
+    <label class="done"><input type="checkbox" data-id="2017-107"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">There are 2017 marbles in a box. Shan and Nafis are playing a game with the marbles. The rule of the game is – if one picks up even number of marbles from the box, the other has to pick up odd number of marbles in the next turn and nobody can pick more than two marbles in a single turn. If Shan picks up the first marble, then how many marbles will be turned out in the last turn ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি বাক্সে 2017 টি মার্বেল আছে । শান এবং নাফিস এই মার্বেলগুলো নিয়ে একটি খেলা খেলছে । খেলাটির নিয়ম হল একজন যদি বাক্স থেকে জোড় সংখ্যক মার্বেল তুলে তাহলে পরের চালে অন্যজনকে বেজোড়সংখ্যক মার্বেল তুলতে হবে , এবং কেউ 2 টির বেশি মার্বেল তুলতে পারবে না । শান যদি প্রথম মার্বেলটি তুলে তাহলে শেষবার কতটি মার্বেল তোলা হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-107.png" alt="Original printed question 2017-107 from BdMO 2017">
+  </details>
+</article><article class="q" id="2019-192" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Bagerhat Q8, Bogura Q8, Cumilla Q8, Faridpur Q8</span>
+    <label class="done"><input type="checkbox" data-id="2019-192"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Three football players had the following conversation.<br>Messi: I just realized that our uniform numbers are all 2-digit primes.<br>Ronaldo: And the sum of your two uniform numbers is the date of my birthday earlier this month.<br>Neymar: That&#x27;s funny. The sum of your two uniform numbers is the date of my birthday later this month.<br>Messi: And the sum of your two uniform numbers is today&#x27;s date.<br>What number does Ronaldo wear?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তিনজন ফুটবলার এর মধ্যে নিজেদের জার্সি নাম্বার নিয়ে কথা হচ্ছে<br>মেসিঃ আমি মাত্র বুঝতে পারলাম যে আমাদের তিনজন জার্সি নাম্বার গুলো সব দুই অঙ্কের মৌলিক সংখ্যা।<br>রোনাল্ডোঃ তোমাদের দুই জনের জার্সি নাম্বার এর যোগফল আমার জন্মদিনের তারিখ এর সাথে মিলে যায়।আর আমার জন্মদিন গত মাসে ছিল।<br>নেইমারঃ আরে আজব তো তোমাদের দুই জনের জার্সি নাম্বার এর যোগফল আমার জন্মদিনের তারিখ এর সাথে মিলে যায়।আর আমার জন্মদিন পরের মাসে।<br>মেসিঃ আর তোমাদের দুই জনের জার্সি নাম্বার এর যোগফল আজকের তারিখ এর সাথে মিলে যায়<br>তাহলে রোনাল্ডোর জার্সি নাম্বার কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-192.png" alt="Original printed question 2019-192 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-231" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh Q3</span>
+    <label class="done"><input type="checkbox" data-id="2019-231"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Using 100 straight lines up to how many parts a plain can be divided?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">100 টি সরলরেখা দ্বারা একটি সমতলকে সর্বোচ্চ কতগুলো অংশে ভাগ করা যায়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-231.png" alt="Original printed question 2019-231 from BdMO 2019">
+  </details>
+</article><article class="q" id="2020-451" data-level="2" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q10</span>
+    <label class="done"><input type="checkbox" data-id="2020-451"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Suppose a math exam paper consists of 30 problems. It is well known that one is given 4 points for a correct answer, -1 for an incorrect answer and 0 points for a blank answer. What is the minimal number of participants needed to be sure that two of them will have the same score in this competition?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ধরো, একটি গণিত পরীক্ষায় মোট 30 টি প্রশ্ন ছিল।প্রতিটি প্রশ্নের সঠিক উত্তরের জন্য 4 নম্বর,ভুল উত্তরের জন্য -1 নম্বর এবং কোনো উত্তর না করলে 0 নম্বর দেয়া হবে।<br>সর্বনিম্ন কতজন পরীক্ষার্থী অংশগ্রহণ করলে নিশ্চিতভাবে বলা যাবে যে কোনো দুইজন শিক্ষার্থীর মোট প্রাপ্ত নম্বর সমান?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-451.png" alt="Original printed question 2020-451 from BdMO 2020">
+  </details>
+</article><article class="q" id="2020-459" data-level="2" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q18</span>
+    <label class="done"><input type="checkbox" data-id="2020-459"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Sadman and Swargo are playing a game where they have to draw the diagonals of a regular 2020-gon so that no two diagonals intersect each other. They want to continue the game until no new diagonal can be drawn. At the end of the game, how many diagonals will be there in the 2020-gon?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সাদমান ও স্বর্গ একটি খেলা খেলছে। যেখানে তারা প্রতি দানে একটি সুষম 2020-ভুজের কর্ণগুলো এমনভাবে আঁকার চেষ্টা করে, যেন কর্ণগুলো একটি অপরটিকে ছেদ না করে। তারা খেলাটি একেবারে শেষ পর্যন্ত খেলতে চায়, যেন আর নতুন কোনো কর্ণ আঁকা না যায়। এই খেলা শেষে 2020-ভুজটিতে মোট কতগুলি কর্ণ থাকবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-459.png" alt="Original printed question 2020-459 from BdMO 2020">
+  </details>
+</article><article class="q" id="2022-250" data-level="2" data-year="2022">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2022</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q8</span>
+    <label class="done"><input type="checkbox" data-id="2022-250"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Two teams are playing dodgeball,where the players throw the ball at the other team’s players. Each team has the opportunity to throw the ball a certain number of times. First team throws all their balls then the other team. If a teams’ throw can touch any player of the other team, they get 2 points. Again, a teams’ throw can touch any player of the other team 3 times in a row and gets an extra 3 points for their own team for each consecutive throw. What is the maximum number of points a team can score if each team is given the opportunity to bowl 3 times?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">দুইটি দল ডজবল খেলছে, যেখানে খেলোয়াড়রা অপর দলের খেলোয়াড়দের গায়ে বল ছুঁড়ে মারে। প্রতি দল নির্দিষ্ট সংখ্যক বার বল ছোড়ার সুযোগ পায় । প্রথমে এক দল তাদের সবগুলো বল ছুড়ে দেয় তারপর অন্য দল । কোনো দল অপর দলের যেকোনো একজন খেলোয়াড়ের গায়ে বল লাগাতে পারলে তারা 2 পয়েন্ট পায়। আবার প্রতিটি টানা পর পর লাগানো বলের জন্যে অতিরিক্ত 3 পয়েন্ট পায়। যদি প্রতিটি দলকে 3 বার করে বল ছোড়ার সুযোগ দেয়া হয় তাহলে একটি দল সর্বোচ্চ কত পয়েন্ট অর্জন করতে পারবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2022-250.png" alt="Original printed question 2022-250 from BdMO 2022">
+  </details>
+</article><article class="q" id="2024-359" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q6, Feni Q6, Rajshahi Q6</span>
+    <label class="done"><input type="checkbox" data-id="2024-359"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Onkopur is a huge area. Water is supplied there using water tanks. There is a huge tank in the middle, others are smaller. Starting from the huge tank, water is supplied to the smaller tanks, then supplied further to other tanks – gradually supplied like this. The system is designed in such a way that water comes to a tank (excluding the huge one) from only one tank; and a tank either supplies water to 7 other tanks, or doesn’t supply water at all. If there are a total of 2024 tanks in that area, then how many of them supply water?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">অঙ্কপুর একটি বিশাল এলাকা। সেখানে পানির ট্যাঙ্কের মাধ্যমে পানি সরবরাহ করা হয়। এলাকার মাঝে একটি বড় ট্যাঙ্ক আছে, বাকিগুলো ছোট। বড় ট্যাঙ্ক থেকে শুরু করে ছোট ট্যাঙ্ক, সেগুলো থেকে অন্য ট্যাঙ্ক– এভাবে ক্রমান্বয়ে পানি সরবরাহ হয়। সিস্টেমটি এমনভাবে সাজানো হয়েছে যেন একটি ট্যাঙ্কে (বড় ট্যাঙ্ক বাদে) শুধু অন্য একটা ট্যাঙ্ক থেকেই পানি আসে; আর একটি ট্যাঙ্ক হয় অন্য 7 টি ট্যাঙ্কে পানি সরবরাহ করে, নাহয় কাউকেই করেনা। এলাকায় মোট 2024 টি ট্যাঙ্ক থাকলে, পানি সরবরাহ করে এমন কয়টি ট্যাঙ্ক আছে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-359.png" alt="Original printed question 2024-359 from BdMO 2024">
+  </details>
+</article><article class="q" id="2016-002" data-level="3" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 1 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2016-002"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Small chocolates are placed in a 1459 × 557 grid (like chessboard). You can place only one chocolate in every square of the grid. If two chocolates are in the same row or column, and there is no other chocolate between them, then they are called neighbor. Find the maximum number of chocolates that can be placed in the grid such that no chocolate does have more than two neighbors.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি 1459 × 557 আকৃতির গ্রীডে (দাবার বোর্ডের মত) ছোট চকোলেট রাখা আছে। গ্রীডের প্রতিটি ঘরে কেবলমাত্র একটি চকোলেট রাখা যায়। দুটি চকোলেট একই সারি বা কলামে থাকলে এবং এদের মাঝে অপর কোন চকোলেট না থাকলে তারা একে অপরের প্রতিবেশী। গ্রীডটিতে সর্বোচ্চ কতটি চকোলেট রাখা যাবে যাতে করে কোন চকোলেটের দুইয়ের অধিক প্রতিবেশী না থাকে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-002.png" alt="Original printed question 2016-002 from BdMO 2016">
+  </details>
+</article><article class="q" id="2020-457" data-level="3" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q16</span>
+    <label class="done"><input type="checkbox" data-id="2020-457"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Imagine, you have 256 boxes with different weights each. You want to take out the most weighted 2 boxes among them. You can compare only 2 boxes at a time. What is the least number of times you need to compare among the boxes, to get the required 2 boxes?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">মনে কর তোমার কাছে 256 টি ভিন্ন ভিন্ন ওজনের বাক্স আছে। তুমি এদের মধ্য থেকে সবচেয়ে বেশি ওজন এমন প্রথম দুইটি বাক্স বের করতে চাচ্ছ। তুমি একবারে কেবল দুইটি বাক্স তুলনা করতে পারো । প্রথম দুইটি বাক্স বের করার জন্য তোমাকে ন্যূনতম কতবার তুলনা করতে হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-457.png" alt="Original printed question 2020-457 from BdMO 2020">
+  </details>
+</article><article class="q" id="2021-238" data-level="3" data-year="2021">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2021</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q4</span>
+    <label class="done"><input type="checkbox" data-id="2021-238"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Tanmoy and Raiyan play a game. First, Tanmoy chooses any positive integer n with 1 &lt; n ≤ 50. Then Raiyan chooses a positive integer d with d &lt; n. Let T(n, d) be the smallest positive integer such that n divides T(n, d) × d. Tanmoy’s goal is to make T(n, d) as large as possible while Raiyan’s goal is to make T(n, d) as small as possible. What value should Tanmoy choose for n? (3 points)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তন্ময় আর রাইয়্যান একটা খেলা খেলছে। প্রথমে, তন্ময় একটা ধনাত্মক পূর্ণসংখ্যা n বাছাই করে যেন 1 &lt; n ≤ 50। এরপরে রাইয়্যান একটা ধনাত্মক পূর্ণসংখ্যা d বাছাই করে যেন d &lt; n হয়। T(n, d) হলো সবচেয়ে ছোট ধনাত্মক পূর্ণসংখ্যা যার জন্য T(n, d) × d সংখ্যাটা n দিয়ে বিভাজ্য হয়। তন্ময়ের লক্ষ্য হচ্ছে T(n, d)-কে যত বড় সম্ভব বানানো। আর রাইয়্যানের লক্ষ্য হলো T(n, d)-কে যত ছোট সম্ভব বানানো। n হিসেবে তন্ময়ের কোন সংখ্যাটা বাছাই করা উচিৎ? (3 পয়েন্ট)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2021-238.png" alt="Original printed question 2021-238 from BdMO 2021">
+  </details>
+</article><article class="q" id="2023-345" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 18 Q2, Paper 19 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2023-345"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In a tournament consisting of 8 teams, each team face each other twice. 2 points are awarded for win, 1 point for draw and 0 points for a loss. After the tournament, top 4 of the points table advances to the next round. Considering there are no drawn matches, what is the highest number of points a team can get, that guarantees the team will not advance to the next round for all scenario? (Note that if more than one teams get equal number of points, then they will not be considered at same position, rather by any selected method, unique positions for all teams in the point table from 1-8 will be determined)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">8 টি দলের একটি টুর্নামেন্টে, প্রতিটি দল একে অপরের বিপক্ষে 2 বার করে মুখোমুখি হয়। প্রতিটি জয়ের জন্য 2 পয়েন্ট, ড্র এর জন্য 1 পয়েন্ট এবং হারের জন্য 0 পয়েন্ট রয়েছে। টুর্নামেন্ট শেষে পয়েন্ট তালিকার প্রথম 4 টি দল পরের রাউন্ডে উন্নীত হয়। যদি কোন ম্যাচ ড্র না হয়, তাহলে সর্বোচ্চ কত পয়েন্ট পেলে সর্বদাই নিশ্চিতভাবে বলা যাবে একটি দল পরের রাউন্ডে উন্নীত হবে না? (উল্লেখ্য যে একাধিক দলের পয়েন্ট একই হয়ে গেলে পয়েন্ট তালিকায় অবস্থান সমান হবে না, বরং নির্ধারিত কোন মাধ্যমে 1-8 পর্যন্ত পয়েন্ট তালিকায় সকল দলের একক অবস্থান নির্ধারণ করা হবে)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-345.png" alt="Original printed question 2023-345 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-367" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q6</span>
+    <label class="done"><input type="checkbox" data-id="2024-367"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The numbers 1 to 64 are placed randomly on each cell of an 8 × 8 chess board. Ishrak divides every number by 32 and replaces the original number with the remainder. Then without looking, he cuts a square from the board such that at least one number in the square is contained twice. The minimum area of the square is a/b of the whole board, where a and b are co-primes. Find the value of a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি 8 × 8 দাবা বোর্ডের প্রতিটি ঘরে 1 থেকে 64 পর্যন্ত সংখ্যাগুলি ক্রম না মেনে বসানো হল। এরপর ইশরাক প্রতিটি সংখ্যাকে 32 দ্বারা ভাগ করে ভাগশেষ দ্বারা প্রতিস্থাপন করে। তারপর সে না দেখে এমন একটি বর্গ কেটে নেয় যেন ওই বর্গের সংখ্যাগুলোর মধ্যে কমপক্ষে একটি সংখ্যা দুইবার থাকে। বর্গটির সর্বনিম্ন ক্ষেত্রফল পুরো বোর্ডের a/b অংশ, যেখানে a ও b সহমৌলিক। a + b এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-367.png" alt="Original printed question 2024-367 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-483" data-level="3" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q2, Sylhet Q2</span>
+    <label class="done"><input type="checkbox" data-id="2026-483"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A 2025×2025 square grid consists of 2025² cells. Each cell is colored either black or white. A coloring is called balanced if, for every rectangular sub-grid of size a × b (1 ≤ a, b ≤ 2025), the difference between the number of black cells and white cells in that sub grid is at most 1. How many different balanced colorings are possible? (Two colorings are considered different if there exists at least one cell which is colored black in exactly one of them.)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি 2025×2025 বর্গাকার গ্রিডে মোট 2025² টি একক ঘর রয়েছে। প্রতিটি ঘর কালো অথবা সাদা রঙে রঙ করা হয়েছে। একটি রঙকরণকে সমতাবদ্ধ (balanced) বলা হবে যদি প্রতিটি a × b আয়তাকার উপগ্রিডের জন্য (1 ≤ a, b ≤ 2025) ঐ উপগ্রিডে কালো ঘরের সংখ্যা এবং সাদা ঘরের সংখ্যার পার্থক্য সর্বোচ্চ 1 হয়। কতটি ভিন্ন সমতাবদ্ধ রঙকরণ সম্ভব? (দুটি রঙকরণকে ভিন্ন বলা হবে যদি এমন অন্তত একটি ঘর থাকে যা একটিতে কালো এবং অন্যটিতে সাদা রঙের।)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-483.png" alt="Original printed question 2026-483 from BdMO 2026">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="advanced-counting.html">❮ Previous</a><a class="nav-btn" href="polynomials-roots.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

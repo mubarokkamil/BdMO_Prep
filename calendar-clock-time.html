@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendar, Clock &amp; Time – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a class="active" href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="gcd-lcm.html">❮ Previous</a><a class="nav-btn" href="digits-number-systems.html">Next ❯</a></div>
+<h1>Calendar, Clock &amp; Time <span class="h-bn">ক্যালেন্ডার, ঘড়ি ও সময়</span></h1>
+<p class="lead">Days of the week, leap years, clock displays and palindromic times.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>365 = 52 weeks + 1 day; a leap year has 52 weeks + 2 days</li><li>Leap years: divisible by 4, except centuries not divisible by 400</li><li>Work with remainders mod 7 for weekdays</li><li>Count clock readings digit by digit</li></ul></div>
+<div class="stats">
+  <div><b>6</b> questions</div>
+  <div><b>2</b> easy</div><div><b>3</b> medium</div><div><b>1</b> hard</div>
+  <div class="progress" data-sec="calendar-clock-time"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2018">2018</option><option value="2023">2023</option><option value="2024">2024</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2018-155" data-level="1" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q1</span>
+    <label class="done"><input type="checkbox" data-id="2018-155"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If 2 January of 2018 is Tuesday, then in which month are there 5 Tuesdays in 2018?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">2018 সালের 2 জানুয়ারি হল মঙ্গলবার ।তাহলে 2018 সালের কোনো মাসে 5 টি মঙ্গলবার থাকার সম্ভাবনা কত?</p></div>
+    <div class="note"><b>Note:</b> The Bangla version asks for the probability that a month of 2018 has 5 Tuesdays; the English version asks which month has 5 Tuesdays.</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-155.png" alt="Original printed question 2018-155 from BdMO 2018">
+  </details>
+</article><article class="q" id="2024-371" data-level="1" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q2, Faridpur Q2</span>
+    <label class="done"><input type="checkbox" data-id="2024-371"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Consider a digital watch that shows hours, minutes and seconds. It is set to twenty-four hours, meaning that the clock will show 14:30:00 at 2:30 PM. How many different times can be seen in that clock throughout the day?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">মনে করো, একটি ডিজিটাল ঘড়িতে ঘণ্টা, মিনিট আর সেকেন্ডের সময় দেখায়। এটি চব্বিশ ঘণ্টায় সেট করা আছে, অর্থাৎ দুপুর 2:30 এ ঐ ঘড়িতে 14:30:00 দেখা যায়। ঐ ঘড়িতে সারাদিনে মোট কতোগুলো ভিন্ন ভিন্ন সময় দেখা যায়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-371.png" alt="Original printed question 2024-371 from BdMO 2024">
+  </details>
+</article><article class="q" id="2023-268" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 4 Q2, Paper 5 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2023-268"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">1 January 2023 will be a Sunday and year 2023 will have 53 Sundays. Then in which year after 2023, there will be 53 Sundays?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">2023 সালের জানুয়ারির 1 তারিখ রবিবার এবং 2023 সালে রবিবার 53 টি থাকবে। তাহলে পরবর্তী কত সালে রবিবার 53 টি থাকবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-268.png" alt="Original printed question 2023-268 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-299" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 10 Q1, Paper 11 Q1</span>
+    <label class="done"><input type="checkbox" data-id="2023-299"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A palindrome number is a number that remains the same when its digits are reversed (such as 14641). A digital clock shows time from 00:00:00 to 23:59:59. If the readings are considered as a number, how many meaningful numbers will be palindrome shown in one day?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">প্যালিন্ড্রোম সংখ্যা এমন একটি সংখ্যা যার অংকগুলিকে উল্টিয়ে লিখলেও আগের সংখ্যাটি দেখায় (যেমন: 16461)। একটি ডিজিটাল ঘড়িতে 00:00:00 হতে 23:59:59 পর্যন্ত সময় দেখায়। উক্ত ঘড়িতে দেখানো সময়কে অর্থপূর্ন সংখ্যা হিসেবে বিবেচনা করলে একদিনে কতটি প্যালিন্ড্রোম সংখ্যা দেখাবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-299.png" alt="Original printed question 2023-299 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-315" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 14 Q1, Paper 15 Q1</span>
+    <label class="done"><input type="checkbox" data-id="2023-315"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Panchland is a small village. The residents of this village are strange. As there are five fingers on a hand, they try to keep five in every of their issues. Even, they try to follow this in the idea of Leap Year also. In Panchland, all year that are divisible by 5, is Leap Year. However, if a year is divisible by 500, then it is not a Leap Year. But the idea of year or time system is same as earth and current year in earth is also the current year in Panchland. At the very center of Panchland, there is a fountain, which is started for 5 minutes in every 1000 years. As a tribute to Bangladesh, that fountain was last started at 1971. Find the sum of the magnitude of the leap years in between the time of starting the fountain once again?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">পাঁচল্যান্ড একটি ছোট্ট গ্রাম। এই গ্রামের অধিবাসীরা বেশ অদ্ভুত। হাতে পাঁচটি আঙ্গুল বলে তারা সবকিছুতেই পাঁচ রাখার চেষ্টা করে। তাদের অধিবর্ষের ধারণাতেও সেই চেষ্টা করা হয়। 5 দ্বারা বিভাজ্য যেকোন সাল পাঁচল্যান্ডে অধিবর্ষ। আবার কোন সাল যদি 500 দ্বারা বিভাজ্য হয়, তবে সেটি অধিবর্ষ নয়। তবে সেখানে বছরের কিংবা সময়ের ধারণা পৃথিবীর সাধারণ বছর বা সময়ের মতই এবং পৃথিবীতে বর্তমানে যে সাল, পাঁচল্যান্ডেও বর্তমানে সেই সাল। পাঁচল্যান্ডের একদম কেন্দ্রে একটি ফোয়ারা রয়েছে, যেটি প্রতি 1000 বছর পর পর একবার করে 5 মিনিটের জন্য চালু করা হয়। বাংলাদেশের সম্মানে 1971 সালে সেই ফোয়ারাটি সর্বশেষ চালু করা হয়েছিল। পরবর্তী সময়ে যখন ফোয়ারাটি আবার চালু করার মাঝে পাঁচল্যান্ডে যে কয়টি অধিবর্ষ সাল পাওয়া যাবে, সেই সালগুলোর সাংখ্যিক মানের যোগফল কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-315.png" alt="Original printed question 2023-315 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-438" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Sylhet Q5</span>
+    <label class="done"><input type="checkbox" data-id="2024-438"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The 6 cells of a digital clock of 24-hour format provide 6 mutually independent outputs, where the cells 1, 2, 3, 4, 5 and 6 follow the functions a² − 2a + 3, 2b² − 3b + 4, 2c² − c + 4, 2d − d² + 1, 1 + 4e − 2e² and 2f² − 4f + 5 respectively to provide output. If 1 ≤ a, b, c, d, e, f ≤ 12 and a, b, c, d, e, f are integers, then how many distinct valid times can be obtained in this clock?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">24-hour format এর একটি ডিজিটাল ঘড়ির 6 টি ঘর 6 টি পরস্পর অনির্ভরশীল আউটপুট দেয়, যেখানে 1, 2, 3, 4, 5 ও 6-তম ঘরে যথাক্রমে a² − 2a + 3, 2b² − 3b + 4, 2c² − c + 4, 2d − d² + 1, 1 + 4e − 2e² এবং 2f² − 4f + 5 ফাংশন অনুযায়ী আউটপুট আসে। 1 ≤ a, b, c, d, e, f ≤ 12 এবং a, b, c, d, e, f প্রত্যেকে পূর্ণসংখ্যা হলে, এই ঘড়িতে কতগুলো ভিন্ন যথাযথ সময় পাওয়া যাবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-438.png" alt="Original printed question 2024-438 from BdMO 2024">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="gcd-lcm.html">❮ Previous</a><a class="nav-btn" href="digits-number-systems.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

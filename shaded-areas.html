@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaded Areas &amp; Composite Figures – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a class="active" href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="circles.html">❮ Previous</a><a class="nav-btn" href="coordinate-geometry.html">Next ❯</a></div>
+<h1>Shaded Areas &amp; Composite Figures <span class="h-bn">ছায়াকৃত ক্ষেত্রফল ও মিশ্র চিত্র</span></h1>
+<p class="lead">Areas of shaded regions built from circles, arcs, squares and triangles.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>Shaded area = (big shape) − (pieces you do not want)</li><li>Sector area = (θ/360°) × πr²</li><li>Circular segment = sector − triangle</li><li>Use symmetry: find one piece and multiply</li></ul></div>
+<div class="stats">
+  <div><b>19</b> questions</div>
+  <div><b>0</b> easy</div><div><b>11</b> medium</div><div><b>8</b> hard</div>
+  <div class="progress" data-sec="shaded-areas"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2017-078" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q3</span>
+    <label class="done"><input type="checkbox" data-id="2017-078"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">ABCD is a rectangle. Here P,Q,R,S are respectively the middle points of AB,BC,CD and AD. Similarly L,M,N,O are respectively the middle points of PQ,QR,RS and PS. The area of shaded part is 6102. What is the area of ABCD ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ABCD একটি আয়তক্ষেত্র যেখানে P,Q,R,S যথাক্রমে AB,BC,CD ও AD বাহুর মধ্যবিন্দু। একইভাবে L,M,N,O যথাক্রমে PQ,QR,RS ও PS এর মধ্যবিন্দু। ছায়াবৃত অংশের ক্ষেত্রফল 2017 হলে ABCD এর ক্ষেত্রফল কত ?</p></div>
+    <div class="note"><b>Note:</b> The Bangla version gives the shaded area as 2017; the English version gives 6102.</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2017-078.png" alt="Original printed question 2017-078 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-096" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Cox&#x27;s Bazar Q10, Feni Q10</span>
+    <label class="done"><input type="checkbox" data-id="2017-096"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In figure the area of the ΔABC has 3 times the area of the rectangle BCDE. If the area of the black (shadowed) region is 2017 square cm What is the area of ΔABC ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">পাশের চিত্রে ΔABC এর ক্ষেত্রফল BCDE আয়তক্ষেত্রের ক্ষেত্রফলের 3 গুন। যদি কাল অংশের ক্ষেত্রফল 2017 বর্গ সেঃমিঃ হয়, তাহলে ΔABC এর ক্ষেত্রফল কত ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2017-096.png" alt="Original printed question 2017-096 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-103" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Faridpur Q7, Khulna Q7</span>
+    <label class="done"><input type="checkbox" data-id="2017-103"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the figure, the black circle and the black semicircle have the same radius. The ratio between the area of the black portion and white portion is 2:3. The ratio of the radius of the black portion and white portion is a/b, where a, b are co-prime. a+b=?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">পাশের চিত্রে কালো বৃত্ত ও অর্ধবৃত্তগুলোর ব্যাসার্ধ সমান। কালো ও সাদা অংশের ক্ষেত্রফলের অনুপাত 2:3, কালো ও সাদা অংশের ব্যাসার্ধের অনুপাত a/b , যেখানে a, b সহমৌলিক। a+b =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2017-103.png" alt="Original printed question 2017-103 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-131" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Rajshahi Q6, Rangpur Q6</span>
+    <label class="done"><input type="checkbox" data-id="2017-131"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Two cows Muu and Buu are tethered by 2 meters ropes on two poles. Distance between these poles is 2 meters. These cows can eat all grass planted in their reachable area. If the eaten area of grass is (aπ+b√3)/3 , then what will be the value of a + b ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি চারনক্ষেত্রে মুউউ আর বুউউ নামে দুটি গরু বাধা। তাদের খুটির দূরত্ব 2 মিটার। প্রত্যেক গরুর দড়ির দৈর্ঘ্য 2 মিটার। তারা তাদের সীমার সব ঘাস খেয়ে ফেলে। সেই ঘাস খাওয়া ক্ষেত্রের ক্ষেত্রফল যদি (aπ+b√3)/3 হয় ,a + b কত ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-131.png" alt="Original printed question 2017-131 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-174" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 4 Q10</span>
+    <label class="done"><input type="checkbox" data-id="2018-174"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In rectangle ABCD, AB=1, BC=2, E, F, G is the midpoint of BC, CD, AD respectively. H is the midpoint of GE. What is the area of the unshaded region?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">আয়তক্ষেত্র ABCD এ AB=1, BC=2. E,F,G যথাক্রমে BC, CD, ADএর মধ্যবিন্দু। H হল GEএর মধ্যবিন্দু। ছায়া আবিষ্ট অংশ বাদে বাকি অংশের ক্ষেত্রফল কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2018-174.png" alt="Original printed question 2018-174 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-194" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Bagerhat Q10, Bogura Q10, Cumilla Q10, Faridpur Q10, Mymensingh Q10</span>
+    <label class="done"><input type="checkbox" data-id="2019-194"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In figure, ABCD is a rectangle. AB=4 and BC=8 . The two arcs obtained by taking centre at B and radius equals to BA and BC intersects BC at P and AD at Q respectively. If black portion of the figure has an area of aπ+b√3 , b/a= ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে, ABCD একটি আয়তক্ষেত্র।AB = 4 এবং, BC = 8. B বিন্দুকে কেন্দ্র করে BA এবং BC এর সমান ব্যাসার্ধ নিয়ে আঁকা দুটি বৃত্তচাপ যথাক্রমে BC কে P বিন্দুতে এবং AD কে Q বিন্দুতে ছেদ করে।চিত্রে দেখানো কালো অংশের ক্ষেত্রফল যদি aπ+b√3 হয় তাহলে, b/a= ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2019-194.png" alt="Original printed question 2019-194 from BdMO 2019">
+  </details>
+</article><article class="q" id="2023-288" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 7 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2023-288"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In ABCD square, AB = 2. DCE is an equilateral triangle. A semi-circle is drawn taking the connecting line of B and E as its diameter. Area of whole, DABFED = a + √b + π×(c+√d)/2 . a + b + c + d=?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ABCD বর্গক্ষেত্রের বাহুর দৈর্ঘ্য 2। DCE একটি সমবাহু ত্রিভুজ। B ও E এর সংযোগকারী সরলরেখাকে কে ব্যাস ধরে একটি অর্ধবৃত্ত আঁকা হল। DABFED সম্পূর্ণ অংশের ক্ষেত্রফল = a + √b + π×(c+√d)/2 । a + b + c + d=?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-288.png" alt="Original printed question 2023-288 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-310" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 12 Q4, Paper 13 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2023-310"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">ABC = DBC = Equilateral Triangle. Here A and D are the centers of the two arcs shown in the figure. AB = 6. Find the area of the shaded part. If the answer is like aπ − b√c, then answer by a + b + c.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ABC = DBC=সমবাহু ত্রিভুজ। চিত্রে A এবং D হলো দুটি চাপের কেন্দ্র। AB = 6 । ছায়াঘেরা অংশের ক্ষেত্রফল বের কর। উত্তরটি aπ − b√c এর মতো হলে a + b + c এর মাধ্যমে উত্তর দাও।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-310.png" alt="Original printed question 2023-310 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-311" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 12 Q5, Paper 13 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2023-311"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the figure, the length of a side of the square is √3. The area of the black area can be expressed as a + b√3 + cπ. Find the value of a − b + c.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে, বর্গের বাহুর দৈর্ঘ্য √3। কালো অংশের ক্ষেত্রফল a + b√3 + cπ আকারে প্রকাশ করা যায়। a − b + c এর মান নির্ণয় কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-311.png" alt="Original printed question 2023-311 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-412" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q3, Rangpur Q3</span>
+    <label class="done"><input type="checkbox" data-id="2024-412"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the figure, the area of big square is double of the small square and the length of the sides of small square is 1. The area of black places can be written as (a−b√2)/c. Find the value of a − c/b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে, বড় বর্গের ক্ষেত্রফল ছোট বর্গের ক্ষেত্রফলের দ্বিগুণ এবং ছোট বর্গের এক বাহুর দৈর্ঘ্য 1। কালো অংশের ক্ষেত্রফলকে (a−b√2)/c আকারে লেখা যায়। a − c/b এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-412.png" alt="Original printed question 2024-412 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-433" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Narayanganj Q8</span>
+    <label class="done"><input type="checkbox" data-id="2024-433"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Area of the semi-circle is 2π square units and area of the right-angled triangle is 3√10 square units. The area of the quarter circle can be written as aπ/b. Find the value of 10a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে অর্ধবৃত্তটির ক্ষেত্রফল 2π বর্গএকক এবং সমকোণী ত্রিভুজটির ক্ষেত্রফল 3√10 বর্গএকক। এক-চতুর্থাংশ বৃত্তটির ক্ষেত্রফলকে aπ/b আকারে লিখা যায়। 10a + b এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-433.png" alt="Original printed question 2024-433 from BdMO 2024">
+  </details>
+</article><article class="q" id="2023-327" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 15 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2023-327"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Four circles are touching each other as shown in the figure where the larger two have radius of 9 unit and the smaller two have radius of 3 unit. The ratio of the area of the shaded region and the area formed by joining the centers of the circles can be expressed in the form 1 − πa√c/b : 1, where a, b are co-prime and c is square-free. Find the value of a + b + c.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চারটি বৃত্ত চিত্রের ন্যায় পরস্পরকে স্পর্শ করে আছে যেখানে বড় দুটি বৃত্তের ব্যাসার্ধ 9 একক এবং ছোট দুটি বৃত্তের ব্যাসার্ধ 3 একক। ছায়াকৃত ক্ষেত্র এবং বৃত্তগুলোর কেন্দ্রবিন্দুগুলো সংযুক্ত করে প্রাপ্ত ক্ষেত্রের অনুপাতকে 1 − πa√c/b : 1 আকারে লেখা যায় যেখানে a, b পরস্পর সহমৌলিক সংখ্যা এবং c পূর্ণবর্গ নয় এমন সংখ্যা। a + b + c এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-327.png" alt="Original printed question 2023-327 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-342" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 17 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2023-342"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The radius of the small circle is 1. The radius of the big circle can be written as a + √b where a and b both are integers and b is squarefree. Find a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ছোট বৃত্তের ব্যাসার্ধ 1। বড় বৃত্তের ব্যাসার্ধকে a + √b আকারে লেখা যায় যেখানে a ও b উভয়েই পূর্ণসংখ্যা এবং b পূর্ণবর্গ নয়। a + b এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-342.png" alt="Original printed question 2023-342 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-388" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q3</span>
+    <label class="done"><input type="checkbox" data-id="2024-388"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the figure, the areas of circles A and B are 4π. The area of circle C is 50π. Circles A and C, circles B and C have equal areas of intersection. The center of circle B is on the diameter of the semi-circle and the circle C passes through the center of the semi-circle. Find the value of x/π if the area of the semicircle is x.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে, A ও B বৃত্তের ক্ষেত্রফল 4π। C বৃত্তের ক্ষেত্রফল 50π। A ও C বৃত্তদ্বয়ের এবং B ও C বৃত্তদ্বয়ের ছেদকৃত অংশের ক্ষেত্রফল সমান। B বৃত্তের কেন্দ্র অর্ধবৃত্তটির ব্যাসের উপর অবস্থিত এবং C বৃত্তটি অর্ধবৃত্তটির কেন্দ্র দিয়ে যায়। অর্ধবৃত্তটির ক্ষেত্রফল x হলে x/π এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-388.png" alt="Original printed question 2024-388 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-398" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q5, Gazipur Q5</span>
+    <label class="done"><input type="checkbox" data-id="2024-398"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Two large circles having a radius of 3/2 and another two small circles having a radius of 1/2 are connected as shown in the figure. The distance between the centers of the small circles is 2. If the area of the white portion made by the black circles inside them is a√b − (c/d)π, then what is the minimum value of b+c?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">3/2 ব্যাসার্ধের দুইটি বড় বৃত্ত এবং 1/2 ব্যাসার্ধের দুইটি ছোট বৃত্ত একে অপরকে চিত্রের ন্যায় স্পর্শ করে আছে। ছোট বৃত্তদ্বয়ের কেন্দ্রের দূরত্ব 2। কালো বৃত্তগুলো দ্বারা গঠিত বৃত্তগুলোর অভ্যন্তরে সাদা অংশটির ক্ষেত্রফল a√b − (c/d)π হলে, b+c এর সর্বনিম্ন মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-398.png" alt="Original printed question 2024-398 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-409" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Jashore Q8, Narsingdi Q8</span>
+    <label class="done"><input type="checkbox" data-id="2024-409"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">AB = BC = CD = AD = 4 cm, and ∠A = 120°. The area of the shaded region can be expressed as a√b − aπ/b, where a, b are integers. Find the value of a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">AB = BC = CD = AD = 4 সে.মি., ∠A = 120°। ছায়াঘেরা অংশের ক্ষেত্রফলকে a√b − aπ/b আকারে লিখা যায়, যেখানে a, b পূর্ণসংখ্যা। a + b এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-409.png" alt="Original printed question 2024-409 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-439" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Sylhet Q6</span>
+    <label class="done"><input type="checkbox" data-id="2024-439"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">ABCD is a square of side length 6. E, F, G, H are the midpoints of AB, BC, CD, AD respectively. The circular sectors AEH, ABC, CGF, ACD have the center A, B, C, D respectively. The area of the shaded region is close to an integer. Find the value of that integer?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ABCD একটি বর্গ, বর্গটির একটি বাহুর দৈর্ঘ্য 6। AB, BC, CD, AD এর মধ্যবিন্দু যথাক্রমে E, F, G, H। AEH, ABC, CGF, ACD বৃত্তকলাগুলোর কেন্দ্র যথাক্রমে A, B, C, D। গাঢ়কৃত অংশের ক্ষেত্রফল একটি পূর্ণসংখ্যার মানের কাছাকাছি। পূর্ণসংখ্যাটির মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-439.png" alt="Original printed question 2024-439 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-472" data-level="3" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q18</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Khulna &amp; Sirajganj Q7</span>
+    <label class="done"><input type="checkbox" data-id="2026-472"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A square contains an inscribed circle of radius R. In the four corner gaps between this circle and the square, four smaller circles are drawn such that each touches the large circle and two adjacent sides of the square. This process is repeated infinitely, filling the corners with smaller and smaller circles towards the vertices.<br>If all the circles are shaded black, the total area of the black shaded region can be expressed as:<br>Area = πR²(a−√b)/√b<br>Where a and b are integers and primes. Find the value of √(a! + b! + 1)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি বর্গক্ষেত্রের ভেতর R ব্যাসার্ধের একটি অন্তর্বৃত্ত আঁকা হলো। বৃত্তটির বাইরে কিন্তু বর্গক্ষেত্রের কোণগুলোর মধ্যবর্তী 4টি ফাঁকা স্থানে 4টি ছোট বৃত্ত এমনভাবে আঁকা হলো যেন প্রতিটি বৃত্ত বড় বৃত্তটিকে এবং বর্গক্ষেত্রের দুটি বাহুকে স্পর্শ করে। এরপর একইভাবে ছোট বৃত্তগুলোর বাইরের দিকের কোণগুলোতে অসীম পর্যন্ত বৃত্ত আঁকার প্রক্রিয়াটি চালিয়ে যাওয়া হলো। যদি বৃত্তগুলো দ্বারা আবদ্ধ সমস্ত ক্ষেত্রফল কালো রঙ করা হয়, তবে কালো অংশের মোট ক্ষেত্রফলকে নিচের মতো প্রকাশ করা যায়।<br>Area = πR²(a−√b)/√b<br>যেখানে a ও b ধনাত্মক পূর্ণসংখ্যা ও মৌলিক। √(a! + b! + 1) এর মান নির্ণয় কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-472.png" alt="Original printed question 2026-472 from BdMO 2026">
+  </details>
+</article><article class="q" id="2026-495" data-level="3" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q19</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia, Rajshahi &amp; Rangpur Q5</span>
+    <label class="done"><input type="checkbox" data-id="2026-495"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the figure above, ABC is an equilateral triangle. X, Y, and Z are the midpoints of AB, AC, and BC respectively. The sides of the triangle are the diameters of the semicircles. The line AZ intersects the black shaded region at point M. If AM = 2. The area of the shaded region can be expressed as 5π(a+√b)/b. Determine the value of (a + b).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">উপরের চিত্রে ABC একটি সমবাহু ত্রিভুজ। X, Y, Z যথাক্রমে AB, AC, BC এর মধ্যবিন্দু। ত্রিভুজের বাহুগুলো অর্ধবৃত্তের ব্যাস। AZ রেখা কালো অংশটিকে M বিন্দুতে ছেদ করে। যদি AM = 2 হয় তাহলে ছায়াকৃত অংশের ক্ষেত্রফলকে 5π(a+√b)/b আকারে লেখা যায়। (a + b) এর মান নির্ণয় কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2026-495.png" alt="Original printed question 2026-495 from BdMO 2026">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="circles.html">❮ Previous</a><a class="nav-btn" href="coordinate-geometry.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

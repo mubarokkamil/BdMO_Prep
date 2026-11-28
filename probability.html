@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Probability – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a class="active" href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="counting-basics.html">❮ Previous</a><a class="nav-btn" href="sequences-series.html">Next ❯</a></div>
+<h1>Probability <span class="h-bn">সম্ভাবনা</span></h1>
+<p class="lead">Classical probability, conditional probability, expected value and geometric probability.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>P = favourable ÷ total, when all outcomes are equally likely</li><li>P(not A) = 1 − P(A)</li><li>Conditional: P(A | B) = P(A and B) ÷ P(B)</li><li>Reduce p/q to lowest terms before adding p + q</li></ul></div>
+<div class="stats">
+  <div><b>24</b> questions</div>
+  <div><b>6</b> easy</div><div><b>11</b> medium</div><div><b>7</b> hard</div>
+  <div class="progress" data-sec="probability"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2016">2016</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2020">2020</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2016-018" data-level="1" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2016-018"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A dice is biased in such a way that the probability of getting an odd number is 0.4. What is the probability of getting an even number?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটা পাশা (ডাইস) এর বিজোড় সংখ্যা আসার সম্ভবনা 0.4। জোড় সংখ্যা আসার সম্ভবনা কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-018.png" alt="Original printed question 2016-018 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-071" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q6, Cumilla Q6</span>
+    <label class="done"><input type="checkbox" data-id="2017-071"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The probability of randomly choosing a two digit number, which is not divisible by 2, 3, and 7, can be expressed as p/q, where p and q are co-prime. p+q = ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি দুই অংকের সংখ্যা নিলে সেটি 2, 3, অথবা 7 কোনটি দ্বারাই নিঃশেষে বিভাজ্য না হবার সম্ভাবনাকে p/q আকারে প্রকাশ করা যায় যেখানে p ও q সহমৌলিক ধনাত্মক পূর্ণসংখ্যা। p+q = ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-071.png" alt="Original printed question 2017-071 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-080" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q5</span>
+    <label class="done"><input type="checkbox" data-id="2017-080"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In a bag, there are 7 balls among which 3 are red, 2 are white, and, 2 are blue. 2 balls are drawn successively without replacement. The probability that both of them will be same color is a/b, where a and b are co-prime. What is the value of a + b?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটা ব্যাগে 7টা বল আছে যেখানে 3টা লাল, 2টা সাদা আর 2টা নীল। 2টা বল একের পর এক ব্যাগ থেকে উঠানো হল। উভয় বল একই রঙের হওয়ার সম্ভাব্যতা a/b, যেখানে a আর b সহমৌলিক। a + b এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-080.png" alt="Original printed question 2017-080 from BdMO 2017">
+  </details>
+</article><article class="q" id="2020-462" data-level="1" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q21</span>
+    <label class="done"><input type="checkbox" data-id="2020-462"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If one chooses two arbitrary, different numbers out of the set, {1, 2, 3, . . . , n − 1, n}, the probability that the numbers are successive natural numbers is 20%. Determine n.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">{1,2, 3,......n-1,n} সেটটি থেকে দৈবচয়নে 2 টি সংখ্যা নিলে তারা ক্রমিক পূর্ণ সংখ্যা হবার সম্ভাবনা 20%। n এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-462.png" alt="Original printed question 2020-462 from BdMO 2020">
+  </details>
+</article><article class="q" id="2024-363" data-level="1" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q2</span>
+    <label class="done"><input type="checkbox" data-id="2024-363"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In Leap Year, the month of February in that year has twenty-nine days. The probability that there are 53 Fridays in such a leap year can be written as a/b. Find the minimum value of a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">লিপ ইয়ার হলে সেই বছরে ফেব্রুয়ারি মাস উনত্রিশ দিনে হয়। এরকম কোনো লিপ ইয়ারে 53 টি শুক্রবার থাকার সম্ভাবনাকে a/b আকারে লেখা যায়। a + b এর সর্বনিম্ন মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-363.png" alt="Original printed question 2024-363 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-491" data-level="1" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia, Rajshahi &amp; Rangpur Q1</span>
+    <label class="done"><input type="checkbox" data-id="2026-491"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">You roll a fair six-sided die. If an even number (2, 4, 6) comes up, you receive an amount of money equal to that number. However, if an odd number (1, 3, 5) comes up, you must pay a fine of Taka 10. If you play this game many times, what will be your average profit or loss per roll?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তুমি একটি সাধারণ ছক্কা চাললে। যদি ছক্কায় জোড় সংখ্যা (2, 4, 6) ওঠে তবে তুমি সেই সংখ্যার সমান টাকা পাবে। কিন্তু যদি বিজোড় সংখ্যা (1, 3, 5) ওঠে, তবে তোমাকে 10 টাকা জরিমানা দিতে হবে। এই খেলাটি অনেকবার খেললে প্রতি দানে তোমার গড়ে কত টাকা লাভ বা ক্ষতি হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-491.png" alt="Original printed question 2026-491 from BdMO 2026">
+  </details>
+</article><article class="q" id="2017-072" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q7, Cumilla Q7</span>
+    <label class="done"><input type="checkbox" data-id="2017-072"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">There are two balls in 4 boxes A, B, C and D in a table, one red and another is blue. In a box there could be one, two or no ball. D box has fallen off from the table and there were no ball inside it. If the probability of A having only blue ball inside it can be written as p/q where p and q are co-prime positive integers. p+q=?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি টেবিলে চারটি বাক্স A,B,C এবং D তে দুইটি বল আছে , একটি লাল অপরটি নীল। কোন বাক্সে একটি দুইটি বা কোন বল নাও থাকতে পারে। টেবিল থেকে ,D বাক্স পড়ে গেল, দেখা গেল তাতে কোন বল নেই। A তে শুধু নীল বল থাকার সম্ভাবনাকে p/q আকারে প্রকাশ করা যায় যেখানে p আর q সহমৌলিক ধনাত্মক পূর্ণসংখ্যা। p+q=?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-072.png" alt="Original printed question 2017-072 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-122" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh Q3, Rajshahi Q4, Rangpur Q4</span>
+    <label class="done"><input type="checkbox" data-id="2017-122"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Your city has 2 types of people; one type owns a private car one doesn’t. Statistics show that the people with private cars are responsible for traffic jam in 40% of cases, whereas other people are responsible in only 20% of cases. Imagine in your city 40% people have private car. Now if one person in responsible for traffic jam then, What is the probability of him having a private car?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">শহরে 2 ধরনের মানুষ আছে; যাদের প্রাইভেট গাড়ি আছে এবং যাদের নেই। পরিসংখ্যানে দেখা যায় যাদের প্রাইভেট গাড়ি আছে তারা 40% ক্ষেত্রে রাস্তায় জ্যাম বাঁধায়, যেখানে সাধারণ মানুষ মাত্র 20% ক্ষেত্রে জ্যামের জন্য দায়ী। মনে কর তোমার শহরের 40% মানুষের গাড়ি আছে। এখন কোনো ব্যক্তি যদি জ্যাম বাঁধানোর জন্য দায়ী হয় তাহলে, তার প্রাইভেট গাড়ি থাকার সম্ভাবনা কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-122.png" alt="Original printed question 2017-122 from BdMO 2017">
+  </details>
+</article><article class="q" id="2019-211" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q6, Rajshahi Q6, Rangpur Q6</span>
+    <label class="done"><input type="checkbox" data-id="2019-211"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A square circumscribes a regular octagon. If a point is randomly selected inside the square region , a − b√b is the probability that it will not inside the octagonal region. Where a and b are coprime. Find a+b</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি বর্গের মধ্যে একটি সুষম অষ্টভুজ আকা হল।দৈব চয়নে একটি বিন্দু নেয়া হলে বিন্দুটি অষ্টভুজের বাহিরে কিন্তু বর্গের ভিতরে থাকবে তার সম্ভাবনা a − b√b হলে a+b এর মান কত? যেখানে হলে a,b পরস্পর সহমৌলিক সংখ্যা</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2019-211.png" alt="Original printed question 2019-211 from BdMO 2019">
+  </details>
+</article><article class="q" id="2020-443" data-level="2" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q2</span>
+    <label class="done"><input type="checkbox" data-id="2020-443"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In this years IMO a deceision has been taken that each team will be consist of 10 members. What is the probability that at least two person will have birthday in same day of the week?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">এবারের IMO তে সিদ্ধান্ত নেওয়া হল প্রতিটি দলে 10 জন করে সদস্য থাকবে। দলের অন্তত দুইজনের জন্মদিন একই বারে/সপ্তাহের একই দিনে হবার সম্ভাবনা কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-443.png" alt="Original printed question 2020-443 from BdMO 2020">
+  </details>
+</article><article class="q" id="2020-456" data-level="2" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q15</span>
+    <label class="done"><input type="checkbox" data-id="2020-456"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">There are 100 balls in a box written 1 to 100 in it. 7 person will draw one ball each from this box and each number can be drawn once only. Three persons with highest numbers will get the prize. The numbers withdrawn by the first six persons are 91,66,19,36,22 and 51. If a/b=probability of getting prize of the last person where a and b are coprime then find a+b?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি বাক্সে 1 থেকে 100 পর্যন্ত ভিন্ন ভিন্ন সংখ্যা লেখা 100টি বল আছে। 7 জন ব্যক্তির প্রত্যেকে এখান থেকে একটি করে বল তুলবে এবং একটি সংখ্যা লেখা বল একবারই উঠতে পারে। যে তিনজনের সর্বোচ্চ সংখ্যা উঠবে, সেই তিনজন পুরষ্কার পাবে। প্রথম ছয়জনের উঠানো সংখ্যাগুলো হচ্ছে 91,66,19,36,22 ও 51 । শেষ ব্যক্তির পুরষ্কার পাওয়ার সম্ভাবনা a/b হলে a+b এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-456.png" alt="Original printed question 2020-456 from BdMO 2020">
+  </details>
+</article><article class="q" id="2023-266" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 2 Q8, Paper 3 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2023-266"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Sourov randomly selected a factor of the number 1952×1971. The probability that the chosen factor is prime is expressed as a/b where are both a, b natural numbers. What is the lowest possible value of a + b?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সৌরভ দৈবচয়নে 1952×1971 সংখ্যাটির একটি উৎপাদক বাছাই করলো। বাছাইকৃত উৎপাদকটি মৌলিক হওয়ার সম্ভাবনাকে a/b আকারে প্রকাশ করা হলো যেখানে a, b উভয়েই স্বাভাবিক সংখ্যা। a + b এর সম্ভাব্য সর্বনিম্ন মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-266.png" alt="Original printed question 2023-266 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-374" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q5, Faridpur Q5</span>
+    <label class="done"><input type="checkbox" data-id="2024-374"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">From a 6 × 6 white grid, two squares are randomly colored black. Two consecutive squares are 1 unit apart from each other. The distance between two squares means the distance between their centroids. The probability of the two black squares being apart at least 3 units from each other is p/q, where p and q are co-prime. Determine p + q.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সাদা রঙের একটি 6 × 6 গ্রিড থেকে দৈবভাবে দুইটি ঘর কালো রঙ করা হলো। দুইটি পাশাপাশি ঘর 1 একক দূরত্বে আছে। দুইটি ঘরের মধ্যবর্তী দূরত্ব বলতে বর্গের ভরকেন্দ্র দুইটির মধ্যবর্তী দূরত্বকে বোঝায়। কালো ঘরদুইটি পরস্পর থেকে 3 একক বা তার বেশি দূরত্বে থাকার সম্ভাবনা p/q, যেখানে p ও q পরস্পর সহমৌলিক সংখ্যা। p + q এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-374.png" alt="Original printed question 2024-374 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-375" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q6, Faridpur Q6</span>
+    <label class="done"><input type="checkbox" data-id="2024-375"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Juty participated in a test consisting of 6 questions. Although Juty has 6 answers, she does not know which answer belongs to which question. For each question, if she can put the correct answer from the 6 choices, she will get 1 mark. The probability of her scoring 0 in that test can be expressed as a/b, where a and b are co-prime. Find the value of a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">জ্যোতির পরীক্ষায় 6 টি প্রশ্ন এসেছে এবং তার কাছে 6 টি প্রশ্নেরই উত্তর আছে কিন্তু সে জানে না, কোন প্রশ্নের উত্তর কোনটা। প্রতিটি প্রশ্নের পাশে তার কাছে থাকা 6 টি উত্তরের মধ্যে সঠিক উত্তরটি লিখলে সে 1 নম্বর করে পাবে। ঐ পরীক্ষায় তার 0 পাবার সম্ভাবনাকে a/b আকারে প্রকাশ করা যায়, যেখানে a, b সহমৌলিক। a + b এর মান বের কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-375.png" alt="Original printed question 2024-375 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-384" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Cumilla Q7, Khulna Q7</span>
+    <label class="done"><input type="checkbox" data-id="2024-384"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A dish of Kacchi Biryani is cooked with four cardamoms and then the dish is shared among Emon, Moma and Sadia equally. If the probability that Moma will get three cardamoms on his plate is p/q then find the minimum value of p + q.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চারটি এলাচ দিয়ে এক ডিশ কাচ্চি বিরিয়ানি রান্না করে সেটা ইমন, মোমা ও সাদিয়ার মাঝে সমানভাবে ভাগ করে দেয়া হলো। মোমার প্লেটে তিনটি এলাচ পড়ার সম্ভাবনা p/q হলে, p + q এর সর্বনিম্ন মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-384.png" alt="Original printed question 2024-384 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-387" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q2</span>
+    <label class="done"><input type="checkbox" data-id="2024-387"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A digital clock of 12 hour format shows the current time to be 11:57 AM. Here the product of the sum of the digits of minute and hour is 24; ((1 + 1) × (5 + 7)). For any time of the day, the probability of the product being an even number is a/b, where a and b are co-prime. Find the value of a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">12 ঘণ্টা ফরম্যাটের একটি ডিজিটাল ঘড়িতে বর্তমান সময় 11:57 AM। এখানে ঘণ্টার ও মিনিটের অঙ্কগুলোর যোগফলের গুনফল 24; ((1 + 1) × (5 + 7))। দিনের যেকোনো সময় এই গুণফল জোড় সংখ্যা হওয়ার সম্ভাবনা a/b, যেখানে a ও b পরস্পর সহমৌলিক। a + b এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-387.png" alt="Original printed question 2024-387 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-494" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia, Rajshahi &amp; Rangpur Q4</span>
+    <label class="done"><input type="checkbox" data-id="2026-494"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A clock has 12 numbers (1 to 12). You choose 3 distinct numbers randomly. The probability that the three chosen numbers lie in a semi-circle (i.e., you can cover all three with a closed half-circle arc, its two endpoints included) can be expressed as a fraction p/q in simplest form, then find (p + q).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি ঘড়িতে 1 থেকে 12 পর্যন্ত সংখ্যা আছে। তুমি দৈবচয়নে 3টি ভিন্ন সংখ্যা বাছাই করলে। বাছাইকৃত সংখ্যা 3টি একই অর্ধ-বৃত্তের মধ্যে (প্রান্তবিন্দুসহ) থাকার সম্ভাবনাকে p/q আকারে প্রকাশ করে (p + q) এর মান বের করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-494.png" alt="Original printed question 2026-494 from BdMO 2026">
+  </details>
+</article><article class="q" id="2016-045" data-level="3" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q18</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 6 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2016-045"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In triangle ABC, ∠B =90˚, ∠C=15˚ and AC = 7. A point P on AC is taken and then perpendicular lines PX, PY are drawn on AB, AC respectively. The probability of being PX.PY &gt;3 is a/b, where a and b are co-prime. b+a =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ABC সমকোণী ত্রিভুজে ∠B =90˚, ∠C=15˚ এবং AC = 7। AC এর উপর P বিন্দু নেওয়া হল। P থেকে AB ও AC এর উপর PX ও PY লম্ব আঁকি। PX.PY &gt;3 হওয়ার সম্ভাব্যতা a/b, যেখানে a ও b সহমৌলিক। b+a = ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-045.png" alt="Original printed question 2016-045 from BdMO 2016">
+  </details>
+</article><article class="q" id="2018-164" data-level="3" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q19</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q10</span>
+    <label class="done"><input type="checkbox" data-id="2018-164"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A six-spoke cart started rolling towards Noakhali from Barisal. Unfortunately, after each twist, one of its spoke breaks i.e. after the first the twist only five spoke are left, after the second twist four spoke are left.<br>In every twist, every spoke has same probability of breaking, i.e. if four spokes are left the probably of breaking for each spoke is 1/4 . If spokes from both sides of a wheel break the wheel collapses. If after three twist the probability of the wheel being collapsed is a/b (where a and b is co-prime) what is the value of a+b?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি ছয় স্পোকওয়ালা গোরুর গাড়ির চাকা বরিশাল থেকে নোয়াখালি অভিমুখে গড়াতে শুরু করে।দুর্ভাগ্যবশত, প্রতি পাকে এর একটি করে স্পোক ভেঙে যায়, অর্থাৎ, প্রথম পাকের পর এর পাঁচটি স্পোক বাকী থাকে, দ্বিতীয় পাকের পর চারটি।<br>যে কোনো পাকে প্রতি স্পোক ভাঙার সম্ভাবনা থাকে সমান, অর্থাৎ চারটি স্পোক বাকী থাকলে যে কোনো স্পোক ভাঙার সম্ভাবনা হবে 1/4।<br>এখন, চাকাটির দুইটি পাশাপাশি স্পোক ভেঙে গেলে চাকাটি অকেজো হয়ে পড়ে।তিন পাকের পর চাকাটি অকেজো হওয়ার সম্ভাব্যতা a/b হলে (a ও b সহমৌলিক) a + b এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-164.png" alt="Original printed question 2018-164 from BdMO 2018">
+  </details>
+</article><article class="q" id="2020-465" data-level="3" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q20</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q25</span>
+    <label class="done"><input type="checkbox" data-id="2020-465"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Circles A and B intersect, and points E and F are on circle B as shown. Let, quadrilateral AEBF is a square. If a/b is the probability that a randomly chosen line through point A intersects both circles where a,b both are coprime then find the value of b-a</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রের ন্যায় বৃত্ত A ও B ছেদ করে এবং E ও F বিন্দুগুলি B বৃত্তের ওপর রয়েছে I যদি চতুর্ভুজ AEBF একটি বর্গক্ষেত্র হয়, তবে A বিন্দুগামী কোন একটি একটি রেখা দৈবভাবে নির্বাচন করলে, রেখাটি উভয় বৃত্তকে ছেদ করে এমন সম্ভাবনা= a/b যেখানে a,b পরস্পর সহমৌলিক সংখ্যা? b-a এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-465.png" alt="Original printed question 2020-465 from BdMO 2020">
+  </details>
+</article><article class="q" id="2023-318" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q21</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 14 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2023-318"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Suppose you have 2023 random points on a circle. Pick any two random chords that do not have a common point on the circle. If the probability that they don’t intersect is a/b then what is the value of a² + b²?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তোমার কাছে একটি বৃত্তের উপর 2023টি দৈব বিন্দু আছে। দৈবভাবে দুইটি জ্যা নির্বাচন করো যাদের বৃত্তের উপর কোন সাধারণ বিন্দু নেই।জ্যা দুটির পরস্পরকে বৃত্তের ভেতরে ছেদ না করার সম্ভাবনা a/b হলে, a² + b² এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-318.png" alt="Original printed question 2023-318 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-324" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q22</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 15 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2023-324"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Suppose you have 2023 random points on a circle. Pick any two random chords that do not have a common point on the circle. If the probability that they don’t intersect is a/b then what is the value of a² + b²?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ধরো তোমার কাছে একটি বৃত্তের উপর 2023টি দৈব বিন্দু রয়েছে। এদের ব্যবহার করে 2টি জ্যা নিতে হবে যেন তারা বৃত্তের উপরে ছেদ না করে। সেই ক্ষেত্রে এরা সমান্তরাল হবার সম্ভাবনা a/b হলে, a² + b² এর মান কত?</p></div>
+    <div class="note"><b>Note:</b> The Bangla version of this paper asks for the probability that the chords are parallel; the English version asks for the probability that they don’t intersect.</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-324.png" alt="Original printed question 2023-324 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-349" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q23</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 18 Q6, Paper 19 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2023-349"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Shakur has 3 dice. Two white and one red. With these three dices, Shakur will play a game. If he rolls two white dice and gets six on both of them then he wins, otherwise he loses. If he gets one by rolling red dice then he will tell lie. That is, he will lie about winning or losing. However, if he gets some number other than 1 then he will tell truth. Shakur rolls three dice and tells Nafis that he won. The probability that Shakur actually won is a/b where a and b are co-prime. What is the value of a² + b²</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">শাকুরের কাছে তিনটি ছক্কা রয়েছে । দুইটি সাদা এবং একটি লাল, এই তিনটা ছক্কা দিয়ে শাকুর একটি খেলা খেলবে। যদি সে সাদা ছক্কা দুইটি নিক্ষেপ করে এবং দুইটি ছক্কাতেই ছয় সংখ্যাটি উঠে তাহলে সে বিজয়ী হবে। অন্যথায় হেরে যাবে। শাকুর লাল ছক্কা নিক্ষেপ করে যদি 1 সংখ্যাটি পায় তাহলে সে মিথ্যা কথা বলবে। অর্থাৎ সে খেলাটিতে জিতেছে নাকি হেরেছে সে ব্যাপারে মিথ্যা কথা বলবে। আর যদি লাল ছক্কা নিক্ষেপ করে অন্য কোনো সংখ্যা পায় তাহলে সে সত্য কথা বলবে। শাকুর তিনটি ছক্কা নিক্ষেপ করে নাফিসকে জানালো যে সে আমি খেলাটিতে জিতেছে। শাকুর আসলেই খেলাটিতে জিতেছে এর সম্ভাবনা a/b যেখানে এবং a ও b পরস্পর সহমৌলিক। তাহলে a² + b² এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-349.png" alt="Original printed question 2023-349 from BdMO 2023">
+  </details>
+</article><article class="q" id="2026-506" data-level="3" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q24</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh &amp; Barishal Q8</span>
+    <label class="done"><input type="checkbox" data-id="2026-506"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In an organization, 2026 doctors and 2027 engineers stand in a line. The boss’s rule is that as he walks from the beginning to the end of the line, at any position the total number of engineers from the start to that position must always be greater than the total number of doctors from the start to that same position. Due to lack of time, everyone stood in the line randomly. The probability that they accidentally followed this rule can be written as a/b, where a and b are coprime. Find (a + b).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি প্রতিষ্ঠানে 2026 জন ডাক্তার এবং 2027 জন ইঞ্জিনিয়ার একটি লাইনে দাঁড়ায়। বসের নিয়ম হলো, লাইনের শুরু থেকে শেষ পর্যন্ত হাঁটার সময় যেকোনো অবস্থানে দাঁড়িয়ে থাকা লাইনের শুরু থেকে সেই অবস্থান পর্যন্ত মোট ইঞ্জিনিয়ারের সংখ্যা সবসময় মোট ডাক্তারের সংখ্যার চেয়ে বেশি হতে হবে। কিন্তু সময়ের অভাবে সবাই এলোমেলোভাবে লাইনে দাঁড়ায়। তারা অনিচ্ছাকৃতভাবে এই নিয়মটি মেনে দাঁড়ানোর সম্ভাবনা a/b আকারে প্রকাশ করা যায়, যেখানে a ও b সহমৌলিক। (a+b) নির্ণয় কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-506.png" alt="Original printed question 2026-506 from BdMO 2026">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="counting-basics.html">❮ Previous</a><a class="nav-btn" href="sequences-series.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

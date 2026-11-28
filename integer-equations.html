@@ -1,0 +1,443 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Integer (Diophantine) Equations – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a class="active" href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="solid-geometry-3d.html">❮ Previous</a><a class="nav-btn" href="advanced-counting.html">Next ❯</a></div>
+<h1>Integer (Diophantine) Equations <span class="h-bn">পূর্ণসংখ্যার সমীকরণ</span></h1>
+<p class="lead">Equations where the unknowns must be integers: factoring tricks, bounding and parity.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>Factor: xy + x + y = N becomes (x + 1)(y + 1) = N + 1</li><li>Difference of squares: x² − y² = (x − y)(x + y)</li><li>Bound the variables, then check a few cases</li><li>ax + by: the largest impossible score is ab − a − b (for coprime a, b)</li></ul></div>
+<div class="stats">
+  <div><b>17</b> questions</div>
+  <div><b>3</b> easy</div><div><b>11</b> medium</div><div><b>3</b> hard</div>
+  <div class="progress" data-sec="integer-equations"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2016">2016</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2018-167" data-level="1" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 4 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2018-167"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In a certain game there are two methods of scoring. In the method A a player can get 8 points and in the method B a player can get 5 points. What is the maximum impossible number to score using these two methods.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">কোনো একটা খেলায় দুই ভাবে স্কোর করা যায়।A পদ্ধতিতে স্কোর করলে 8 পয়েন্ট পাওয়া যায় আর B পদ্ধতিতে স্কোর করলে 5 পয়েন্ট পাওয়া যায়।এই খেলায় সর্বোচ্চ কত স্কোর করা অসম্ভব?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-167.png" alt="Original printed question 2018-167 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-216" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q1</span>
+    <label class="done"><input type="checkbox" data-id="2019-216"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many pairs of natural numbers satisfy the equation x + y = 6?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">x + y = 6 স্বাভাবিক সংখ্যায় এর কতগুলো সমাধান জোর সম্ভব?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-216.png" alt="Original printed question 2019-216 from BdMO 2019">
+  </details>
+</article><article class="q" id="2023-332" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 16 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2023-332"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If the difference of squares of two positive integers is equal to 23 then what is the reminder if the multiplication of that two positive integers are divided by 100?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">দুটি ধনাত্মক পূর্ণ সংখ্যার বর্গের বিয়োগফল এর মান 23 হলে সংখ্যাদ্বয়ের গুণফলকে 100 দ্বারা ভাগ করলে ভাগশেষ কত থাকবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-332.png" alt="Original printed question 2023-332 from BdMO 2023">
+  </details>
+</article><article class="q" id="2016-010" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2016-010"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If, aⁿ⁻¹=aⁿ-1, then a+n=? a,n are integers.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">aⁿ⁻¹=aⁿ-1 হলে a+n=? a,n পূর্ণসংখ্যা।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-010.png" alt="Original printed question 2016-010 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-012" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2016-012"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">x² - 8y = 4x; here x is not a multiple of 8. If x, y are two natural numbers, what is the lowest value of y?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">x² - 8y = 4x; x সংখ্যাটি 8 এর গুনিতক নয়। x, y যদি স্বাভাবিক সংখ্যা হয় তবে y এর সর্বনিম্ন মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-012.png" alt="Original printed question 2016-012 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-024" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2016-024"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many integer solution of (x² − y²) = 2000² are there?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">(x² − y²) = 2000² এর কতগুলো পূর্ণসাংখ্যিক সমাধান আছে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-024.png" alt="Original printed question 2016-024 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-070" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q5, Cumilla Q5</span>
+    <label class="done"><input type="checkbox" data-id="2017-070"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Three non-negative integers (x, y, z) satisfy 34x + 51y = 6z. If y and z are primes, what is x+y+z?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">34x + 51y = 6z ; x, y, z প্রত্যেকেই অঋণাত্মক পূর্ণসংখ্যা এবং y, z মৌলিক সংখ্যা হলে x+y+z এর মান কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-070.png" alt="Original printed question 2017-070 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-075" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q10, Cumilla Q10</span>
+    <label class="done"><input type="checkbox" data-id="2017-075"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many ordered pairs of integers (x, y) satisfy x² + 2y = xy?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">এমন কতগুলো স্বাভাবিক সংখ্যার জোড়া (x, y) রয়েছে, যারা x² + 2y = xy সমীকরণটি সিদ্ধ করে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-075.png" alt="Original printed question 2017-075 from BdMO 2017">
+  </details>
+</article><article class="q" id="2022-245" data-level="2" data-year="2022">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2022</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q3</span>
+    <label class="done"><input type="checkbox" data-id="2022-245"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">x and y are non-negative integers such that x &gt; y and x + y + xy = 2022. Find the sum of all possible values of (x + y).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">x ও y অঋণাত্মক পূর্ণসংখ্যা যেন x &gt; y এবং x + y + xy = 2022 হয়। (x + y) এর সম্ভাব্য সকল মানের সমষ্টি নির্ণয় কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2022-245.png" alt="Original printed question 2022-245 from BdMO 2022">
+  </details>
+</article><article class="q" id="2023-317" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 14 Q3, Paper 15 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2023-317"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many ways can 2023 be written as the sum of at least 2 consecutive positive odd numbers?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">2023 কে কতভাবে অন্তত 2 টি ধনাত্মক বিজোড় পূর্ণসংখ্যার যোগফল আকারে প্রকাশ করা যায়?</p></div>
+    <div class="note"><b>Note:</b> The Bangla version does not say “consecutive”; the English version does.</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-317.png" alt="Original printed question 2023-317 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-353" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 19 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2023-353"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">1/p + 1/q = 2023<br>How many integer solutions (p, q) does the equation have?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1/p + 1/q = 2023<br>সমীকরণটির কতগুলো পূর্ণসাংখ্যিক সমাধানজোট (p, q) রয়েছে।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-353.png" alt="Original printed question 2023-353 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-423" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh Q6</span>
+    <label class="done"><input type="checkbox" data-id="2024-423"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A quiz competition consists of small questions of 6 points each and large questions of 10 points each. How many different numbers of questions can be answered for scoring 2024 points?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি কুইজ প্রতিযোগিতায় প্রতিটি ছোট প্রশ্নের জন্য 6 পয়েন্ট এবং প্রতিটি বড় প্রশ্নের জন্য 10 পয়েন্ট থাকে। 2024 পয়েন্ট স্কোর করার জন্য কতগুলো ভিন্ন সংখ্যক প্রশ্নের উত্তর দেওয়া যেতে পারে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-423.png" alt="Original printed question 2024-423 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-477" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram &amp; Cumilla Q4</span>
+    <label class="done"><input type="checkbox" data-id="2026-477"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A ”Perfect Box” is a rectangular cuboid with integer side lengths x, y, z (where 1 ≤ x ≤ y ≤ z). The ”Perfect” property is that its numeric Volume is exactly equal to its numeric Total Surface Area. Find the number of distinct ”Perfect Boxes” that exist mathematically.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি ”পারফেক্ট বাক্স” হলো এমন একটি আয়তাকার ঘনবস্তু যার বাহুর দৈর্ঘ্যগুলো পূর্ণসংখ্যা x, y, z (যেখানে 1 ≤ x ≤ y ≤ z)। এর বিশেষত্ব হলো এর আয়তন (Volume) সাংখ্যিকভাবে তার সমগ্র তলের ক্ষেত্রফলের সমান। মোট কতগুলো ভিন্ন আকৃতির ”পারফেক্ট বাক্স” সম্ভব?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-477.png" alt="Original printed question 2026-477 from BdMO 2026">
+  </details>
+</article><article class="q" id="2026-508" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q2</span>
+    <label class="done"><input type="checkbox" data-id="2026-508"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The radius of a circle is R = 38808, and the semi-axes of an ellipse are given as a and b. If a and b are positive integers, how many such ellipses are possible whose area is equal to the area of the said circle? (Here a &gt; b)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি বৃত্তের ব্যাসার্ধ R = 38808 এবং একটি উপবৃত্তের অর্ধ অক্ষদ্বয় a ও b দেওয়া আছে। যদি a ও b ধনাত্মক পূর্ণসংখ্যা হয়, তবে কতটি এমন উপবৃত্ত সম্ভব যাদের ক্ষেত্রফল উক্ত বৃত্তটির ক্ষেত্রফলের সমান? (এখানে a &gt; b)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-508.png" alt="Original printed question 2026-508 from BdMO 2026">
+  </details>
+</article><article class="q" id="2017-054" data-level="3" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q9, Mymensingh Q9</span>
+    <label class="done"><input type="checkbox" data-id="2017-054"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">1 + 2^(4−3m²−n²) = 2^(k+4−4m²) + 2^(n²+k−m²)<br>Here m, n are positive integers. k is an odd integer and 0 &lt; k &lt; 100 . How many values of k are there for each of which there are two solution pairs (m, n)?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1 + 2^(4−3m²−n²) = 2^(k+4−4m²) + 2^(n²+k−m²)<br>যেখানে m, n ধনাত্মক পূর্ণসংখ্যা। k বিজোড় পূর্ণসংখ্যা এবং 0 &lt; k &lt; 100। k এর এমন কতগুলো মান আছে যার প্রতিটির জন্য দুইটি সমাধান জোড় (m, n) পাওয়া যায় ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-054.png" alt="Original printed question 2017-054 from BdMO 2017">
+  </details>
+</article><article class="q" id="2023-309" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 12 Q3, Paper 13 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2023-309"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Find the largest value of aᵇ such that the positive integers a, b &gt; 1, satisfies bᵃ + 1/aᵇ = (5330−bᵃ−aᵇ)/aᵇ</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">aᵇ এর বৃহত্তম মান বের করো যেখানে ধনাত্মক পূর্ণসংখ্যা a, b &gt; 1, bᵃ + 1/aᵇ = (5330−bᵃ−aᵇ)/aᵇ কে সিদ্ধ করে।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-309.png" alt="Original printed question 2023-309 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-337" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 17 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2023-337"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">x and y are two integers such that x + y is not 0. How many (x, y) pairs are possible such that (x²+y²)/(x+y) = 10</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">x এবং y দুটি পূর্ণসংখ্যা যেন (x + y) এর মান 0 না হয়। এমন কতগুলো (x, y) জোড় সম্ভব যেন, (x²+y²)/(x+y) = 10</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-337.png" alt="Original printed question 2023-337 from BdMO 2023">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="solid-geometry-3d.html">❮ Previous</a><a class="nav-btn" href="advanced-counting.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

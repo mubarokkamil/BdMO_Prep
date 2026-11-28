@@ -1,0 +1,989 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Circles – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a class="active" href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="quadrilaterals-polygons.html">❮ Previous</a><a class="nav-btn" href="shaded-areas.html">Next ❯</a></div>
+<h1>Circles <span class="h-bn">বৃত্ত</span></h1>
+<p class="lead">Chords, tangents, inscribed angles, incircles, circumcircles and cyclic quadrilaterals.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>Angle in a semicircle is 90°</li><li>Tangent ⟂ radius at the point of contact; two tangents from a point are equal</li><li>Power of a point: PA × PB = PC × PD = (tangent)²</li><li>Incircle radius r = Area ÷ semi-perimeter</li></ul></div>
+<div class="stats">
+  <div><b>43</b> questions</div>
+  <div><b>6</b> easy</div><div><b>23</b> medium</div><div><b>14</b> hard</div>
+  <div class="progress" data-sec="circles"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2016">2016</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2020">2020</option><option value="2021">2021</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2016-011" data-level="1" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2016-011"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The radius of the circle of the figure is 25. AB=14, OC is perpendicular on AB. If the area of the circle whose diameter is CD is π/a then a=?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রের বৃত্তটির ব্যাসার্ধ 25, AB=14, OC, AB এর উপর লম্ব। CD কে ব্যাস ধরে আঁকা বৃত্তের ক্ষেত্রফল π/a হলে a=?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2016-011.png" alt="Original printed question 2016-011 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-108" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q2, Moulvibazar Q3, Jashore Q2</span>
+    <label class="done"><input type="checkbox" data-id="2017-108"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In a triangle DEF, the incircle touches EF, FD, DE at A, B, C respectively. CD=4, AE=6, BF=7. What is the perimeter of the triangle?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">DEF ত্রিভুজে, অন্তঃবৃত্ত EF, FD, DE কে যথাক্রমে A, B, C তে স্পর্শ করে। CD=4, AE=6, BF=7 ত্রিভুজের পরিসীমা কত ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-108.png" alt="Original printed question 2017-108 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-149" data-level="1" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2018-149"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">∠BAE = 120°, ∠ADB = 25°, ∠ABE =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">∠BAE = 120°, ∠ADB = 25°, ∠ABE =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2018-149.png" alt="Original printed question 2018-149 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-185" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Bagerhat Q1, Bogura Q1, Cumilla Q1, Faridpur Q1</span>
+    <label class="done"><input type="checkbox" data-id="2019-185"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The diametre of a circle is AB . A point C is taken on the circle such that AC=BC . What is the value of ∠ACB ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি বৃত্তের ব্যাস AB।বৃত্তের উপর একটি বিন্দু C নেয়া হল যেন, AC = BC হয়।∠ACB এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-185.png" alt="Original printed question 2019-185 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-198" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q4, Sylhet Q4</span>
+    <label class="done"><input type="checkbox" data-id="2019-198"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A starving snake started to eat its own tail after making itself a circle. If it has a primary length of 1 meter and eats up 5 cm of its tail every minute, what is the time required to reduce the radius of the circle to half?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি ক্ষুধার্ত সাপ কোনো খাবার না পেয়ে নিজেকে বৃত্তাকার করে নিজের লেজ খাওয়া শুরু করলো। এর প্রাথমিক দৈর্ঘ্য 1 মিটার এবং প্রতি মিনিটে 5cm লেজ খেলে বৃত্তের ব্যাসার্ধ অর্ধেক হতে কত সময় লাগবে ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-198.png" alt="Original printed question 2019-198 from BdMO 2019">
+  </details>
+</article><article class="q" id="2020-448" data-level="1" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q7, Online round Q24</span>
+    <label class="done"><input type="checkbox" data-id="2020-448"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The perimeter and the area of triangle ABC are equal. A circle that touches the sides AB, BC and CA is drawn inside triangle ABC. What is the radius of that circle?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ত্রিভুজ ABC এর পরিসীমা আর ক্ষেত্রফল সমান। ত্রিভুজ ABC এর ভিতরে এমন একটা বৃত্ত আঁকা হল যেটি AB, BC আর CA-কে স্পর্শ করে। সেই বৃত্তের ব্যাসার্ধ কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-448.png" alt="Original printed question 2020-448 from BdMO 2020">
+  </details>
+</article><article class="q" id="2016-003" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 1 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2016-003"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">PQR is an isosceles triangle where PQ = PR. X is point on the circumcircle of ΔPQR, such that it being in the opposite region of P with respect to QR. The normal drawn from the point P on XR intersects XR at point Y. If XY=10, then find the value of QX+RX.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">PQR একটি সমদ্বিবাহু ত্রিভুজ যেখানে PQ=PR। PQR ত্রিভুজের পরিবৃত্তে QR এর যেপাশে P আছে, তার বিপরীত পাশে পরিবৃত্তের পরিধিতে X একটি বিন্দু। P থেকে XR এর ওপর অঙ্কিত লম্ব XR কে Y বিন্দুতে ছেদ করে। XY = 10 হলে QX+ RX = ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-003.png" alt="Original printed question 2016-003 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-015" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2016-015"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the diagram AB=2√3 is a diameter. CD is a tangent at the point B. If ∠PBC = 150° then AP=?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে, AB=2√3 একটি ব্যাস। B বিন্দুতে CD একটি স্পর্শক। যদি ∠PBC = 150°, তাহলে AP=?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2016-015.png" alt="Original printed question 2016-015 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-021" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2016-021"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the figure, ABCD is a parallelogram such that, AC is perpendicular to BD and ∠BAD+ ∠BCD = 180°. F is on AD such that, CD=DF. What is the value of ∠AFC?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে ABCD একটি সামন্তরিক, AC, BD এর উপর লম্ব এবং ∠BAD + ∠BCD = 180°। F, AD এর উপর অবস্থিত যেন CD=DF হয়. তাহলে ∠AFC = ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2016-021.png" alt="Original printed question 2016-021 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-023" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2016-023"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In figure PE is a tangent. If PA = 12, AB/CD=1/2 , then PC =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে PE স্পর্শক। PA = 12 , AB/CD=1/2 হলে PC=?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2016-023.png" alt="Original printed question 2016-023 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-037" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 5 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2016-037"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In figure, if the distance between two small circles is 96, what will be the distance between two large circles?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে ছোট বৃত্তগুলোর কেন্দ্রের দূরত্ব 96হয় তাহলে বড় বৃত্তগুলোর কেন্দ্রের দূরত্ব কত ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2016-037.png" alt="Original printed question 2016-037 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-042" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 6 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2016-042"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In ABCD rectangle where AB=17. The semicircle drawn by considering AB as diameter intersects CD at P and Q points. If AP=15, then find the area of ABCD.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ABCD আয়তক্ষেত্রে AB=17। AB কে ব্যাস ধরে আঁকা অর্ধবৃত্ত CD কে দুইটি বিন্দু P ও Q তে ছেদ করে। AP=15 হলে ABCD এর ক্ষেত্রফল কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-042.png" alt="Original printed question 2016-042 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-090" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Cox&#x27;s Bazar Q4, Feni Q4</span>
+    <label class="done"><input type="checkbox" data-id="2017-090"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the figure, O is the center of the circle. AB=BC, OD=7, radius of the circle is 25. OD and AC are perpendicular. What is the area of triangle ABC?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে O বৃত্তের কেন্দ্র। AB=BC, OD=7, বৃত্তের ব্যাসার্ধ 25. ABC ত্রিভুজের ক্ষেত্রফল কত? OD ও AC পরস্পর লম্ব।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2017-090.png" alt="Original printed question 2017-090 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-156" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2018-156"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">From point P two tangents PA, PBare drawn. They create 120° angle at the center. C is a point on the circle which is situated at eqaul distance from A, B and C is located on the same side of P. ∠CAO=?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">P বিন্দু থেকে একটি বৃত্তের উপর দুটি স্পর্শক PA, PB আঁকা হল।যারা কেন্দ্রে 120° কোণ তৈরি করে। বৃত্তের উপর C একটি বিন্দু যা A, B থেকে সমদূরবর্তী এবং P বৃত্তটির যে পাশে অবস্থিত সেই একই পাশে C অবস্থিত।∠CAO=?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-156.png" alt="Original printed question 2018-156 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-203" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q9, Dhaka Q9, Sylhet Q9</span>
+    <label class="done"><input type="checkbox" data-id="2019-203"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The value of area and perimeter of ΔABC is equal. A circle is drawn inside ΔABC such that the circle touches AB,BC and CA all three sides. What is the radius of the circle?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ΔABC এর ক্ষেত্রফল ও পরিসীমার মান সমান।ΔABC এর ভিতরে এমন একটি বৃত্ত আঁকা হল যে বৃত্তটি AB, BC ও CA তিনটি বাহুকেই স্পর্শ করে।বৃত্তটির ব্যাসার্ধ কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-203.png" alt="Original printed question 2019-203 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-204" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q10, Dhaka Q10, Sylhet Q10</span>
+    <label class="done"><input type="checkbox" data-id="2019-204"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Suppose ΔABC and ΔDEF are equilateral triangles with I1 and I2 being their respective incircles. What is the ratio between the area of I1 and that of I2?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">পাশের চিত্রে, ΔABC ও ΔDEF সমবাহু ত্রিভুজ। I1 ও I2 যথাক্রমে ΔABC ও ΔDEF এর অন্তর্বৃত্ত। I1-এর ক্ষেত্রফল I2-এর ক্ষেত্রফল অপেক্ষা কতগুণ বেশি?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2019-204.png" alt="Original printed question 2019-204 from BdMO 2019">
+  </details>
+</article><article class="q" id="2020-458" data-level="2" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q17</span>
+    <label class="done"><input type="checkbox" data-id="2020-458"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A convex quadrilateral ABCD with sides AB=3, BC=9, CD=7, and DA = 8 is divided by a diagonal AC into two triangles. A circle is inscribed in each of the obtained two triangles. These circles touch the diagonal at points E and F. EF=a/b Find a+b</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ABCD একটি উত্তল চতুর্ভুজ যার AB=3, BC=9, CD=7 এবং DA=8 এবং AC কর্ণ এটিকে দুইটি ত্রিভুজে ভাগ করে। একটি করে বৃত্ত দুইটি ত্রিভুজের মধ্যে অন্তর্নিহিত রয়েছে। এই বৃত্ত দুইটি কর্ণটিকে E এবং F বিন্দুতে স্পর্শ করে। EF=a/b হলে a+b এর মান বের কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2020-458.png" alt="Original printed question 2020-458 from BdMO 2020">
+  </details>
+</article><article class="q" id="2020-461" data-level="2" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q18</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q20</span>
+    <label class="done"><input type="checkbox" data-id="2020-461"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In a right angle triangle ABC , AC=6 and CB=4, we construct a halfcircle with center on the hypotenuse and being tangent to the rectangular sides. If the radius of the semi circle is a/b where a,b are co-prime ,determine a+b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ABC একটি সমকোণী ত্রিভুজ যেখানে AC=6 এবং CB=4। একটি অর্ধবৃত্ত অংকন করা হলো আর কেন্দ্র অতিভুজের উপর অবস্থিত এবং অর্ধবৃত্তটি অপর দুই বাহুকে স্পর্শ করে।যদি অর্ধবৃত্তটি ব্যাসার্ধ a/b হয় যেখানে a,b পরস্পর সহমৌলিক সংখ্যা তাহলে a+b এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2020-461.png" alt="Original printed question 2020-461 from BdMO 2020">
+  </details>
+</article><article class="q" id="2020-464" data-level="2" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q19</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q23</span>
+    <label class="done"><input type="checkbox" data-id="2020-464"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the figure AD is the diameter of a circle with center M. The two points B and C are on the circle in such a way that AC is perpendicular to BM and angle ∠CAD=50°. AC and BD intersects at point E, then ∠CED = ? (shown on the figure).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে AD হচ্ছে একটি বৃত্তের ব্যাস যার কেন্দ্র M। দুইটি বিন্দু B এবং C এমনভাবে নেয়া হলো যেন AC, BM এর উপর লম্ব হয় এবং ∠CAD=50°। যদি AC এবং BD পরস্পরকে E বিন্দুতে ছেদ করে তাহলে ∠CED এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2020-464.png" alt="Original printed question 2020-464 from BdMO 2020">
+  </details>
+</article><article class="q" id="2021-239" data-level="2" data-year="2021">
+  <div class="q-head">
+    <span class="q-num">Q20</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2021</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q5</span>
+    <label class="done"><input type="checkbox" data-id="2021-239"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the figure, AP = 6, BP = 5, CQ = 7, DQ = 12, PQ = 27. What is the length of RS? (3 points)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ছবিতে, AP = 6, BP = 5, CQ = 7, DQ = 12, PQ = 27। RS-এর দৈর্ঘ্য কত? (3 পয়েন্ট)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2021-239.png" alt="Original printed question 2021-239 from BdMO 2021">
+  </details>
+</article><article class="q" id="2023-260" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q21</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 2 Q2, Paper 3 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2023-260"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In a cyclic quadrilateral ABCD, AD = AB, AD||BC, AC = 4√2 then AB =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ABCD বৃত্তস্থ চতুর্ভুজে AD = AB, AD||BC, AC = 4√2 হলে AB =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-260.png" alt="Original printed question 2023-260 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-281" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q22</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 6 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2023-281"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">ΔPAB is a triangle where PA = PB and inscribed circle has center O and radius 5. PA, AB, PB touches the circle respectively at D, E, F points and ∠DOF = 120°. The perimeter of ΔPAB can be written as a√3 . What is the value of a?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ΔPAB একটি ত্রিভুজ যেখানে PA = PB এবং অন্তর্লিখিত বৃত্তের কেন্দ্র O এবং ব্যাসার্ধ 5। PA, AB, PB বৃত্তকে যথাক্রমে D, E, F বিন্দুতে স্পর্শ করে এবং ∠DOF = 120°। ΔPAB এর পরিসীমাকে a√3 আকারে প্রকাশ করা যায়। a এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-281.png" alt="Original printed question 2023-281 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-300" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q23</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 10 Q2, Paper 11 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2023-300"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the given figure, OAB is an arc with coordinates at its midpoint (3, 45°). If it is an incircle of an equilateral triangle, the area can be written as a√b, where a, b are coprimes. a + b =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে OAB একটি বৃত্তচাপ, যার মধ্যবিন্দুর স্থানাংক (3, 45°)। বৃত্তটি একটি সমবাহু ত্রিভুজে অন্তর্লিখিত হলে সেই ত্রিভুজটির ক্ষেত্রফল যদি a√b আকারের হয়, যেখানে a, b সহমৌলিক, তবে a + b =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-300.png" alt="Original printed question 2023-300 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-352" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q24</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 19 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2023-352"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">AB and AC are tangent to the circle at B and C respectively. CE is perpendicular to the diameter BD. AB = 10, CE = 5 and BE = 7. The area of the circle can be expressed as πa/b where a and b are co-primes. Find the value of a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">AB এবং AC যথাক্রমে বৃত্তের B ও C বিন্দুতে স্পর্শক। CE, ব্যাস BD এর উপর লম্ব। AB = 10, CE = 5 এবং BE = 7। বৃত্তটির ক্ষেত্রফলকে πa/b আকারে প্রকাশ করা যায় যেখানে a ও b সহমৌলিক। a + b এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-352.png" alt="Original printed question 2023-352 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-357" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q25</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q4, Feni Q4, Rajshahi Q4</span>
+    <label class="done"><input type="checkbox" data-id="2024-357"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A cyclic trapezium is drawn whose circumcircle has a radius of 10. What is the maximum possible area of the trapezium if the perpendicular distance of the parallel sides of the trapezium is 12 ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি বৃত্তস্থ ট্রাপিজিয়াম আঁকা হলো, যার পরিবৃত্তটির ব্যাসার্ধ 10। ট্রাপিজিয়ামটির সমান্তরাল বাহুদ্বয়ের লম্বদূরত্ব 12 হলে, ট্রাপিজিয়ামটির ক্ষেত্রফল সর্বোচ্চ কত হওয়া সম্ভব?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-357.png" alt="Original printed question 2024-357 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-385" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q26</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Cumilla Q8, Khulna Q8</span>
+    <label class="done"><input type="checkbox" data-id="2024-385"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the figure, the radius of the smaller circle is two-thirds of the radius of the larger circle. The ratio of the length of the sides of the rectangle a/b can be written as (x+y√z)/z, where x, y and x, z are co-primes. Find the value of z.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে, ছোট বৃত্তের ব্যাসার্ধ বড় বৃত্তের ব্যাসার্ধের দুই-তৃতীয়াংশ। আয়তক্ষেত্রের বাহুদ্বয়ের দৈর্ঘ্যের অনুপাত a/b কে (x+y√z)/z আকারে লেখা যায়, যেখানে x, y ও x, z সহমৌলিক। z এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-385.png" alt="Original printed question 2024-385 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-427" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q27</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Narayanganj Q2</span>
+    <label class="done"><input type="checkbox" data-id="2024-427"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In this figure, a circle is inscribed in an equilateral triangle and a large square is inscribed in that circle. The area of the large square is twice the area of the small square. If the length of one side of the small square is 1 unit, then the ratio of the areas of the triangle and the circle can be written as a√3/π . Determine the value of a².</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে, সমবাহু ত্রিভুজটিতে অন্তর্লিখিত বৃত্তে অন্তর্লিখিত একটি বড় বর্গ রয়েছে, যার ক্ষেত্রফল ছোট বর্গের ক্ষেত্রফলের দ্বিগুণ। ছোট বর্গের এক বাহুর দৈর্ঘ্য 1 একক হলে, ত্রিভুজ ও বৃত্তটির ক্ষেত্রফলদ্বয়ের অনুপাত কে a√3/π আকারে লেখা যায়। a² এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-427.png" alt="Original printed question 2024-427 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-435" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q28</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Sylhet Q2</span>
+    <label class="done"><input type="checkbox" data-id="2024-435"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">O is the center of the incircle of ΔABC and OM is perpendicular to DM. If the area of ΔABC is 96, then find is the area of the shaded region.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">O হলো ΔABC এর অন্তঃবৃত্তের কেন্দ্র এবং OM, DM এর উপর লম্ব। ΔABC এর ক্ষেত্রফল 96 হলে, গাঢ় চিহ্নিত অংশের ক্ষেত্রফল নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-435.png" alt="Original printed question 2024-435 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-481" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q29</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram &amp; Cumilla Q8</span>
+    <label class="done"><input type="checkbox" data-id="2026-481"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">ABCD is a square in which a circle is inscribed. The circle touches the four sides of the square at four points– AB at E, BC at F, CD at G, and DA at H. A point P is taken on the side AD. Then, a line is drawn through point F parallel to CP, which intersects the side BA at point K. Let O be the center of the inscribed circle of square ABCD. Find the measure of ∠KOP.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ABCD একটি বর্গ, যার মধ্যে একটি বৃত্ত অঙ্কিত আছে। বৃত্তটি বর্গটির চারটি বাহুকে চারটি বিন্দুতে স্পর্শ করেছে— AB-কে E বিন্দুতে, BC-কে F বিন্দুতে, CD-কে G বিন্দুতে, এবং DA-কে H বিন্দুতে। AD রেখাংশে একটি P বিন্দু নেওয়া হলো। এরপর F বিন্দু দিয়ে CP রেখার সমান্তরাল একটি রেখা আঁকা হলো, যা BA রেখাকে K বিন্দুতে ছেদ করেছে। ধরা যাক, O হলো বর্গ ABCD-এর অন্তর্লিখিত বৃত্তের কেন্দ্র। ∠KOP এর পরিমাপ নির্ণয় কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2026-481.png" alt="Original printed question 2026-481 from BdMO 2026">
+  </details>
+</article><article class="q" id="2016-006" data-level="3" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q30</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 1 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2016-006"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Two tangent PQ and PR are drawn from external point P to a circle with center O; where Q, R are not the point of tangency. Q, R are two points such that PQ=PR and O is the midpoint of the line QR. X, Y are two points situated on PQ and PR respectively in such a way so that XY is a tangent to the circle. If QR=12. Then find the value of QX.RY.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">O কেন্দ্রবিশিষ্ট বৃত্তের বাইরের P বিন্দু থেকে বৃত্তটিতে দুটি স্পর্শক PQ ও PR আঁকা হল। যেখানে Q, R স্পর্শবিন্দু নয়। Q, R এমন দুটি বিন্দু যেন PQ=PR এবং O বিন্দু QR সরলরেখাটির মধ্যবিন্দু। X, Y যথাক্রমে PQ ও PR এর ওপর এমনভাবে অবস্থিত যেন XY বৃত্তটির একটি স্পর্শক। QR = 12 হলে QX.RY =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-006.png" alt="Original printed question 2016-006 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-083" data-level="3" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q31</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q8</span>
+    <label class="done"><input type="checkbox" data-id="2017-083"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Circles of radii 5, 5, 8 and m/n are mutually externally tangent to all the circles , where m and n are relatively prime positive integers. Find m+n.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">5, 5, 8 এবং m/n ব্যাসার্ধের বৃত্তসমূহ পরস্পরের সাথে বহিঃস্পর্শ করে আছে, যেখানে m ও n পরস্পর সহমৌলিক। m+n = ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2017-083.png" alt="Original printed question 2017-083 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-114" data-level="3" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q32</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q8, Moulvibazar Q9, Jashore Q8</span>
+    <label class="done"><input type="checkbox" data-id="2017-114"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">AC is the inner bisector of ∠DAB. DP is the tangent. DP=15. CD can be expressed as 15√a/√b. AD=12, AB =14 and a,b are coprime. a+b= ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">AC, ∠DABএর অন্তঃদ্বিখন্ডক।DP স্পর্শক। DP = 15, CDকে 15√a/√b আকারে প্রকাশ করা যায়। AD=12, AB =14। a,b সহমৌলিক।a+b=?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2017-114.png" alt="Original printed question 2017-114 from BdMO 2017">
+  </details>
+</article><article class="q" id="2019-217" data-level="3" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q33</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q4</span>
+    <label class="done"><input type="checkbox" data-id="2019-217"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">ΔABC is an equilateral triangle. Three circles of same size are drawn taking centre at P,Q and R inside the triangle. Three triangles touch each other. Again, P centred circle touches sides AB and AC. Q centred circle touches sides AC and BC. R centred circle touches sides AB and BC. Now,ΔABC/ΔPQR=a+b√3, then a+b=?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ΔABC একটি সমবাহু ত্রিভুজ ।ত্রিভুজের ভিতরে P, Q ও R কেন্দ্রবিশিষ্ট তিনটি সমান আকারের বৃত্ত আঁকা হল। বৃত্ত তিনটি পরস্পরকে স্পর্শ করে।আবার, P কেন্দ্রিক বৃত্ত AB ও AC বাহুকে স্পর্শ করে।Q কেন্দ্রিক বৃত্ত AC ও BC বাহুকে স্পর্শ করে।R কেন্দ্রিক বৃত্ত AB ও BC বাহুকে স্পর্শ করে।এখন, ΔABC/ΔPQR=a+b√3 হলে, a+b= ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-217.png" alt="Original printed question 2019-217 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-228" data-level="3" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q34</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q10</span>
+    <label class="done"><input type="checkbox" data-id="2019-228"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The circles C1 and C2 intersect each other at A and M. The tangent from A to C1 meets C2 again at B. Similarly define E. D is a point on ray AM such that AM=MD. If ∠BAE = 75˚, what is ∠BDE?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">পাশের চিত্রে, C1ও C2 দুটি বৃত্ত, যারা পরস্পরকে A ও M বিন্দুতে ছেদ করে। A বিন্দু থেকে C1 বৃত্তের একটি স্পর্শক AB, যা C2 কে B বিন্দুতে ছেদ করে। একইভাবে, A বিন্দু থেকে C2 বৃত্তের একটি AE, যা C1 কে E বিন্দুতে ছেদ করে। D এমন একটি বিন্দু, যাতে AM = MD হয়। ∠BAE = 75˚ হলে, ∠BDE= ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2019-228.png" alt="Original printed question 2019-228 from BdMO 2019">
+  </details>
+</article><article class="q" id="2023-278" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q35</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 6 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2023-278"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">M is the midpoint of AB. If ∠MOX = 30°, XO = 2 and MR = 3QM then QM = a/√b where a, b both are prime number. What is the value of a + b?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">M, AB এর মধ্যবিন্দু। ∠MOX = 30°, XO = 2 এবং MR = 3QM হলে QM = a/√b যেখানে a, b উভয়ই মৌলিক সংখ্যা। a + b এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-278.png" alt="Original printed question 2023-278 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-290" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q36</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 7 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2023-290"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A circle with centre O and radius 5 has a quadrangle ABCD inscribed within it where AB = BC. If ∠ADC = 120°, the area of ΔAOB can be written as a√b/c , where a, b, c are co-primes. What is the value of a + b + c?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">O কেন্দ্রবিশিষ্ট বৃত্তের ব্যাসার্ধ 5 এবং অন্তর্লিখিত চতুর্ভুজ ABCD যেখানে AB = BC] ∠ADC = 120° হলে, ΔAOB এর ক্ষেত্রফলকে a√b/c আকারে লেখা যায়, যেখানে a, b, c সহমৌলিক। a + b + c এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-290.png" alt="Original printed question 2023-290 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-301" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q37</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 10 Q3, Paper 11 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2023-301"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">DE diameter parallel to BC. H is the orthocenter of the circle. If the ratio of the area of triangle ABC and DHE is a√b/c , then find b − (a + c).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ব্যাস DE হলো BC এর সমান্তরাল। H হলো ত্রিভূজের লম্বকেন্দ্র। ত্রিভূজABC এবং DHE এর ক্ষেত্রফলের অনুপাত a√b/c হলে b − (a + c) এর মান বের করো।</p></div>
+    <div class="note"><b>Note:</b> The figure gives AB = AC = 10, BC = 5.</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-301.png" alt="Original printed question 2023-301 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-321" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q38</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 14 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2023-321"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Circle ω₁ and ω₂ with radius 5 and 9 respectively internally touch each other at A. P is a point outside the circles and PA, PB are tangents to ω₁, where B lies on ω₁. PB intersects ω₂ at C, D such that C lies between P, B. Suppose, A, D and center of ω₁ are collinear. The length of PA can be expressed in the form a/b, where a, b are co-prime to each other. Find the value of a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ω₁ এবং ω₂ যথাক্রমে 5 এবং 9 ব্যাসার্ধের দুইটি বৃত্ত যারা একে অপরকে A বিন্দুতে অন্তঃস্পর্শ করে। P বৃত্তদ্বয়ের বহিঃস্থ একটি বিন্দু এবং PA ও PB, ω₁ এর স্পর্শক, যেখানে B, ω₁ এর উপর অবস্থিত। C, D বিন্দুতে PB, ω₂ -কে ছেদ করে যেন C এর P, B মাঝে অবস্থিত। ধরো, A, D এবং ω₁ এর কেন্দ্র সমরৈখিক। PA এর দৈর্ঘ্যকে a/b আকারে প্রকাশ করা যায় যেখানে a, b পরস্পর সহমৌলিক। a + b এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-321.png" alt="Original printed question 2023-321 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-346" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q39</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 18 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2023-346"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A circle through vertices B and C of △ABC, intersects AB at P and AC at R. PR and BC intersect each other at point Q. If RC = 3AR, PB = 2AP, RC = 9, PB = 8 then QC/QB can be written as m/n , where m and n are co-primes. Find the value of m + n.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">△ABC এর B এবং C শীর্ষবিন্দু দিয়ে গমণকারী একটি বৃত্ত AB কে P বিন্দুতে এবং AC কে R বিন্দুতে ছেদ করে। PR এবং BC পরস্পরকে Q বিন্দুতে ছেদ। যদি RC = 3AR, PB = 2AP, RC = 9, PB = 8 হয়, তাহলে QC/QB কে m/n আকারে লেখা যায়, যেখানে m এবং n পরস্পর সহমৌলিক। m + n এর মান বের করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-346.png" alt="Original printed question 2023-346 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-351" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q40</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 18 Q8, Paper 19 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2023-351"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In figure the circle is passing through the vertex A of parallelogram ABCD and intersects sides AB and AD at points P and R respectively and diagonal AC at point Q. If AP = 3, AR = 5, AB = 6, AD = 9 and AC = 14 then AQ can be expressed as a/b where a and b are co-primes. Find the value of a² + b².</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে, বৃত্তটি একটি সামান্তরিক ABCD এর A শীর্ষ দিয়ে যায় এবং AB ও AD বাহুদ্বয়কে যথাক্রমে P ও Q বিন্দুতে ছেদ করে এবং AC কর্ণকে Q বিন্দুতে ছেদ করে। যদি AP = 3, AR = 5, AB = 6, AD = 9 এবং AC = 14 হয় তাহলে AQ কে a/b আকারে প্রকাশ করা যায় যেখানে a ও b সহমৌলিক। a² + b² এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-351.png" alt="Original printed question 2023-351 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-393" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q41</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q8</span>
+    <label class="done"><input type="checkbox" data-id="2024-393"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the figure, ABCD is a square. A circle is drawn through the vertices C and D of the square and the middle point E of AB. Assume, the circle intersects AD at F. And G is a point on the extension of FE such that AG ⊥ CG. If EF:EG can be expressed as (1+√a)/2, where a is a natural number, then find the value of a.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রে ABCD একটি বর্গ। বর্গের দুইটি শীর্ষবিন্দু C ও D এবং AB এর মধ্যবিন্দু E দিয়ে গমনকারী একটি বৃত্ত অঙ্কন করা হলো। ধরো বৃত্তটি AD কে F বিন্দুতে ছেদ করেছে। FE এর বর্ধিতাংশের ওপর G এমন একটি বিন্দু যেন AG ⊥ CG হয়। EF : EG কে (1+√a)/2 আকারে লেখা যায়, যেখানে a একটি স্বাভাবিক সংখ্যা। a এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-393.png" alt="Original printed question 2024-393 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-486" data-level="3" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q42</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q6, Sylhet Q6</span>
+    <label class="done"><input type="checkbox" data-id="2026-486"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">△ABC is a cyclic triangle with BC = 3. On the extension of BC, there is a point D such that ∠CAD = 80° and ∠ADC = 40°. Also, E is a point on AD such that AC = DE and ∠CBE=20°. The radius of the circumcircle of triangle △ABC is R. Find the value of R³.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">△ABC একটি বৃত্তস্থ ত্রিভুজ যার BC=3। BC এর বর্ধিতাংশের উপর D এমন একটি বিন্দু যেন ∠CAD=80° এবং ∠ADC=40° হয়। আবার E , AD এর উপর এমন একটা বিন্দু যেন AC=DE হয় এবং ∠CBE=20° হয়। △ABC ত্রিভুজের পরিবৃত্তের ব্যাসার্ধ R হলে R³ এর মান বের করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2026-486.png" alt="Original printed question 2026-486 from BdMO 2026">
+  </details>
+</article><article class="q" id="2026-488" data-level="3" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q43</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q8, Sylhet Q8</span>
+    <label class="done"><input type="checkbox" data-id="2026-488"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">O is the center of the circumcircle of triangle △ABC. D is a point on the circumcircle of △BOC such that OD ⊥ AD. If AC = (9/5)AB, then the ratio AD/(BD+CD) can be written in the form m/n (where m and n are coprime). Find the value of (n − 2m).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">△ABC ত্রিভুজের পরিবৃত্তের কেন্দ্র O। D, ⊙(BOC) এর উপর এমন একটি বিন্দু যেন OD⊥AD হয়। যদি AC = (9/5)AB হয়, তাহলে AD/(BD+CD) কে m/n আকারে লেখা যায় (যেখানে m ও n পরস্পর সহমৌলিক)। (n-2m) এর মান বের কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2026-488.png" alt="Original printed question 2026-488 from BdMO 2026">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="quadrilaterals-polygons.html">❮ Previous</a><a class="nav-btn" href="shaded-areas.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

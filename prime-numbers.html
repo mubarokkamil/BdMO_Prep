@@ -1,0 +1,464 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prime Numbers – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a class="active" href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="divisibility-divisors.html">❮ Previous</a><a class="nav-btn" href="gcd-lcm.html">Next ❯</a></div>
+<h1>Prime Numbers <span class="h-bn">মৌলিক সংখ্যা</span></h1>
+<p class="lead">Primes and prime factorisation: special primes, prime sums and products, and equations with prime unknowns.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>2 is the only even prime — test it separately</li><li>Every prime above 3 has the form 6k ± 1</li><li>Factorise first: most prime problems become small case checks</li><li>Legendre: the power of p in n! is ⌊n/p⌋ + ⌊n/p²⌋ + …</li></ul></div>
+<div class="stats">
+  <div><b>18</b> questions</div>
+  <div><b>5</b> easy</div><div><b>11</b> medium</div><div><b>2</b> hard</div>
+  <div class="progress" data-sec="prime-numbers"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2016">2016</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2021">2021</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2018-153" data-level="1" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q9</span>
+    <label class="done"><input type="checkbox" data-id="2018-153"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">4p+1 is a cubic number where p is a prime. p=?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">4p+1একটি ঘন সংখ্যা যেখানে p একটি মৌলিক সংখ্যা ।p=?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-153.png" alt="Original printed question 2018-153 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-230" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh Q2</span>
+    <label class="done"><input type="checkbox" data-id="2019-230"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Jamil has few balls. Each ball has a prime number written on it. The sum of those prime numbers is also a prime. Moreover, the number of balls Jamil has is also a prime number. Now, what is the lowest number of balls Jamil can have per the given condition?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">জামিলের কাছে কিছু বল আছে, যার প্রতিটিতে একটি করে মৌলিক সংখ্যা লেখা আছে।সংখ্যাগুলোর যোগফলও একটি মৌলিক সংখ্যা।আরো মজার ব্যাপার হল যতটি বল আছে, তার পরিমাণও একটি মৌলিক সংখ্যা।জামিলের কাছে উক্ত শর্তে সর্বনিম্ন কতগুলো বল থাকা সম্ভব?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-230.png" alt="Original printed question 2019-230 from BdMO 2019">
+  </details>
+</article><article class="q" id="2024-395" data-level="1" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q2, Gazipur Q2</span>
+    <label class="done"><input type="checkbox" data-id="2024-395"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If the product of three distinct prime numbers is a three-digit number, then find the difference between maximum and minimum value of the product.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তিনটি ভিন্ন মৌলিক সংখ্যার গুণফল তিন অংকের সংখ্যা হলে, গুণফলের সর্বোচ্চ ও সর্বনিম্ন মানের পার্থক্য নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-395.png" alt="Original printed question 2024-395 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-402" data-level="1" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Jashore Q1, Narsingdi Q1</span>
+    <label class="done"><input type="checkbox" data-id="2024-402"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If x, y are two prime numbers and x² − y² = 72, then find the minimum value of x + y.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">x, y দুটি মৌলিক সংখ্যা এবং x² − y² = 72 হলে, x + y এর সর্বনিম্ন মান নির্ণয় কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-402.png" alt="Original printed question 2024-402 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-482" data-level="1" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q1, Sylhet Q1</span>
+    <label class="done"><input type="checkbox" data-id="2026-482"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Tiham calculated all prime numbers p such that both (p + 2) and (p + 4) are also prime numbers. Determine the sum of all possible values of p.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তিহাম এমন সকল মৌলিক সংখ্যা p নির্ণয় করলো যার জন্য (p+2) এবং (p+4) সংখ্যা দুটিও মৌলিক সংখ্যা হয়। p এর সম্ভাব্য সকল মানের যোগফলটি নির্ণয় কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-482.png" alt="Original printed question 2026-482 from BdMO 2026">
+  </details>
+</article><article class="q" id="2016-027" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 4 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2016-027"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If a 3 digit number is divisible by 9 and 13 then what is the maximum possible sum of its prime factors?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">3 অংকের একটি সংখ্যা 9 এবং 13 দ্বারা বিভাজ্য হলে তার মৌলিক উৎপাদকের সমষ্টি সর্বোচ্চ কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-027.png" alt="Original printed question 2016-027 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-062" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q7</span>
+    <label class="done"><input type="checkbox" data-id="2017-062"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">a,b,c are three prime numbers such that. a × b × c = 17(a + b + c) What is the value of a + b + c?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">a,b,c তিনটি মৌলিক সংখ্যা যেন a × b × c = 17(a + b + c) হয়। a + b + c এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-062.png" alt="Original printed question 2017-062 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-094" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Cox&#x27;s Bazar Q8, Feni Q8</span>
+    <label class="done"><input type="checkbox" data-id="2017-094"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">P is a prime number. P²+12 has exactly 5 divisors. What is the maximum value of P⁴?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">P একটি মৌলিক সংখ্যা। P²+12 এর ঠিক 5টি উৎপাদক আছে। P⁴এর সর্বোচ্চ মান কত হতে পারে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-094.png" alt="Original printed question 2017-094 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-112" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q6, Jashore Q6</span>
+    <label class="done"><input type="checkbox" data-id="2017-112"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Find the smallest prime that is the fifth term of an increasing arithmetic sequence, all four preceding terms also being prime.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সম্ভাব্য সর্বনিম্ন সমান্তর অনুক্রমের পঞ্চম পদ কি হবে যেখানে পঞ্চম পদ এবং পূর্বের চারটি পদের প্রত্যেকটি প্রাইম সংখ্যা?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-112.png" alt="Original printed question 2017-112 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-117" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Moulvibazar Q2</span>
+    <label class="done"><input type="checkbox" data-id="2017-117"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many numbers are there which contain 5 digits and the sum and product of the digits are both prime numbers?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">এমন কতগুলো সংখ্যা আছে , যাদের অংক 5টি এবং অংকগুলোর যোগফল ও গুনফল উভয়ই মৌলিক সংখ্যা ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-117.png" alt="Original printed question 2017-117 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-133" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Rajshahi Q8, Rangpur Q8</span>
+    <label class="done"><input type="checkbox" data-id="2017-133"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many numbers are there which has no other prime divisor except 7 or 11 or 13 and also less than 2017?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">2017 থেকে ছোট কতটি সংখ্যা আছে যাদের 7 অথবা 11 অথবা 13 ছাড়া আর কোন মৌলিক উৎপাদক থাকবে না?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-133.png" alt="Original printed question 2017-133 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-140" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 1 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2018-140"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">a, b, c are prime numbers and 5 ≤ a &lt; b &lt; c . What is the maximum value of c when 2a² − c² ≥ 49 and 2b² − c² ≤ 193?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">a, b, c হল তিনটা মৌলিক সংখ্যা এবং 5 ≤ a &lt; b &lt; c। 2a² − c² ≥ 49 আর 2b² − c² ≤ 193 হলে c এর সর্বোচ্চ মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-140.png" alt="Original printed question 2018-140 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-201" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q7, Dhaka Q7, Sylhet Q7</span>
+    <label class="done"><input type="checkbox" data-id="2019-201"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many three-digit integers are there whose first digit is a prime factor of the integer composed of the last two digits?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তিন অঙ্কের এমন কতগুলো সংখ্যা আছে, যাদের প্রথম অঙ্কটি শেষ দুইটি অঙ্ক দ্বারা গঠিত সংখ্যার একটি মৌলিক উৎপাদক?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-201.png" alt="Original printed question 2019-201 from BdMO 2019">
+  </details>
+</article><article class="q" id="2024-404" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Jashore Q3, Narsingdi Q3</span>
+    <label class="done"><input type="checkbox" data-id="2024-404"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Find the two-digit greatest prime factor of ¹⁰⁰C₅₀.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">¹⁰⁰C₅₀ এর দুই অংক বিশিষ্ট সবচেয়ে বড় মৌলিক উৎপাদক নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-404.png" alt="Original printed question 2024-404 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-406" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Jashore Q5, Narsingdi Q5</span>
+    <label class="done"><input type="checkbox" data-id="2024-406"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">We call a number ‘magic number’ if it can be expressed as 2ⁿ + n² for any integer n and has only two divisors. Find the sum of magic numbers that are less than 2024.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটা সংখ্যাকে আমরা ম্যাজিক সংখ্যা বলব, যেকোনো পূর্ণসংখ্যা n এর জন্য যদি তাকে 2ⁿ + n² আকারে প্রকাশ করা গেলেও সংখ্যাটিকে শুধু দুটি সংখ্যা দ্বারা ভাগ করা যায়। 2024 এর চেয়ে ছোট ম্যাজিক সংখ্যাগুলোর যোগফল বের কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-406.png" alt="Original printed question 2024-406 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-429" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Narayanganj Q4</span>
+    <label class="done"><input type="checkbox" data-id="2024-429"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many numbers can be formed in P/Q form with two prime numbers P and Q from 1 to 200, such that P/Q is less than 1?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1 থেকে 200 পর্যন্ত যেকোনো দুটি মৌলিক সংখ্যা P ও Q দিয়ে P/Q আকারে কতটি সংখ্যা বানানো সম্ভব, যাদের মান 1 এর চেয়ে ছোট হয়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-429.png" alt="Original printed question 2024-429 from BdMO 2024">
+  </details>
+</article><article class="q" id="2016-020" data-level="3" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2016-020"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">ab is the cd- th prime number and ba is the dc- th prime number. What is the difference between ab and ba?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ab হচ্ছে cdতম মৌলিক সংখ্যা এবং ba হচ্ছে dcতম মৌলিক সংখ্যা। ab ও ba এর পার্থক্য কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-020.png" alt="Original printed question 2016-020 from BdMO 2016">
+  </details>
+</article><article class="q" id="2021-241" data-level="3" data-year="2021">
+  <div class="q-head">
+    <span class="q-num">Q18</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2021</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q7</span>
+    <label class="done"><input type="checkbox" data-id="2021-241"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Mursalin writes down two prime numbers side-by-side to create a new larger number. It just happens that adding 3 to this number gives you the square of a prime p. What is the sum of all possible values of p? (3 points)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">মুরসালিন দুটো মৌলিক সংখ্যা পাশাপাশি লিখে একটা নতুন বড় সংখ্যা বানাল। দেখা গেলো এই সংখ্যাটার সাথে 3 যোগ করলে একটা মৌলিক সংখ্যা p-এর বর্গ পাওয়া যায়। p-এর সম্ভাব্য সব মানের যোগফল কত? (3 পয়েন্ট)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2021-241.png" alt="Original printed question 2021-241 from BdMO 2021">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="divisibility-divisors.html">❮ Previous</a><a class="nav-btn" href="gcd-lcm.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

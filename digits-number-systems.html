@@ -1,0 +1,737 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Digits &amp; Number Systems – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a class="active" href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="calendar-clock-time.html">❮ Previous</a><a class="nav-btn" href="remainders-last-digits.html">Next ❯</a></div>
+<h1>Digits &amp; Number Systems <span class="h-bn">অঙ্ক ও সংখ্যাপদ্ধতি</span></h1>
+<p class="lead">Digit sums, reversed numbers, palindromes, writing numbers side by side, and other bases (alien number systems).</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>A 3-digit number abc = 100a + 10b + c</li><li>n and its digit sum leave the same remainder mod 9</li><li>Base b: digits are 0 … b−1, place values 1, b, b², …</li><li>Count digits block by block: 1-digit, 2-digit, 3-digit numbers</li></ul></div>
+<div class="stats">
+  <div><b>31</b> questions</div>
+  <div><b>9</b> easy</div><div><b>21</b> medium</div><div><b>1</b> hard</div>
+  <div class="progress" data-sec="digits-number-systems"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2016">2016</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2017-102" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Faridpur Q6, Khulna Q6</span>
+    <label class="done"><input type="checkbox" data-id="2017-102"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A three digit number abc‾ is reversely written as cba‾. How many three digit numbers abc‾ are there those satisfies cba‾ &gt; abc‾?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তিন অঙ্কের একটি সংখ্যা abc‾ কে উল্টিয়ে লিখলে লেখা যায় cba‾, এমন কতগুলো তিন অঙ্কের সংখ্যা abc‾ আছে যেগুলো cba‾ &gt; abc‾ এই শর্তটি মেনে চলে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-102.png" alt="Original printed question 2017-102 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-134" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Rajshahi Q9, Rangpur Q9</span>
+    <label class="done"><input type="checkbox" data-id="2017-134"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many natural numbers less than 2017 are there such that the summation of the digits of the number is 5?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">2017 এর চেয়ে ছোট কয়টি স্বাভাবিক সংখ্যার অঙ্কগুলোর যোগফল 5 ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-134.png" alt="Original printed question 2017-134 from BdMO 2017">
+  </details>
+</article><article class="q" id="2022-248" data-level="1" data-year="2022">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2022</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q6</span>
+    <label class="done"><input type="checkbox" data-id="2022-248"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Once an alien came to visit the earth. It had only two fingers on each hand; so, it counted 0, 1, 2, 3, 4, 5, ⋯ as 0, 1, 2, 3, 10, 11, ⋯. Pratyya became friends with the alien. He asked the alien to convert the number AB to the alien’s number system. The alien was really good with numbers, so it replied, ‘BBB’. Which number did Pratyya say?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একবার একটি এলিয়েন পৃথিবীতে ঘুরতে এসেছিল। তার প্রতি হাতে মাত্র দুইটি করে আঙ্গুল ছিল; তাই সে 0, 1, 2, 3, 4, 5, ⋯ কে গোনে 0, 1, 2, 3, 10, 11, ⋯ হিসেবে। প্রত্যয় এলিয়েনটির বন্ধু হয়ে গেল। সে এলিয়েনটিকে বললো AB সংখ্যাটিকে এলিয়েনের সংখ্যা পদ্ধতিতে রূপান্তর করতে। এলিয়েনটি সংখ্যা সম্পর্কে খুব দক্ষ ছিল, তাই সে উত্তর দিল, ‘BBB’। প্রত্যয় কোন সংখ্যাটি বলেছিল?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2022-248.png" alt="Original printed question 2022-248 from BdMO 2022">
+  </details>
+</article><article class="q" id="2023-261" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 2 Q3, Paper 3 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2023-261"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">a is a two-digit natural number. The sum of a and the number obtained by interchanging the positions two digits of a is 154. At most how many different values a can have?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">a একটি দুই অংকবিশিষ্ট সংখ্যা। a এর অংকদ্বয়ের স্থান পরিবর্তন করে প্রাপ্ত সংখ্যাটিকে a এর সাথে যোগ করায় যোগফল পাওয়া গেল 154। a এর সর্বোচ্চ কতটি ভিন্ন মান থাকা সম্ভব?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-261.png" alt="Original printed question 2023-261 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-291" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 8 Q1, Paper 9 Q1</span>
+    <label class="done"><input type="checkbox" data-id="2023-291"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Find the two-digit positive integer, the product of whose digits is 81.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">দুই অংকের কোন ধনাত্মক পূর্ণসংখ্যার অংকগুলোর গুণফল 81?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-291.png" alt="Original printed question 2023-291 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-292" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 8 Q2, Paper 9 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2023-292"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many two-digit positive numbers are there, the average of whose digits is a prime number? For example, the average of the digits of 51 is 3, which is a prime number.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">দুই অংকের কতগুলো ধনাত্মক পূর্ণসংখ্যা আছে যাদের অংকগুলোর গড় একটি মৌলিক সংখ্যা? যেমন, 51 এর অংকগুলোর গড় 3, যা একটি মৌলিক সংখ্যা।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-292.png" alt="Original printed question 2023-292 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-304" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 10 Q6, Paper 11 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2023-304"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Consider a 9-based number system where the digits are 0, 1, 2, 3, 4, 5, 6, 8, 9. What would be the decimal equivalent of the expression (129 + 210) in the mentioned number system?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি 9-ভিত্তিক সংখ্যাব্যবস্থা কল্পনা কর যার অংকগুলো হলো 0, 1, 2, 3, 4, 5, 6, 8, 9। ওই সংখ্যা ব্যবস্থায় (129 + 210) করলে তা দশভিত্তিক সংখ্যাব্যবস্থায় কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-304.png" alt="Original printed question 2023-304 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-362" data-level="1" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q1</span>
+    <label class="done"><input type="checkbox" data-id="2024-362"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the largest six-digit palindrome number that is divisible by 6?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ছয় অংকবিশিষ্ট সবচেয়ে বড় প্যালিনড্রোম সংখ্যা কোনটি যা 6 দ্বারা বিভাজ্য?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-362.png" alt="Original printed question 2024-362 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-499" data-level="1" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh &amp; Barishal Q1</span>
+    <label class="done"><input type="checkbox" data-id="2026-499"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If you write the numbers from 1 to 2026 next to each other in order (as one long number), how many digits does the resulting number have?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1 থেকে 2026 পর্যন্ত সংখ্যাগুলোকে ক্রমান্বয়ে পাশাপাশি লিখলে যে সংখ্যা পাওয়া যায় তার অংক সংখ্যা কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-499.png" alt="Original printed question 2026-499 from BdMO 2026">
+  </details>
+</article><article class="q" id="2016-001" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 1 Q1</span>
+    <label class="done"><input type="checkbox" data-id="2016-001"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Aliens have been found in Mars who have six fingers in each of their hands, total 12 fingers in their two hands. We use 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 to do all the calculation, and they use 0, 1, 2, 3, 4, a, 5, 6, 7, 8, 9, b. So, 10, 11, 12 in earth is 9, b, 10 in Mars. Find the product of 1a and 18 in aliens’ system.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">মঙ্গল গ্রহে এলিয়েনের সন্ধান পাওয়া গেল যাদের এক হাতে ছয়টি করে, দুই হাতে মোট বারটি আঙ্গুল। আমরা সব হিসেব করতে 0, 1, 2, 3, 4, 5, 6, 7, 8, 9 এই অংকগুলো ব্যবহার করি, ওরা ব্যবহার করে 0, 1, 2, 3, 4, a, 5, 6, 7, 8, 9, b। সুতরাং, পৃথিবীতে 10, 11, 12 সেটা মঙ্গলে 9, b, 10। 1a এবং 18 এর গুণফল এলিয়েনদের হিসেবে কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-001.png" alt="Original printed question 2016-001 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-030" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 4 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2016-030"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">abc is a number of 3 digits where a+b = c² and b+c = a³. How many solutions it has?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">abc একটি তিন অংকের সংখ্যা যেখানে a+b = c² এবং b+c = a³। সংখ্যাটির মোট কতটি সমাধান আছে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-030.png" alt="Original printed question 2016-030 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-034" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 5 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2016-034"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If we reverse a two digit number 10x+y and divide it by the previous number then we get a fraction which we can expressed as (x+1)/(y+1). How many such two digit numbers are there?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">দুই অঙ্কের একটি সংখ্যা, 10x+yকে উল্টিয়ে পূর্বের সংখ্যা দিয়ে ভাগ করলে যেই ভগ্নাংশ উৎপন্ন হয়, তাকে লঘিষ্ঠ আকারে প্রকাশ করলে (x+1)/(y+1) পাওয়া যায়। এরকম কয়টি দুই অঙ্কের সংখ্যা থাকতে পারে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-034.png" alt="Original printed question 2016-034 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-074" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q9, Cumilla Q9</span>
+    <label class="done"><input type="checkbox" data-id="2017-074"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The value of a three digit number increases by 108 when the first digit is palced at the last and the value of the number increases by 189 when the last number is placed at the first. Determine the summation of all the possibls numbers.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তিন অংকের একটি সংখ্যার প্রথম অংকটি শেষে নিয়ে বসালে তার মান 108 বেড়ে যায় এবং শেষ অংকটি প্রথমে বসালে 189 বেড়ে যায়। সংখ্যাটির সম্ভাব্য সকল মানের যোগফল কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-074.png" alt="Original printed question 2017-074 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-077" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q2</span>
+    <label class="done"><input type="checkbox" data-id="2017-077"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">abcd‾ is a number of 4 digits where a = b + c + d , how many numbers can be found of this type ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">abcd‾ একটি চার অঙ্কের সংখ্যা যেখানে a = b + c + d এমন কতগুলো সংখ্যা পাওয়া যাবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-077.png" alt="Original printed question 2017-077 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-084" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q9, Mymensingh Q6</span>
+    <label class="done"><input type="checkbox" data-id="2017-084"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If we write the digits of a palindrome number reversely, it remains same. A four digit palindrome number is 4994. Shamma subtracted such four digit palindrome number from another four digit palindrome number. The difference is also a four digit palindrome number. How many such palindrome pairs are there? For example one pair is 4994, 2332.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">প্যালিন্ড্রোম সংখ্যার অংকগুলো উলটো করে লিখলেও সংখ্যাটি একই থাকে। চার অঙ্কের একটি প্যালিন্ড্রোম সংখ্যা 4994। এরকম একটি চার অঙ্কের প্যালিন্ড্রোম থেকে শাম্মা চার অঙ্কের আরেকটি প্যালিন্ড্রোম বিয়োগ দিলো। বিয়োগফলও একটি চার অঙ্কের প্যালিন্ড্রোম! কতগুলি চার অঙ্কের প্যালিন্ড্রোম সংখ্যার জোড়ার জন্য এমন ঘটতে পারে? যেমন, এমন একটি জোড়া হচ্ছে 4994, 2332।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-084.png" alt="Original printed question 2017-084 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-099" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Faridpur Q3, Khulna Q3</span>
+    <label class="done"><input type="checkbox" data-id="2017-099"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">We say a pair numbers (a,b) is ‘Sorol Number’ only if when we add this numbers there is no carryover. How many pairs of “Sorol Nmber’ are there such that summation of this numbers is 2071?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">আমরা কোনো এক জোড়া সংখ্যা (a,b) কে এক জোড়া ‘সরল সংখ্যা’ বলবো যদি তাদের যোগ করতে গেলে কোনো সংখ্যা কখনো ‘হাতে রাখা’ না লাগে । এমন কয় জোড়া সরল সংখ্যা সম্ভব, যাদের যোগফল 2071 হবে ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-099.png" alt="Original printed question 2017-099 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-110" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q4, Jashore Q4</span>
+    <label class="done"><input type="checkbox" data-id="2017-110"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">We say a pair numbers (a,b) is ‘Sorol Number’ only if when we add this numbers there is no carryover. How many pairs of “Sorol Nmber’ are there such that summation of this numbers is 1971? [ (a,b) and (b,a) are two different pairs.]</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">আমরা কোনো এক জোড়া সংখ্যা (a,b) কে এক জোড়া ‘সরল সংখ্যা’ বলবো যদি তাদের যোগ করতে গেলে কোনো সংখ্যা কখনো ‘হাতে রাখা’ না লাগে । এমন কয় জোড়া সরল সংখ্যা সম্ভব, যাদের যোগফল 1971 হবে?[(a,b) এবং (b,a) দুটি ভিন্ন জোড়া।]</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-110.png" alt="Original printed question 2017-110 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-150" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q18</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2018-150"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What are the last seven digits of the binary form of 65²⁰¹⁶ − 65²⁰¹⁵</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">65²⁰¹⁶ − 65²⁰¹⁵ এর বাইনারি রূপের শেষ সাতটি অংক লিখ।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-150.png" alt="Original printed question 2018-150 from BdMO 2018">
+  </details>
+</article><article class="q" id="2018-170" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q19</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 4 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2018-170"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If the numbers from 1 to 100 are written serially it will be like S=123456789101112…..9899100. Now if 12 digits are eliminated from it to form a new number of maximum value, what will be the summation of 12 numbers?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1 থেকে 100 পর্যন্ত সংখ্যাগুলো ধারাবাহিকভাবে লিখে প্রাপ্ত সংখ্যা S=123456789101112…..9899100. সংখ্যাটি থেকে যে 12 টি অংক সরিয়ে দিলে প্রাপ্ত নতুন সংখ্যাটি সর্বোচ্চ হবে,সেগুলোর যোগফল কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-170.png" alt="Original printed question 2018-170 from BdMO 2018">
+  </details>
+</article><article class="q" id="2018-171" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q20</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 4 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2018-171"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">N = 8 x (8888……..88); where there are k times 8 inside the bracket. If the summation of all digits of N is 1971, k = ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">N = 8 x (8888……..88); এখানে ব্র্যাকেটের ভিতরে k সংখ্যক 8 আছে। N সংখ্যাটির সকল অঙ্কের যোগফল 1971. k = ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-171.png" alt="Original printed question 2018-171 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-197" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q21</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q3, Dhaka Q3, Sylhet Q3</span>
+    <label class="done"><input type="checkbox" data-id="2019-197"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Being told to write 1 to 2019 by Mr Kaykobad, Tusher, his student, wrote the numbers side by side 123456……20182019. Then Kaykobad asked Tusher how many digits are written even times to form the number ?. What was his answer?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">জনাব কায়কোবাদ তাঁর ছাত্র তুষারকে 1 থেকে 2019 পর্যন্ত লিখতে বলায় সে পাশাপাশি ধারাবাহিকভাবে 123456............20182019 এভাবে লিখলো ।এখন তিনি তুষারকে প্রশ্ন করলেন , তোমার লেখা সংখ্যাটিতে কয়টি অংক জোড় সংখ্যক বার আছে ? , তুষার কতো উত্তর দিয়েছিল ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-197.png" alt="Original printed question 2019-197 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-215" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q22</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q10, Rajshahi Q10, Rangpur Q10</span>
+    <label class="done"><input type="checkbox" data-id="2019-215"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A natural number which do not have 1 in their unit place is called non one or nonone number. value of xth nonone number is 2019? Find x</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">যে সকল স্বাভাবিক সংখ্যার একক স্থানীয় ঘরে 1 নেই তাদেরকে ননোন সংখ্যা (non one or nonone) বলা হয় । x - তম ননোন সংখ্যা (non one number or nonone number) এর মান 2019 . তাহলে x এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-215.png" alt="Original printed question 2019-215 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-233" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q23</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh Q6</span>
+    <label class="done"><input type="checkbox" data-id="2019-233"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The sum of the first two digits of a three digit number is 4. The sum of the numbers that is formed by using each digit of the number once is 1998. If the number has 8 factors, then what is the number?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তিন অঙ্কবিশিষ্ট একটি সংখ্যার বাম দিক থেকে প্রথম দুটি অঙ্কের সমষ্টি 4 । সংখ্যাটির প্রত্যেক অঙ্ককে মাত্র একবার করে ব্যবহার করে গঠিত সংখ্যাগুলোর সমষ্টি 1998 । সংখ্যাটির উৎপাদক সংখ্যা 8 হলে সংখ্যাটি কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-233.png" alt="Original printed question 2019-233 from BdMO 2019">
+  </details>
+</article><article class="q" id="2023-306" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q24</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 10 Q8, Paper 11 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2023-306"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Let S(n) be a function defined over n as follows<br>S(n) = {Sum of all digits of n, if n &gt;= 10 | 0 otherwise}<br>For how many integers n does the equation n + S(n) + S(S(n)) + ⋯ = 2023 hold?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">S(n) একটি ফাংশন যা স্বাভাবিক সংখ্যার সেটের উপর নিম্নোক্তভাবে সংজ্ঞায়িত<br>{n এর সকল অংকের যোগফল, যদি n &gt;= 10 | অন্যথায় 0}<br>এমন কতগুলো স্বাভাবিক সংখ্যা n রয়েছে যেন n + S(n) + S(S(n)) + ⋯ = 2023 হয়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-306.png" alt="Original printed question 2023-306 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-329" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q25</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 16 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2023-329"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In how many numbers between 1 to 2023 there are one or two zeroes?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1 থেকে 2023 সংখ্যা গুলোর মধ্যে কতগুলোতে একটি অথবা দুইটি শূন্য আছে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-329.png" alt="Original printed question 2023-329 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-336" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q26</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 17 Q1</span>
+    <label class="done"><input type="checkbox" data-id="2023-336"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Juthy has number from 1 to 21. She takes any two different numbers from here and multiply them. Then, she takes the sum of the digits of the resultant number.What is the maximum sum Juthy will obtain?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">যুথীর কাছে 1 থেকে 21 পর্যন্ত সংখ্যা আছে । সে যেকোনো দুইটি ভিন্ন সংখ্যা নিয়ে গুণ করে। এরপর সে গুনফলের অংকগুলোর যোগফল বের করে। যুথী সর্বোচ্চ কত নম্বর পাবে ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-336.png" alt="Original printed question 2023-336 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-397" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q27</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q4, Gazipur Q4</span>
+    <label class="done"><input type="checkbox" data-id="2024-397"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If a number is formed by reversing the digits of a positive integer x, we call it rev(x). For example rev(123) = 321; for two distinct positive integers x and y, if x + rev(y) = rev(x) + y, we say, there exists a friendship. Maximum how many friendships can exist among two-digit numbers? (Consider (a,b) and (b,a) as the same pair)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">কোনো ধনাত্মক পূর্ণসংখ্যা x এর অংকগুলোকে উল্টিয়ে লিখলে যে সংখ্যা পাওয়া যায়, সেটাকে আমরা rev(x) বলি। অর্থাৎ, rev(123) = 321; দুটো ভিন্ন ধনাত্মক পূর্ণসংখ্যা x ও y এর জন্য x + rev(y) = rev(x) + y হলে, আমরা বলবো, তাদের মধ্যে বন্ধুত্ব রয়েছে। দুই অঙ্কের সংখ্যাগুলোর মধ্যে সর্বোচ্চ কতগুলো বন্ধুত্ব সম্ভব? (এখানে (a,b) ও (b,a) কে একই জোড়া হিসেবে বিবেচনা করো)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-397.png" alt="Original printed question 2024-397 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-417" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q28</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q8, Rangpur Q8</span>
+    <label class="done"><input type="checkbox" data-id="2024-417"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Any number x with four or less digit can be expressed as 1000a+100b+10c+d, where a, b, c, d are one-digit non-negative integers. You converted such a four or less digit number x by f(x)=a⁴+b³+c²+d into another number. If f(2024)=f(x), find the difference between the largest and the smallest value of x.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">কোনো চার বা তার কম অঙ্কের সংখ্যা x কে 1000a+100b+10c+d আকারে প্রকাশ করা যায়, যেখানে a, b, c, d সবাই এক অঙ্কের অঋণাত্মক পূর্ণসংখ্যা। এমন একটি চার বা তার কম অঙ্কের সংখ্যা x কে তুমি f(x)=a⁴+b³+c²+d নিয়মে অন্য একটি সংখ্যায় পরিণত করলে। এখন f(2024)=f(x) হলে, x এর বৃহত্তম ও ক্ষুদ্রতম মানের মধ্যবর্তী পার্থক্য নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-417.png" alt="Original printed question 2024-417 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-428" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q29</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Narayanganj Q3</span>
+    <label class="done"><input type="checkbox" data-id="2024-428"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(n) = square of the sum of digits of n<br>f₂(n) = f(f(n)), f₃(n) = f(f(f(n))), f₄(n) = f(f(f(f(n)))), ...What is the value of f₂₀₂₄(2)?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(n) = n সংখ্যাটির অংকগুলোর সমষ্টির বর্গ।<br>f₂(n) = f(f(n)), f₃(n) = f(f(f(n))), f₄(n) = f(f(f(f(n)))), ...<br>f₂₀₂₄(2) এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-428.png" alt="Original printed question 2024-428 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-512" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q30</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q7</span>
+    <label class="done"><input type="checkbox" data-id="2026-512"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Sadat starts writing a sequence of numbers at 12 : 00 PM. For every minute (m) that passes, he writes down the number of distinct prime factors of m. He stops at 1 : 00 PM (after 60 minutes). He concatenates these 60 values into one large number S. If S is considered a number in Base-6, what is the sum of the digits of that number?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সাদাত দুপুর 12 : 00 টায় একটি সংখ্যার অনুক্রম লেখা শুরু করে। প্রতি মিনিট (m) অতিক্রান্ত হওয়ার পর, সে ওই m সংখ্যার ভিন্ন ভিন্ন মৌলিক উৎপাদকের সংখ্যা লিখে রাখে। সে দুপুর 1 : 00 টায় (60 মিনিট পর) লেখা থামায়। এই 60টি মানকে পাশাপাশি বসিয়ে সে একটি বিশাল সংখ্যা S তৈরি করে। যদি S সংখ্যাটিকে 6-ভিত্তিক (Base-6) সংখ্যা ধরা হয় তাহলে প্রাপ্ত সংখ্যাটির অঙ্কগুলোর যোগফল কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-512.png" alt="Original printed question 2026-512 from BdMO 2026">
+  </details>
+</article><article class="q" id="2017-051" data-level="3" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q31</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q6</span>
+    <label class="done"><input type="checkbox" data-id="2017-051"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">x is a positive integer such that its digits can only be 3, 4, 5, 6. x contains at least one copy of each of these four digits. The sum of the digits of x is 900 and the sum of the digits of 2x is also 900. How many digits are there in the product of maximum and minimum values of x?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">x এমন একটি ধনাত্মক পূর্ণসংখ্যা যেন এর অংকগুলো 3, 4, 5, 6 এই চারটি অংক ভিন্ন অন্য কোন অংক হতে পারে না। x এর মধ্যে এই চারটি অংকের প্রতিটির অন্তত একটি করে থাকবে। x এর অংকগুলোর যোগফল 900 এবং 2x এর অংকগুলোর যোগফলও 900। x এর সর্বোচ্চ ও সর্বনিম্ন মানের গুণফলে কতটি অংক থাকবে ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-051.png" alt="Original printed question 2017-051 from BdMO 2017">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="calendar-clock-time.html">❮ Previous</a><a class="nav-btn" href="remainders-last-digits.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

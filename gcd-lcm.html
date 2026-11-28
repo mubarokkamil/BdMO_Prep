@@ -1,0 +1,422 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GCD &amp; LCM – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a class="active" href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="prime-numbers.html">❮ Previous</a><a class="nav-btn" href="calendar-clock-time.html">Next ❯</a></div>
+<h1>GCD &amp; LCM <span class="h-bn">গসাগু ও লসাগু</span></h1>
+<p class="lead">Greatest common divisor and least common multiple, including word problems about equal sharing and repeating events.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>gcd(a, b) × lcm(a, b) = a × b</li><li>gcd(a, b) = gcd(a, b − a)</li><li>Consecutive integers are always coprime</li><li>“Smallest number divisible by all” means LCM</li></ul></div>
+<div class="stats">
+  <div><b>16</b> questions</div>
+  <div><b>8</b> easy</div><div><b>7</b> medium</div><div><b>1</b> hard</div>
+  <div class="progress" data-sec="gcd-lcm"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2016">2016</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2017-067" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q2, Cumilla Q2</span>
+    <label class="done"><input type="checkbox" data-id="2017-067"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">GCD(100,GCD(101, GCD(102, … GCD(149,150))…) = ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">গসাগু(100, গসাগু (101, গসাগু (102, … গসাগু (149,150))…) = ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-067.png" alt="Original printed question 2017-067 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-088" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Cox&#x27;s Bazar Q2, Feni Q2</span>
+    <label class="done"><input type="checkbox" data-id="2017-088"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">LCM of two consecutive odd numbers is 675. What is their product ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">পরপর দুইটি বিজোড় সংখ্যার লসাগু 675। তাদের গুণফল কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-088.png" alt="Original printed question 2017-088 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-097" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Faridpur Q1, Khulna Q1</span>
+    <label class="done"><input type="checkbox" data-id="2017-097"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Bindu and Shad are commander, who like to arrange their troop in such a way that the number of troops in row and column remains same. Bindu has 4 troops per row in his army and Shad has 5 troops per column in his army. How much additional troops do they need if they want to arrange their army together?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">বিন্দু আর শাদ সেনাপতি, যারা নিজেদের সৈন্যদলকে এমনভাবে সাজাতে পছন্দ করে যে সারি ও কলামে সমানসংখ্যক সৈন্য থাকে। বিন্দুর সৈন্যদলে প্রতি সারিতে 4 জন সৈন্য এবং শাদের সৈন্যদলে প্রতি কলামে 5 জন সৈন্য আছে। বিন্দু আর শাদ তাদের সৈন্যদলকে একসাথে সাজাতে গেলে তাদের কমপক্ষে আরো কতজন নতুন সৈন্য লাগবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-097.png" alt="Original printed question 2017-097 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-177" data-level="1" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 5 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2018-177"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the picture, gear 1 has 8 teeth, gear 2 has 24 teeth, and gear 3 has 16 teeth. If gear 1 rotates 24 times, how many times will gear 3 rotate?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">পাশের চিত্রে 1 নম্বর গিয়ারে দাঁত সংখ্যা 8 টি, 2 নম্বর গিয়ারে দাঁত সংখ্যা 24 টি এবং 3 নম্বর দাঁত সংখ্যা 16 টি।1 নম্বর গিয়ারটি 24 বার ঘুরলে 3 নম্বর গিয়ারটি কয়বার ঘুরবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2018-177.png" alt="Original printed question 2018-177 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-189" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Bagerhat Q5, Bogura Q5, Cumilla Q5, Faridpur Q5</span>
+    <label class="done"><input type="checkbox" data-id="2019-189"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the lowest amount of money, which you can distribute equally among 7 or 9 or 11 or 13 people?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তোমার কাছে সর্বনিম্ন কত টাকা থাকলে 7 বা 9 বা 11 বা 13 জনকে সেই টাকা তুমি সমান ভাগ করে দিতে পারবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-189.png" alt="Original printed question 2019-189 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-221" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q3</span>
+    <label class="done"><input type="checkbox" data-id="2019-221"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the smallest number, which is divisible by 2 when added 2, divisible by 3 when added 3, divisible by 4 when added 4 and divisible by 7 when added 7?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">এমন সর্বনিম্ন সংখ্যাটি কতো যার সাথে 2 যোগ করলে 2 দ্বারা ভাগ যায়, 3 যোগ করলে 3 দ্বারা ভাগ যায় , 4 যোগ করলে 4 দ্বারা ভাগ যায় এবং 7 যোগ করলে 7 দ্বারাও ভাগ যায়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-221.png" alt="Original printed question 2019-221 from BdMO 2019">
+  </details>
+</article><article class="q" id="2023-348" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 18 Q5, Paper 19 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2023-348"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the sum of all positive integers that are less than and co-prime to 81?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">এমন সকল ধনাত্মক সংখ্যার যোগফল নির্ণয় করো যারা 81 এর চেয়ে ছোট এবং 81 এর সাথে সহমৌলিক।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-348.png" alt="Original printed question 2023-348 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-421" data-level="1" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh Q4</span>
+    <label class="done"><input type="checkbox" data-id="2024-421"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The total number of unit squares in an n × n grid can be divided by numbers 11 and 25. Find the minimum value of n.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">n × n আকারের গ্রিডে সর্বমোট যতগুলো একক বর্গ আছে, তার সংখ্যা 11 এবং 25 দ্বারা ভাগ করা যায়। n এর সর্বনিম্ন মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-421.png" alt="Original printed question 2024-421 from BdMO 2024">
+  </details>
+</article><article class="q" id="2016-028" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 4 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2016-028"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the g.c.d. of 12345654321 and 12345954321?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">12345654321 ও 12345954321 এর গ.সা.গু কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-028.png" alt="Original printed question 2016-028 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-101" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Faridpur Q5, Khulna Q5</span>
+    <label class="done"><input type="checkbox" data-id="2017-101"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Tiham, Pritom and Mim went to a food store and ordered one plate of rice. To eat one plate of rice, Tiham needs 20 minutes, Pritom needs 30 minutes, and Mim needs 35 minutes. After finishing one plate of rice, they order another one. If the store was closed after quarter past 2 hours, how many plates of rice they ordered in total ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তিহাম, প্রীতম ও মীম একটি খাবার দোকানে যেয়ে এক প্লেট করে ভাতের অর্ডার দেয়।এক প্লেট ভাত খেতে তিহামের লাগে 20 মিনিট, প্রীতমের 30 মিনিট আর মীমের 35 মিনিট।এক প্লেট ভাত শেষ হতেই তারা আরেক প্লেটের অর্ডার দেয়। দোকান সোয়া 2 ঘন্টা পরে বন্ধ হয়ে গেলে, তিনজন মোট কত প্লেট ভাত অর্ডার দিয়েছিল?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-101.png" alt="Original printed question 2017-101 from BdMO 2017">
+  </details>
+</article><article class="q" id="2023-344" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 18 Q1, Paper 19 Q1</span>
+    <label class="done"><input type="checkbox" data-id="2023-344"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">a + b = 2023 , a &gt; b and GCD(a, b) = 1. Find the minimum value of (a − b)× (a − b).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">a + b = 2023, a &gt; b এবং (a, b) এর গসাগু 1। (a − b)× (a − b) এর সর্বনিম্ন মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-344.png" alt="Original printed question 2023-344 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-381" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Cumilla Q4, Khulna Q4</span>
+    <label class="done"><input type="checkbox" data-id="2024-381"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Tunna has 8n − 1 apples and 5n + 1 oranges. She wants to distribute those equally among her friends so that each friend receives an integer amount of fruits. Find the sum of all the possible integer values of n less than 100.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তুন্নার কাছে 8n − 1 টা আপেল ও 5n + 1 টা কমলা রয়েছে। সে আপেল ও কমলা সমানভাবে তার কয়েকজন বন্ধুর মাঝে ভাগ করে দিতে চায়, যেন সবার প্রাপ্ত ফলের সংখ্যা পূর্ণসংখ্যা হয়। 100 থেকে ছোট n এর সকল সম্ভাব্য পূর্ণসাংখ্যিক মানের যোগফল নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-381.png" alt="Original printed question 2024-381 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-391" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q6</span>
+    <label class="done"><input type="checkbox" data-id="2024-391"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many ordered pairs (a, b) are possible such that gcd (a, b) + lcm (a, b) = 2023?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">এমন কতগুলো ক্রমজোড় (a, b) সম্ভব, যেন gcd (a, b) + lcm (a, b) = 2023 হয়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-391.png" alt="Original printed question 2024-391 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-410" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q1, Rangpur Q1</span>
+    <label class="done"><input type="checkbox" data-id="2024-410"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Maximum how many different numbers can have 2024 as LCM?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সর্বোচ্চ কতোগুলো ভিন্ন সংখ্যার লসাগু 2024 হতে পারে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-410.png" alt="Original printed question 2024-410 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-485" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q5, Sylhet Q5</span>
+    <label class="done"><input type="checkbox" data-id="2026-485"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Samin defined a function: g(k) = gcd(k, 2026). (Here gcd is Greatest Common Divisor) He wants to find the sum of this function for all integers from 1 to 2026.<br>S = ∑ₖ₌₁²⁰²⁶ g(k)<br>What is the value of the sum S?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সামিন একটি ফাংশন ডিফাইন করলো: g(k) = gcd(k, 2026)। (এখানে gcd হলো গরিষ্ঠ সাধারণ গুণনীয়ক) । সে k=1 থেকে k=2026 পর্যন্ত এই ফাংশনটির যোগফল বের করতে চায়।<br>S = ∑ₖ₌₁²⁰²⁶ g(k)<br>এই যোগফল S এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-485.png" alt="Original printed question 2026-485 from BdMO 2026">
+  </details>
+</article><article class="q" id="2023-258" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 1 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2023-258"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">One day Anindya and his friend Faria were playing a fun game. In every round of the game, they both chose a positive integer each in such a way that Faria’s chosen number is greater than Anindya’s chosen number. The GCD (Greatest Common Divisor) of those two numbers is the number of points that hey gain after each round. The highest number that both of them can choose is 100, the number of rounds in the game is 50 and none of them can choose one number in more than one round. They chose the numbers I such a way that the summation of the points that they gained is maximum. Find the total number of points that they gained in the game</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">অনিন্দ্য এবং তার বান্ধবী ফারিয়া একদিন একটি মজার খেলা খেলছিল। খেলাটির প্রত্যেক রাউন্ডে তারা দুজনেই একটি করে ধনাত্মক পূর্ণসংখ্যা বাছাই করে এমনভাবে যাতে ফারিয়ার বাছাইকৃত সংখ্যাটি অনিন্দ্যর বাছাইকৃত সংখ্যার চেয়ে বড় হয়। এরপর ওই দুইটি সংখ্যার গ.সা.গু ( গরিষ্ঠ সাধারণ গুণনীয়ক) যত হয়, তারা ওই রাউন্ডে ততো পয়েন্ট পায়।তাদের বাছাইকৃত সংখ্যার সর্বোচ্চ মান 100,খেলাতে রাউন্ডের সংখ্যা 50 টি এবং কেউ একই সংখ্যা একাধিক রাউন্ডে বাছাই করতে পারবে না। তারা এমনভাবে সংখ্যাগুলো বাছাই করলো যাতে সকল রাউন্ড মিলিয়ে তাদের প্রাপ্ত পয়েন্টের যোগফল সর্বোচ্চ হয়। তাদের প্রাপ্ত সর্বমোট পয়েন্ট কত হবে নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-258.png" alt="Original printed question 2023-258 from BdMO 2023">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="prime-numbers.html">❮ Previous</a><a class="nav-btn" href="calendar-clock-time.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

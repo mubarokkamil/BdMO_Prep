@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Remainders &amp; Last Digits – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a class="active" href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="digits-number-systems.html">❮ Previous</a><a class="nav-btn" href="squares-powers-factorials.html">Next ❯</a></div>
+<h1>Remainders &amp; Last Digits <span class="h-bn">ভাগশেষ ও শেষ অঙ্ক</span></h1>
+<p class="lead">Modular arithmetic: remainders of big sums and powers, last one or two digits.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>Work with remainders only: (a·b) mod m = (a mod m)(b mod m) mod m</li><li>Last digits of powers repeat in cycles (often of length 4)</li><li>Last two digits means mod 100 = mod 4 and mod 25</li><li>Fermat: aᵖ⁻¹ ≡ 1 (mod p) when p is prime and p ∤ a</li></ul></div>
+<div class="stats">
+  <div><b>23</b> questions</div>
+  <div><b>9</b> easy</div><div><b>12</b> medium</div><div><b>2</b> hard</div>
+  <div class="progress" data-sec="remainders-last-digits"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2017-056" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q1</span>
+    <label class="done"><input type="checkbox" data-id="2017-056"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A has even number of mangoes. B has two times of A, C has two times of B and D has two times of C. What will be the remainder if the total number of mangoes that A,B,C and D have is divided by 6?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">A এর কাছে জোড় সংখ্যক আম আছে। B এর কাছে A এর দ্বিগুণ সংখ্যক, C এর কাছে B এর দ্বিগুণ সংখ্যক এবং D এর কাছে C এর দ্বিগুণ সংখ্যক আম আছে । A, B, C এবং D এর কাছে মোট যতটি আম আছে সে সংখ্যাটিকে 6 দিয়ে ভাগ করলে ভাগশেষ কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-056.png" alt="Original printed question 2017-056 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-087" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Cox&#x27;s Bazar Q1, Feni Q1</span>
+    <label class="done"><input type="checkbox" data-id="2017-087"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the remainder if the summation of eight consecutive numbers is divided by 8?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">পরপর আটটি সংখ্যার যোগফলকে 8 দিয়ে ভাগ করলে ভাগশেষ কত থাকে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-087.png" alt="Original printed question 2017-087 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-116" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Moulvibazar Q1</span>
+    <label class="done"><input type="checkbox" data-id="2017-116"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">S=7X6X6X6+7X6X6+6X6X6+6X6+6+5. What is the reminder if S is divided by 36?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">S=7X6X6X6+7X6X6+6X6X6+6X6+6+5. S কে 36দিয়ে ভাগ করলে ভাগশেষ কত হয়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-116.png" alt="Original printed question 2017-116 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-139" data-level="1" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 1 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2018-139"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">2¹+2²+2³+2⁴+……+2²⁰¹⁸+2²⁰¹⁹ = c<br>If c is divided by 6 what will be the remainder?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">2¹+2²+2³+2⁴+……+2²⁰¹⁸+2²⁰¹⁹= c<br>c কে 6 দ্বারা ভাগ করলে ভাগশেষ কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-139.png" alt="Original printed question 2018-139 from BdMO 2018">
+  </details>
+</article><article class="q" id="2018-178" data-level="1" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 5 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2018-178"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Let, S= 1¹+2²+3³+4⁴+…+ 2016²⁰¹⁶. What is the remainder when S is divided by 2?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ধর , S= 1¹+2²+3³+4⁴+…+ 2016²⁰¹⁶. S কে 2 দ্বারা ভাগ করলে ভাগশেষ কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-178.png" alt="Original printed question 2018-178 from BdMO 2018">
+  </details>
+</article><article class="q" id="2023-276" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 6 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2023-276"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Arnab has discovered an interesting machine. The machine does strange thing, when division is given to it as task. If there comes no remainder after the division process, the machine writes 1757 as answer. However, for the other case it writes 1857 as answer. As a test, Arnab, asks the machine to divide 2023²⁰²³ by 3. What will the machine write as answer?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">অর্ণব একটি মজার যন্ত্র আবিষ্কার করেছে। যন্ত্রটিকে কোন ভাগ নির্ণয় করতে দেয়া হলে, যন্ত্রটি অদ্ভুত কাজ করে। যদি সেই ভাগটি নিঃশেষে বিভাজ্য হয়, তাহলে যন্ত্রটি উত্তর হিসেবে লেখে 1757 এবং যদি নিঃশেষে বিভাজ্য না হয় তাহলে যন্ত্রটি উত্তর হিসেবে লেখে 1857। অর্ণব পরীক্ষা করার জন্য যন্ত্রকে 2023²⁰²³ কে 3 দ্বারা ভাগ করতে বললো। যন্ত্রটি উত্তর হিসেবে কত লিখবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-276.png" alt="Original printed question 2023-276 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-328" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 16 Q1</span>
+    <label class="done"><input type="checkbox" data-id="2023-328"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the least number that can be subtracted from 1234567891011⋯20222023, such that the result is divisible by 4?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1234567891011⋯20222023 এর সাথে সর্বনিম্ন কত বিয়োগ করলে বিয়োগফল 4 দ্বারা বিভাজ্য হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-328.png" alt="Original printed question 2023-328 from BdMO 2023">
+  </details>
+</article><article class="q" id="2026-500" data-level="1" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh &amp; Barishal Q2</span>
+    <label class="done"><input type="checkbox" data-id="2026-500"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Let P = n³ − n − 5. If n is a positive integer with n ≥ 40 and (n² − 1) is divisible by 8, what is the remainder when P is divided by 8?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ধরা যাক, P = n³ − n − 5। যদি n একটি ধনাত্মক পূর্ণসংখ্যা হয় যেখানে n ≥ 40 এবং (n² − 1) সংখ্যাটি 8 দ্বারা বিভাজ্য, তবে P কে 8 দ্বারা ভাগ করলে ভাগশেষ কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-500.png" alt="Original printed question 2026-500 from BdMO 2026">
+  </details>
+</article><article class="q" id="2026-501" data-level="1" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh &amp; Barishal Q3</span>
+    <label class="done"><input type="checkbox" data-id="2026-501"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A positive integer N leaves remainders 1, 2, 3, and 4 when divided by 4, 5, 6, and 7 respectively. If N is the smallest positive integer satisfying these conditions, what remainder does N leave when divided by 9?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি ধনাত্মক পূর্ণসংখ্যা N কে 4, 5, 6 এবং 7 দিয়ে ভাগ করলে যথাক্রমে ভাগশেষ হয় 1, 2, 3 এবং 4। যদি N হয় এই শর্তগুলো পূরণকারী সবচেয়ে ছোট ধনাত্মক সংখ্যা, তবে N কে 9 দিয়ে ভাগ করলে ভাগশেষ কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-501.png" alt="Original printed question 2026-501 from BdMO 2026">
+  </details>
+</article><article class="q" id="2017-049" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q4</span>
+    <label class="done"><input type="checkbox" data-id="2017-049"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">10 people are seating on chairs around a circular table. These chairs are marked 0, 1, 2, ..., 9 in a clockwise manner. There is a ball on the man’s hand who is seated on 0 marked chair, and the ball will be passed from one man to another in clockwise manner. In first step, the ball goes to 1 marked chair with 1¹ turn. In second step, from there, the ball goes to 5 marked chair with 2² turns. In third step, the ball goes to 2 marked chair by 3³ turns from 5 marked chair. By this means, in which chair the ball will be in 2017th step?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি গোল টেবিলে 10টি চেয়ারে দশজন লোক বসে আছে। চেয়ারগুলো ঘড়ির কাঁটার ঘূর্ণনের দিকে 0, 1, 2, ..., 9 সংখ্যা দিয়ে ক্রমানুসারে চিহ্নিত করা। 0 চিহ্নিত চেয়ারে থাকা লোকটির কাছে একটি বল আছে এবং বলটিকে এখন ঘড়ির কাঁটার ঘূর্ণনের দিকে একজনের কাছে থেকে অপরজনের কাছে পাঠানো হবে। প্রথম ধাপে বলটি 1¹ সংখ্যক চেয়ার ঘুরে 1 চিহ্নিত চেয়ারে যায়। দ্বিতীয় ধাপে বলটি সেখান থেকে আরও 2² সংখ্যক চেয়ার ঘুরে 5 চিহ্নিত চেয়ারে যায়। তৃতীয় ধাপে বলটি সেখান থেকে আরও 3³ সংখ্যক চেয়ার ঘুরে 2 চিহ্নিত চেয়ারে যায়। এভাবে 2017 তম ধাপে বলটি কত নাম্বার চেয়ারে থাকবে ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-049.png" alt="Original printed question 2017-049 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-060" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q5</span>
+    <label class="done"><input type="checkbox" data-id="2017-060"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">71234567812345678 ... ... 12345678(2017 digits) We add all the digits of the number and get a new number. Then again we add the digits of the new number and get another number. In this way, we continue this process until there is only one digit left. What is the one digit number?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">81234567812345678 ... ... 12345678 (2017 টি অঙ্ক) সংখ্যাটির প্রতিটি অঙ্ক যোগ করা হলো । প্রাপ্ত সংখ্যার প্রত্যেক অংক আবার যোগ করা হলো । এরূপে একটিমাত্র অংক বাকি থাকা পর্যন্ত প্রক্রিয়াটি চলতে থাকলে, প্রাপ্ত এক অংকবিশিষ্ট সংখ্যাটি কী?</p></div>
+    <div class="note"><b>Note:</b> The Bangla version starts the number with 8, the English version with 7.</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-060.png" alt="Original printed question 2017-060 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-081" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q6, Mymensingh Q5</span>
+    <label class="done"><input type="checkbox" data-id="2017-081"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If aₙ = 6ⁿ + 8ⁿ what is the remainder of 49 dividing a₈₃?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">aₙ = 6ⁿ + 8ⁿ হলে a₈₃ কে 49 দিয়ে ভাগ করলে ভাগশেষ কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-081.png" alt="Original printed question 2017-081 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-091" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Cox&#x27;s Bazar Q5, Feni Q5</span>
+    <label class="done"><input type="checkbox" data-id="2017-091"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If S=2² + 4² + 8² +................+256² + 512², then what is the tenth place digit of S ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">S=2² + 4² + 8² +................+256² + 512² হলে S এর দশকের অঙ্ক কত ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-091.png" alt="Original printed question 2017-091 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-120" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Moulvibazar Q7</span>
+    <label class="done"><input type="checkbox" data-id="2017-120"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">abc‾ and cba‾ are two three-digit numbers such that, their sum is divisible by 9. (Here, a ≠ c). Find the remainder when the number c1b2a‾ is divided by 9. (1, b, 2, a, c are individual digits of the number).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">abc‾ ও cba‾ দুটি তিন অংকের সংখ্যা যাদের যোগফল 9 দ্বারা বিভাজ্য। (এখানে a ≠ c) c1b2a‾ সংখ্যাটি 9 দ্বারা ভাগ করলে ভাগশেষ কত হবে? (1, b, 2, a, c প্রতিটি সংখ্যাটির একেকটি অঙ্ক।)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-120.png" alt="Original printed question 2017-120 from BdMO 2017">
+  </details>
+</article><article class="q" id="2019-196" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q2, Dhaka Q2, Sylhet Q2</span>
+    <label class="done"><input type="checkbox" data-id="2019-196"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">S=11+22+33+...........+20192019<br>Find the remainder when S is divided by 100.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">S=11+22+33+...........+20192019<br>S কে 100 দ্বারা ভাগ করলে ভাগশেষ কত ?</p></div>
+    <div class="note"><b>Note:</b> The powers are printed flat in the paper; the intended sum is S = 1¹ + 2² + 3³ + … + 2019²⁰¹⁹.</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-196.png" alt="Original printed question 2019-196 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-199" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q5, Dhaka Q5, Sylhet Q5</span>
+    <label class="done"><input type="checkbox" data-id="2019-199"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If P=2019 and Q=2018 then what is the last digit of (P^Q /Q)*(Q^P/P)?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">যদি P=2019 হয় ও Q=2018 হয় ,তাহলে (P^Q /Q)*(Q^P/P) এর মান যে সংখ্যাটি হবে, তার শেষ অঙ্কটি কতো হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-199.png" alt="Original printed question 2019-199 from BdMO 2019">
+  </details>
+</article><article class="q" id="2022-243" data-level="2" data-year="2022">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2022</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q1</span>
+    <label class="done"><input type="checkbox" data-id="2022-243"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">For how many pairs (x, y) will the expression x³ + y³ be divisible by 3? (Here both x and y are natural numbers and not greater than 210. (x, y) and (y, x) should be considered the same pair.)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">কতগুলো (x, y) জোড়ার জন্য x³ + y³ রাশিটি 3 দ্বারা বিভাজ্য হবে? (এখানে x ও y উভয়ই স্বাভাবিক সংখ্যা এবং 210 এর চেয়ে বড় নয়। (x, y) এবং (y, x) কে একই জোড়া ধরতে হবে।)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2022-243.png" alt="Original printed question 2022-243 from BdMO 2022">
+  </details>
+</article><article class="q" id="2023-265" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q18</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 2 Q7, Paper 3 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2023-265"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the last digit of 1¹ + 2² + 3³+ ...... 2022²⁰²²?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1¹ + 2² + 3³+ ...... 2022²⁰²² এর শেষ অঙ্কটি কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-265.png" alt="Original printed question 2023-265 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-338" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q19</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 17 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2023-338"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Let, f(a) = ∑ₙ₌₁ᵏ aⁿ where, [k = 11] and g(a) = aᵏ⁺¹. If 11 ≤ a ≤ 55, then find the sum of the remainders of g(a)/f(a) for all a in the given range.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ধরি, f(a) = ∑ₙ₌₁ᵏ aⁿ, [যেখানে k = 11] এবং g(a) = aᵏ⁺¹। যদি 11 ≤ a ≤ 55 হয়, তবে প্রদত্ত ব্যবধিতে সকল g(a)/f(a) এর সকল ভাগশেষের যোগফল নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-338.png" alt="Original printed question 2023-338 from BdMO 2023">
+  </details>
+</article><article class="q" id="2026-478" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q20</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram &amp; Cumilla Q5</span>
+    <label class="done"><input type="checkbox" data-id="2026-478"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A magic clock has numbers from 1 to 60 instead of 1 to 12. The clock has only one hand, which follows a specific rule:<br>1. It starts at position 1.<br>2. In each jump, the hand moves from its current position n to the position (n × 3).<br>3. If the product is greater than 60, it moves to the position equal to the remainder when divided by 60. (e.g., from 20, 20 × 3 = 60, so it moves to 60; from 21, it moves to 63 mod 60 = 3).<br>How many positions (numbers) on the clock will the hand never be able to reach? (The starting position 1 counts as reached.)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি জাদুর ঘড়িতে 1 থেকে 12 পর্যন্ত নম্বরের পরিবর্তে 1 থেকে 60 পর্যন্ত নম্বর লেখা আছে। ঘড়িটিতে মাত্র একটি কাঁটা আছে। কাঁটাটি একটি বিশেষ নিয়ম মেনে চলে:<br>1. এটি বর্তমানে 1 নম্বর ঘরে আছে।<br>2. প্রতি এক লাফে কাঁটাটি তার বর্তমান অবস্থান n থেকে ( n × 3) নম্বর ঘরে যায়।<br>যদি গুণের ফলাফল 60 এর বেশি হয়ে যায়, তবে তাকে 60 দিয়ে ভাগ করে যে ভাগশেষ থাকে, কাঁটাটি সেই ঘরে গিয়ে বসে। (যেমন: ঘর 20 এ থাকলে, 20 × 3 = 60; এটি 60 নম্বর ঘরেই থাকবে। কিন্তু ঘর 21 এ থাকলে, 21 × 3 = 63; এটি 3 নম্বর ঘরে যাবে)।<br>কাঁটাটি এভাবে লাফাতে থাকলে, ঘড়ির কতগুলো ঘরে কাঁটাটি কখনোই পৌঁছাতে পারবে না? (শুরুর ঘর 1-কে পৌঁছানো ঘর হিসেবে ধরতে হবে।)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-478.png" alt="Original printed question 2026-478 from BdMO 2026">
+  </details>
+</article><article class="q" id="2026-484" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q21</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q4, Sylhet Q4</span>
+    <label class="done"><input type="checkbox" data-id="2026-484"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A 9-digit number N is formed by using each of the digits from 1 to 9 exactly once (the digits can be in any order). Let R be the reverse of N (for example, if N = 123, then R = 321). Define a function F(N) = N + R. When F(N) is divided by 9, the quotient is Q, and the remainder is r. Among all possible formations of N, find the maximum possible value of (Q - R).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1 থেকে 9 পর্যন্ত অংকগুলো একবার করে ব্যবহার করে একটি 9 অংকের সংখ্যা N গঠন করা হলো (অংকগুলোর ক্রম যেকোনো হতে পারে) । R হলো N-এর উল্টো সংখ্যা (যেমন N=123 হলে R=321) । ধরা যাক F(N)=N+R। এখন F(N) কে 9 দ্বারা ভাগ করলে ভাগফল Q ও ভাগশেষ r হবে। সম্ভব সকল N এর মধ্যে (Q-R) এর সর্বোচ্চ মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-484.png" alt="Original printed question 2026-484 from BdMO 2026">
+  </details>
+</article><article class="q" id="2023-326" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q22</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 15 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2023-326"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Sid likes to play with large numbers, and by large numbers he means really large numbers. He especially likes the number 12232020! and calls it ‘Mishti’. Sid defines an operation ‘Magnify’ on a number as follows: if the number has less than 4 digits, do nothing. Else, take 3 digits at a time starting from right hand side and sum all the 3-digit numbers. For example Magnify (100)=100, Magnify (232718)=232+718, Magnify (1234)=001+234. Sid wants to apply Magnify on Mishti as long as possible. What will be the final result Sid will get?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সিড বড় সংখ্যা নিয়ে খেলতে পছন্দ করে, বড় সংখ্যা বলতে সে অনেক বড় সংখ্যা বুঝায়। সে 12232020! সংখ্যাটি পছন্দ করে এবং সংখ্যাটিকে &quot;মিষ্টি&quot; বলে ডাকে। সিড কোন সংখ্যার উপর Magnify নামক প্রক্রিয়া যেমনভাবে সংজ্ঞায়িত করে: যদি সংখ্যাটির অংকসংখ্যা 4 এর থেকে কম হয়, তাহলে সংখ্যাটির উপর কোন কাজ হবে না। অন্যথায়, সংখ্যাটির ডান দিক থেকে ক্রমান্বয়ে তিনটি করে অংক নিয়ে যেই 3 অংকের সংখ্যাগুলো পাওয়া যায় তাদের যোগফল নির্ণয় করে।। উদাহরণ হিসেবে বলা যায়, Magnify(100)=100, Magnify(232718) = 232 + 718, Magnify(1234) = 001 + 234. সিড তার পছন্দের &quot;মিষ্টি&quot; নামের সংখ্যার উপর যতক্ষন সম্ভব Magnify প্রক্রিয়া চালাতে চায়। সিড মিষ্টি এর উপর Magnify যতক্ষণ পারা যায় প্রয়োগ করে, তাহলে সর্বশেষ ফলাফল কি হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-326.png" alt="Original printed question 2023-326 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-390" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q23</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q5</span>
+    <label class="done"><input type="checkbox" data-id="2024-390"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Find the smallest odd integer n, for which 2025ⁿ − 2024n − 1 is divisible by 2024³. (where, n &gt; 1)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">n এর সর্বনিম্ন কোন বিজোড় মানের জন্য 2024³ দ্বারা 2025ⁿ − 2024n − 1 নিঃশেষে বিভাজ্য হবে? (যেখানে, n &gt; 1)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-390.png" alt="Original printed question 2024-390 from BdMO 2024">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="digits-number-systems.html">❮ Previous</a><a class="nav-btn" href="squares-powers-factorials.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

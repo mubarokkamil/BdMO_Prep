@@ -1,0 +1,632 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Squares, Powers &amp; Factorials – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a class="active" href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="remainders-last-digits.html">❮ Previous</a><a class="nav-btn" href="counting-basics.html">Next ❯</a></div>
+<h1>Squares, Powers &amp; Factorials <span class="h-bn">বর্গ, ঘাত ও ফ্যাক্টোরিয়াল</span></h1>
+<p class="lead">Perfect squares and cubes, numbers of digits of big products, trailing zeros, and factorial equations.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>A perfect square has every prime exponent even</li><li>Pair 2s with 5s to make powers of 10 when counting digits</li><li>Trailing zeros of n! = ⌊n/5⌋ + ⌊n/25⌋ + …</li><li>Squares end only in 0, 1, 4, 5, 6, 9</li></ul></div>
+<div class="stats">
+  <div><b>26</b> questions</div>
+  <div><b>8</b> easy</div><div><b>13</b> medium</div><div><b>5</b> hard</div>
+  <div class="progress" data-sec="squares-powers-factorials"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2016">2016</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2020">2020</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2016-025" data-level="1" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 4 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2016-025"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many square numbers divide 2016?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">কতগুলো পূর্ণবর্গ সংখ্যা দ্বারা 2016 নিঃশেষে বিভাজ্য?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-025.png" alt="Original printed question 2016-025 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-127" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Rajshahi Q1, Rangpur Q1</span>
+    <label class="done"><input type="checkbox" data-id="2017-127"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Which least integer do you need to multiply with 840 to make it a perfect square?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">840 কে সবচেয়ে ছোট কোন পূর্ণসংখ্যা দিয়ে গুণ করলে পূর্ণ বর্গ হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-127.png" alt="Original printed question 2017-127 from BdMO 2017">
+  </details>
+</article><article class="q" id="2019-187" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Bagerhat Q3, Bogura Q3, Cumilla Q3, Faridpur Q3</span>
+    <label class="done"><input type="checkbox" data-id="2019-187"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">2!=2*1=2<br>3!=3*2*1=6<br>If 3!*5!*n!=10! Then n=?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">2!=2*1=2<br>3!=3*2*1=6<br>যদি 3!*5!*n!=10! তাহলে n=?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-187.png" alt="Original printed question 2019-187 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-210" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q5, Rajshahi Q5, Rangpur Q5</span>
+    <label class="done"><input type="checkbox" data-id="2019-210"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many square number are there which are less than 2019 and divisible by 18</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">2019 এর চেয়ে ছোটো এমন কতগুলি বর্গ সংখ্যা আছে, যেনো তারা 18 দিয়ে নিঃশেষে বিভাজ্য?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-210.png" alt="Original printed question 2019-210 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-222" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q4</span>
+    <label class="done"><input type="checkbox" data-id="2019-222"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the total number of digits in 2²⁰¹⁹*3²*5²⁰¹⁸?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">2²⁰¹⁹*3²*5²⁰¹⁸ সংখ্যাটিতে কতগুলি অঙ্ক আছে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-222.png" alt="Original printed question 2019-222 from BdMO 2019">
+  </details>
+</article><article class="q" id="2019-229" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh Q1</span>
+    <label class="done"><input type="checkbox" data-id="2019-229"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the total number of digits in 2²⁰¹⁷*7³*5²⁰¹⁸?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">2²⁰¹⁷*7³*5²⁰¹⁸ সংখ্যাটিতে কতগুলি অঙ্ক আছে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-229.png" alt="Original printed question 2019-229 from BdMO 2019">
+  </details>
+</article><article class="q" id="2023-259" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 2 Q1, Paper 3 Q1</span>
+    <label class="done"><input type="checkbox" data-id="2023-259"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">1², 2³, 3⁴, 4⁵, 5⁶, 6⁷, 7⁸ … …. how many perfect squares are there in the first 100 terms of the series?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1², 2³, 3⁴, 4⁵, 5⁶, 6⁷, 7⁸ … ….ধারাটির প্রথম 100 পদের মধ্যে কতটি পূর্ণবর্গ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-259.png" alt="Original printed question 2023-259 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-379" data-level="1" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Cumilla Q2, Khulna Q2</span>
+    <label class="done"><input type="checkbox" data-id="2024-379"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the smallest square number that is divisible by 35, 48 and 63?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সর্বনিম্ন কোন বর্গসংখ্যাটি 35, 48 এবং 63 দ্বারা বিভাজ্য?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-379.png" alt="Original printed question 2024-379 from BdMO 2024">
+  </details>
+</article><article class="q" id="2016-005" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 1 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2016-005"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The number in the figure has 2018 digits of 4, followed by 2017 digits of 8 and one digit of 9. Find the sum of the digits of square root of this number.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রের সংখ্যাটিতে 2018 টি 4, 2017 টি 8 ও 1 টি 9 রয়েছে। সংখ্যাটির বর্গমূলের অংকগুলোর যোগফল কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2016-005.png" alt="Original printed question 2016-005 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-036" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 5 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2016-036"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If S = ²⁰¹⁶C₁₀₁₃ and S is divisible by 7ⁿ , what is the maximum value of n?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">S = ²⁰¹⁶C₁₀₁₃; 7ⁿ দ্বারা S বিভাজ্য হলে n এর সর্বোচ্চ মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-036.png" alt="Original printed question 2016-036 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-130" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Rajshahi Q5, Rangpur Q5</span>
+    <label class="done"><input type="checkbox" data-id="2017-130"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">5abc6‾ is a perfect square and the number is divisible by 7 &amp; 8. If a,b,c are distinct what is the maximum value of a+b+c?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">5abc6‾ একটি পূর্ণ বর্গ সংখ্যা যা 7 এবং 8 দ্বারা নিঃশেষে বিভাজ্য।যদি a,b,c তিনটি ভিন্ন ভিন্ন সংখ্যা হয় তাহলে a+b+c এর সর্বোচ্চ মান কত হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-130.png" alt="Original printed question 2017-130 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-182" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 5 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2018-182"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Two integers will be taken from 1 to 100, where at least one of them should be a square number and sum of them should also be a square number. How many different pair like this can be found?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1 থেকে 100 এর ভেতর দৈবচয়নে দুইটি সংখ্যা নেয়া হলো, যাদের অন্তত একটি পূর্ণ বর্গ।দেখা গেলো, এদের যোগফলও একটি পূর্ণ বর্গ।এরকম কয়টি ভিন্ন ভিন্ন জোড়া পাওয়া সম্ভব?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-182.png" alt="Original printed question 2018-182 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-234" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh Q7</span>
+    <label class="done"><input type="checkbox" data-id="2019-234"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">1000! is divisible by 4ᵃ. What is the highest value of a?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1000! কে 4ᵃ দ্বারা ভাগ করলে নিঃশেষে বিভাজ্য হয়। a এর সর্বোচ্চ মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-234.png" alt="Original printed question 2019-234 from BdMO 2019">
+  </details>
+</article><article class="q" id="2023-253" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 1 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2023-253"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If 2⁸ + 2¹¹ + 2ⁿ is a perfect square number, then determine the value of n where n is a natural number</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">n এর কোন মানের জন্য 2⁸ + 2¹¹ + 2ⁿ একটি পূর্ণবর্গ সংখ্যা হবে যেখানে n স্বাভাবিক সংখ্যা?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-253.png" alt="Original printed question 2023-253 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-255" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 1 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2023-255"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">One day Anindya was experimenting with factorials. Anindya wanted to express 10! as the sum of factorial of some numbers in such a way that each number used is less than 10. The factorial of the same number can be used more than once. If it is expressed in the following way: 10! = a! + b! + c! = ⋯ + n! then find the value of (a + b + c + ... + n)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একদিন অনিন্দ্য ফ্যাক্টোরিয়াল নিয়ে গবেষণা করেছিলো। অনিন্দ্য 10! কে কয়েকটি সংখ্যার ফ্যাক্টোরিয়ালের যোগফল হিসেবে প্রকাশ করতে চাইলো এই শর্তে যে ব্যবহৃত প্রতিটি সংখ্যা 10 এর চেয়ে ছোট হবে। এক্ষেত্রে একই সংখ্যার ফ্যাক্টোরিয়াল একাধিক বার ব্যবহার করা যাবে।<br>10! = a! + b! + c! = ⋯ + n! এভাবে প্রকাশ করলে (a + b + c + ⋯ + n) এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-255.png" alt="Original printed question 2023-255 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-347" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 18 Q4, Paper 19 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2023-347"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A number is called “Factorian”, if the sum of the factorial of each digit of that number is equal to that number. Find the smallest Factorian number of 3-digit. (Factorial of a number is the multiplication of all numbers from 1 to that number. For example, factorial of 4 is 1 × 2 × 3 × 4 = 24. It is denoted by (!) sign.)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">যেসব সংখ্যার অংকগুলোর ফ্যাক্টোরিয়ালের সমষ্টি ওই সংখ্যাটির মানের সমান, তাদের ফ্যাক্টোরিয়ান বলে। তিন অংকের সবচেয়ে ছোট ফ্যাক্টোরিয়ান সংখ্যা কোনটি? (কোনো সংখ্যার ফ্যাক্টোরিয়াল হলো: 1 থেকে ওই সংখ্যা পর্যন্ত সবগুলোর পূর্ণসংখ্যার গুণফল। যেমনঃ 4 এর ফ্যাক্টোরিয়াল হলো: 1 × 2 × 3 × 4 = 24। ফ্যাক্টোরিয়ালকে (!) চিহ্ন দ্বারা প্রকাশ করা হয়।)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-347.png" alt="Original printed question 2023-347 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-369" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q8</span>
+    <label class="done"><input type="checkbox" data-id="2024-369"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A positive square number has n digits. Square of the number has n + 8 digits. If the square root of the number has n − k digits, then find the value of k.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি ধনাত্মক পূর্ণবর্গসংখ্যায় n টি অঙ্ক আছে। সংখ্যাটিকে বর্গ করা হলে সংখ্যাটির অঙ্ক সংখ্যা n + 8 হয়। সংখ্যাটির বর্গমূলে n − k সংখ্যক অঙ্ক থাকলে k এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-369.png" alt="Original printed question 2024-369 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-400" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q18</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q7, Gazipur Q7</span>
+    <label class="done"><input type="checkbox" data-id="2024-400"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the minimum value of k such that √(70 × k!) is an integer?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">k-এর সর্বনিম্ন কোন মানের জন্য √(70 × k!) একটি পূর্ণসংখ্যা হয়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-400.png" alt="Original printed question 2024-400 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-475" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q19</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram &amp; Cumilla Q2</span>
+    <label class="done"><input type="checkbox" data-id="2026-475"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Samyo wants to find the smallest positive integer n such that n/2 is a perfect square and n/3 is a perfect cube. Find the smallest positive integer.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সাম্য এমন একটি ক্ষুদ্রতম ধনাত্মক পূর্ণসংখ্যা n নির্ণয় করতে চায় যেন n/2 একটি পূর্ণবর্গ সংখ্যা হয় এবং n/3 একটি পূর্ণঘন সংখ্যা হয়। ক্ষুদ্রতম পূর্ণ সংখ্যাটি কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-475.png" alt="Original printed question 2026-475 from BdMO 2026">
+  </details>
+</article><article class="q" id="2026-507" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q20</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q1</span>
+    <label class="done"><input type="checkbox" data-id="2026-507"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A particle starts at 0 on a number line and moves forward 10 times. On the n-th move, it goes forward by the n-th prime number. After each move, if it does not land on a perfect square, it moves back to the nearest smaller perfect square. Where will the particle be after 10 moves?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি কণা সংখ্যা রেখায় 0 থেকে চলা শুরু করে। মোট 10 বার সে সামনে এগোয়। n-তম বারে সে n-তম মৌলিক সংখ্যার সমান দূরত্ব সামনে যায়। প্রতিবার যাওয়ার পর, যদি সে পূর্ণবর্গ সংখ্যায় না দাঁড়ায়, তবে সে পিছিয়ে সবচেয়ে কাছের ছোট পূর্ণবর্গ সংখ্যায় চলে আসে। 10 বার চলার পর কণাটি শেষ পর্যন্ত কোথায় থাকবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-507.png" alt="Original printed question 2026-507 from BdMO 2026">
+  </details>
+</article><article class="q" id="2026-510" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q21</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q4</span>
+    <label class="done"><input type="checkbox" data-id="2026-510"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A game starts with a pile of 10! (factorial) candies. A move consists of removing k candies, where k is a perfect square and a divisor of the current number of candies. Let S be the sum of all possible first moves that Player-A can make. How many distinct prime factors does S have?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি খেলায় শুরুতে 10! (ফ্যাক্টোরিয়াল) সংখ্যক চকলেট আছে। প্রতিটি চালে k সংখ্যক চকলেট সরাতে হয়, যেখানে k একটি পূর্ণবর্গ সংখ্যা এবং ওই মুহূর্তের অবশিষ্ট চকলেটের একটি উৎপাদক। ধরি, Player-A এর সম্ভাব্য সকল প্রথম চালের সমষ্টি হলো S। S সংখ্যাটির কয়টি ভিন্ন ভিন্ন মৌলিক উৎপাদক আছে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-510.png" alt="Original printed question 2026-510 from BdMO 2026">
+  </details>
+</article><article class="q" id="2020-452" data-level="3" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q22</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q11</span>
+    <label class="done"><input type="checkbox" data-id="2020-452"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">You have 4 different two digit numbers. Among them, product of any 3 is a full square number. What can be the lowest number among these 4 numbers?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তোমার কাছে ভিন্ন ভিন্ন চারটি দুই অঙ্কের সংখ্যা আছে।তাদের মধ্যে যে কোন তিনটির গুণফল একটি বর্গ সংখ্যা হলে সংখ্যা চারটির মধ্যে সর্বনিম্ন সংখ্যাটি কত হতে পারে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-452.png" alt="Original printed question 2020-452 from BdMO 2020">
+  </details>
+</article><article class="q" id="2020-453" data-level="3" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q23</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q12</span>
+    <label class="done"><input type="checkbox" data-id="2020-453"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If there are exactly n-21 trailing zeros in (the decimal expansion of) n!, what is the sum of all possible values of n?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">n! এর শেষে যদি ঠিক n-21 সংখ্যক শুণ্য থাকে, তাহলে n এর সম্ভাব্য সকল মানের যোগফল কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-453.png" alt="Original printed question 2020-453 from BdMO 2020">
+  </details>
+</article><article class="q" id="2022-246" data-level="3" data-year="2022">
+  <div class="q-head">
+    <span class="q-num">Q24</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2022</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q4</span>
+    <label class="done"><input type="checkbox" data-id="2022-246"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">√(4n + p/n²) is a natural number where p is a prime number, n is a natural number, and p ≠ n. (p + n) =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">√(4n + p/n²) একটি স্বাভাবিক সংখ্যা যেখানে p মৌলিক সংখ্যা, n স্বাভাবিক সংখ্যা, এবং p ≠ n। (p + n) =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2022-246.png" alt="Original printed question 2022-246 from BdMO 2022">
+  </details>
+</article><article class="q" id="2024-401" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q25</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q8, Gazipur Q8</span>
+    <label class="done"><input type="checkbox" data-id="2024-401"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">¹⁶√(100!) = a √(b √(c √(d √e))) ;<br>If positive integers b, c, d, e have no perfect square factor, then find the number of factors of a × b × c.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">¹⁶√(100!) = a √(b √(c √(d √e))) ;<br>যদি ধনাত্মক পূর্ণসংখ্যা b, c, d, e এর কোন পূর্ণবর্গ উৎপাদক না থাকে, তাহলে a × b × c এর উৎপাদক সংখ্যা কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-401.png" alt="Original printed question 2024-401 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-422" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q26</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh Q5</span>
+    <label class="done"><input type="checkbox" data-id="2024-422"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many integers of the form n⁵ divides the integer 9! × 10! × 11! , where n is a positive integer?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">9! × 10! × 11! পূর্ণসংখ্যাটি কতগুলো n⁵ আকারের পূর্ণসংখ্যা দিয়ে নিঃশেষে বিভাজ্য, যেখানে n একটি ধনাত্মক পূর্ণসংখ্যা?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-422.png" alt="Original printed question 2024-422 from BdMO 2024">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="remainders-last-digits.html">❮ Previous</a><a class="nav-btn" href="counting-basics.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

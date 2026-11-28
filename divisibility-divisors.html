@@ -1,0 +1,716 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Divisibility &amp; Divisors – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a class="active" href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="arithmetic-word-problems.html">❮ Previous</a><a class="nav-btn" href="prime-numbers.html">Next ❯</a></div>
+<h1>Divisibility &amp; Divisors <span class="h-bn">বিভাজ্যতা ও উৎপাদক</span></h1>
+<p class="lead">Divisibility rules, counting divisors, and problems where one expression must divide another.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>If n = pᵃqᵇrᶜ, the number of divisors is (a+1)(b+1)(c+1)</li><li>Only perfect squares have an odd number of divisors</li><li>If d | a and d | b then d | (a − b)</li><li>To make (n + k) divide f(n), replace n by −k: (n + k) | f(−k)</li></ul></div>
+<div class="stats">
+  <div><b>30</b> questions</div>
+  <div><b>10</b> easy</div><div><b>17</b> medium</div><div><b>3</b> hard</div>
+  <div class="progress" data-sec="divisibility-divisors"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2016">2016</option><option value="2017">2017</option><option value="2018">2018</option><option value="2020">2020</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2016-009" data-level="1" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q1, Set 4 Q1, Set 6 Q1</span>
+    <label class="done"><input type="checkbox" data-id="2016-009"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">1000003 × □ = 999999999991<br>Fill up the box.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1000003 × □ = 999999999991<br>খালি ঘর পূরণ কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-009.png" alt="Original printed question 2016-009 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-017" data-level="1" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q1, Set 5 Q1</span>
+    <label class="done"><input type="checkbox" data-id="2016-017"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">□ × abc‾ = abcabcabcabc‾<br>Fill up the box.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">□ × abc‾ = abcabcabcabc‾<br>খালি ঘর পূরণ কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-017.png" alt="Original printed question 2016-017 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-039" data-level="1" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 6 Q2</span>
+    <label class="done"><input type="checkbox" data-id="2016-039"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many positive integers are there by which 32 is divisible?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">32 কে মোট কতগুলো ধনাত্মক পূর্ণসংখ্যা দ্বারা ভাগ করা যায়, যাতে ভাগশেষ শূন্য হয়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-039.png" alt="Original printed question 2016-039 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-058" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q3</span>
+    <label class="done"><input type="checkbox" data-id="2017-058"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">There are 100 boxes in a room and 10 people have just entered. The first person put one ball in each box. The second person put one ball in each second box (2nd, 4th, 6th etc). In the similar way, the third person put one ball in each third box and tenth person in each tenth box. What is the number of ball in 48th box?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি ঘরে 100 টি বাক্স আছে। ঘরটিতে 50 জন ব্যক্তি প্রবেশ করলো। প্রথমজন প্রতিটি বাক্সে একটি করে বল রাখলো। দ্বিতীয়জন প্রতি দ্বিতীয় বাক্সে (অর্থাৎ ২য়,৪র্থ,৬ষ্ঠ ইত্যাদি বাক্সে), তৃতীয়জন প্রতি তৃতীয় বাক্সে এবং অনুরূপে দশমজন প্রতি দশম বাক্সে একটি করে বল রাখলো। এইভাবে 48 তম বাক্সে বল সংখ্যা কতো হবে ?</p></div>
+    <div class="note"><b>Note:</b> The Bangla version says 50 people entered; the English version says 10.</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-058.png" alt="Original printed question 2017-058 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-059" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q4</span>
+    <label class="done"><input type="checkbox" data-id="2017-059"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A × B = 100000, when none of A and B is divisible by 10. A + B =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">A × B = 100000 , যখন A, B এর কোনটিই দশ দ্বারা বিভাজ্য নয় । A + B =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-059.png" alt="Original printed question 2017-059 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-147" data-level="1" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2018-147"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">There are 180 houses in Protik’s village, numbering like this 1,2,3….180. First day Protik took chocolates from the aunties of the houses showing numbers 4,8,12…( numbers those are divisible by 4). Next day he ate noodles in the houses containing numbers 10,20,30…(numbers those are divisible by 11) . Then he went to those houses he never had gone and took ice-cream. Now say, in how many houses he could eat ice-cream?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">প্রতিকের পাড়ায় 180 টি বাসা আছে, বাসাগুলোর সামনে 1,2,3….180 এভাবে নাম্বার বসানো আছে। প্রতিক প্রথম দিন 4,8,12… (4 দিয়ে যেগুলো নিঃশেষে বিভাজ্য) এমন নাম্বারওয়ালা বাসায় গিয়ে আন্টির কাছ থেকে চকলেট নিয়ে আসলো। পরের দিন সে 10,20,30…(10 দিয়ে যেগুলো নিঃশেষে বিভাজ্য) নাম্বারওয়ালা বাসায় গিয়ে নুডলস খেয়ে এলো। এবার সেভাবলো যেসব বাসায় সেকখনোই যায়নি সেসব বাসায় গিয়ে সে আইস্ক্রিম খেয়ে আসবে। বলোতো সে কয়টি বাসায় গিয়ে আইস্ক্রিম খেতে পারবে?</p></div>
+    <div class="note"><b>Note:</b> The Bangla version says divisible by 10; the English version says divisible by 11 (while listing 10, 20, 30…).</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-147.png" alt="Original printed question 2018-147 from BdMO 2018">
+  </details>
+</article><article class="q" id="2018-179" data-level="1" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 5 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2018-179"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many divisors of 2016 which are not divisible by 7?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">2016 এর কতটি উৎপাদক আছে যারা 7 দ্বারা বিভাজ্য নয়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-179.png" alt="Original printed question 2018-179 from BdMO 2018">
+  </details>
+</article><article class="q" id="2020-446" data-level="1" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q5</span>
+    <label class="done"><input type="checkbox" data-id="2020-446"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Find 2020th positive integer that is not divisible by 5.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">2020তম ধনাত্মক সংখ্যাটি বের করো যা 5 দ্বারা নিঃশেষে বিভাজ্য নয়।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-446.png" alt="Original printed question 2020-446 from BdMO 2020">
+  </details>
+</article><article class="q" id="2023-293" data-level="1" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 8 Q3, Paper 9 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2023-293"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Tamim makes a sequence of some positive integers which are in an ascending order and have exactly 4 factors. What is the 10th term of the sequence?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তামিম এমন একটি অনুক্রম লিখলো যেখানে উর্দ্ধক্রমে এমন সব ধনাত্মক পূর্ণসংখ্যা আছে যেগুলোর উৎপাদক সংখ্যা ঠিক 4 টি। তার লেখা অনুক্রমের 10তম পদটি কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-293.png" alt="Original printed question 2023-293 from BdMO 2023">
+  </details>
+</article><article class="q" id="2026-476" data-level="1" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram &amp; Cumilla Q3</span>
+    <label class="done"><input type="checkbox" data-id="2026-476"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In a large hall, 100 boxes numbered from 1 to 100 are arranged in a row. Each box contains a chocolate. 100 cats who have come to the fair are playing a fun game: The first cat comes and opens the lids of all the boxes. The second cat came and closed the lids of the boxes with the number 2 and multiples of 2 (4, 6, 8...) if they were open, and opened them if they were closed. The third cat came and changed the lids of the boxes numbered 3 and multiples of 3 (6, 9, 12...) in the same way (if open, close, if closed, open).<br>In this way, when the 100th cat finished his work, how many boxes would have their lids open?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি বিশাল হলরুমে 1 থেকে 100 পর্যন্ত নম্বর লেখা 100 টি বক্স এক সারিতে সাজানো আছে। প্রতিটি বক্সের ভেতরে একটি করে চকলেট আছে। মেলায় আসা 100 টি বিড়াল একটি মজার খেলা খেলছে: প্রথম বিড়ালটি এসে সবকটি বক্সের ঢাকনা খুলে দিল। দ্বিতীয় বিড়ালটি এসে 2 নম্বর এবং 2 এর গুণিতক (4, 6, 8, ...) নম্বরের বক্সগুলোর ঢাকনা যদি খোলা থাকে তবে বন্ধ করে দিল, আর বন্ধ থাকলে খুলে দিল। তৃতীয় বিড়ালটি এসে 3 নম্বর এবং 3 এর গুণিতক (6, 9, 12, ...) নম্বরের বক্সগুলোর ঢাকনা একইভাবে পরিবর্তন করল (খোলা থাকলে বন্ধ, বন্ধ থাকলে খোলা)। এভাবে 100 তম বিড়ালটি যখন তার কাজ শেষ করল, তখন কতগুলো বক্সের ঢাকনা খোলা অবস্থায় থাকবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-476.png" alt="Original printed question 2026-476 from BdMO 2026">
+  </details>
+</article><article class="q" id="2017-093" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Cox&#x27;s Bazar Q7, Feni Q7</span>
+    <label class="done"><input type="checkbox" data-id="2017-093"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The number ab0c‾ is divisible by 72. What is the sum of the digits of the least such number? (a, b, c are nonzero individual digits of the number.)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ab0c‾ সংখ্যাটি 72 দ্বারা বিভাজ্য। সংখ্যাটির সর্বনিম্ন মানের অংকগুলোর যোগফল কত হতে পারে? (এখানে a, b, c প্রত্যেকে আলাদা ও অশূন্য সংখ্যা)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-093.png" alt="Original printed question 2017-093 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-157" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2018-157"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many positive integers have exactly three proper divisors (positive integral divisors excluding itself), each of which is less than 30?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">কতগুলো ধনাত্মক পূর্ণসংখ্যা ঠিক তিনটি ধনাত্মক পূর্ণসংখ্যা দিয়ে বিভাজ্য (সংখ্যা তিনটির একটিও সংখ্যাটি নিজে না), যেখানে উৎপাদকগুলোর প্রত্যেকে 30 এর চেয়ে ছোট ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-157.png" alt="Original printed question 2018-157 from BdMO 2018">
+  </details>
+</article><article class="q" id="2018-160" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2018-160"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many regular polygons are possible that the sum of their sides is 2016 units and no side can be smaller than 10 units?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">এমন কতগুলো সুষম বহুভুজ সম্ভব যেন তাদের বাহুগুলোর যোগফল হয় 2016 একক এবং কোন বাহুই 10 এককের চেয়ে ছোট না হয়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-160.png" alt="Original printed question 2018-160 from BdMO 2018">
+  </details>
+</article><article class="q" id="2020-454" data-level="2" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q13</span>
+    <label class="done"><input type="checkbox" data-id="2020-454"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many 8 digit positive numbers can be formed using only 0 and 1, which are divisible by 11 and 5 both? (00000111 is not a 8 digit number . it is a 3 digit number.)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">শুধুমাত্র 0 এবং 1 ব্যবহার করে কতগুলো 8 অঙ্কের ধনাত্মক পূর্ণসংখ্যা তৈরী করা যাবে যা 11 এবং 5 দ্বারা নিঃশেষে বিভাজ্য? (00000111 এটি কিন্তু 8 অঙ্কের সংখ্যা নয়, 3 অঙ্কের সংখ্যা)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-454.png" alt="Original printed question 2020-454 from BdMO 2020">
+  </details>
+</article><article class="q" id="2023-256" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 1 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2023-256"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">For what maximum value of n will n³ − 2023 be divisible by n + 14</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">n এর সর্বোচ্চ কত মানের জন্য n³ − 2023 সংখ্যাটি n + 14 দ্বারা বিভাজ্য হবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-256.png" alt="Original printed question 2023-256 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-271" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 4 Q5, Paper 5 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2023-271"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">abc is a 3-digit number. a, b are consecutive odd integers. 15 &lt; a + b &lt; 20. c is the difference between a and b. How many factors of abc are there?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">abc একটি 3 অঙ্ক বিশিষ্ট সংখ্যা। a, b হল ক্রমিক বিজোড় পূর্ণসংখ্যা। 15 &lt; a + b &lt; 20। c হল a এবং b এর পার্থক্য । abc এর কয়টি উৎপাদক আছে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-271.png" alt="Original printed question 2023-271 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-277" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 6 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2023-277"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Find the highest value of n such that n³ − 2023 is divisible by n + 14</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">n এর সর্বোচ্চ কোন মানের জন্যে n³ + 2023 সংখ্যাটি n + 14 দ্বারা বিভাজ্য হবে।</p></div>
+    <div class="note"><b>Note:</b> The Bangla version has n³ + 2023; the English version has n³ − 2023.</div>
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-277.png" alt="Original printed question 2023-277 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-285" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q18</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 7 Q3</span>
+    <label class="done"><input type="checkbox" data-id="2023-285"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If n is a positive integer, then for all n, what is the highest number, by which n⁷ − n is divisible?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">n ধনাত্মক পূর্ণসংখ্যা হলে, n এর সকল মানের জন্য n⁷ − n সর্বোচ্চ কোন সংখ্যা দ্বারা বিভাজ্য?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-285.png" alt="Original printed question 2023-285 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-312" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q19</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 12 Q6, Paper 13 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2023-312"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The eight-digit number 2575a568 is divisible by 54 and 87. If a = b + c and bc = 13/4 then find the value of √(8b³ − 344c).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">আট অংকের সংখ্যা 2575a568 যা 54 ও 87 দ্বারা বিভাজ্য। যদি a = b + c এবং bc = 13/4 হয় তাহলে √(8b³ − 344c) এর মান বের কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-312.png" alt="Original printed question 2023-312 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-333" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q20</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 16 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2023-333"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">p is such a positive integer that p + 5 divides 5p + 7 without producing a reminder. Find out the sum of all the possible values of p.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">p এমন একটি ধনাত্মক পূর্ণ সংখ্যা যেন 5p + 7 সংখ্যাটি p +5 দ্বারা নিঃশেষে বিভাজ্য হয়। p এর সম্ভাব্য সকল মানের সমষ্টি নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-333.png" alt="Original printed question 2023-333 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-358" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q21</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q5, Feni Q5, Rajshahi Q5</span>
+    <label class="done"><input type="checkbox" data-id="2024-358"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Tahmid writes a positive integer on the board. The number is only made of the digit 2 and it is divisible by the number 6666. How many 2&#x27;s are there in the number if the number written by Tahmid is the smallest among all possible numbers?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তাহমিদ বোর্ডে একটি ধনাত্মক পূর্ণসংখ্যা লিখলো। যার প্রত্যেকটি অঙ্ক 2 এবং সংখ্যাটি 6666 দ্বারা বিভাজ্য। এমন সব সম্ভাব্য সংখ্যার মধ্যে তাহমিদের লেখা সংখ্যাটি সবচেয়ে ছোট হলে, সংখ্যাটিতে কতগুলো 2 আছে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-358.png" alt="Original printed question 2024-358 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-365" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q22</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q4</span>
+    <label class="done"><input type="checkbox" data-id="2024-365"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">What is the sum of all the integers k between 1 and 200, where product of all the factors of k can be written as “k^(9/2)”?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1 থেকে 200 এর মধ্যে যতগুলো পূর্ণসংখ্যা k আছে, যাদের সব উৎপাদকের গুণফলকে “k^(9/2)” আকারে লেখা যায়, তাদের যোগফল কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-365.png" alt="Original printed question 2024-365 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-416" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q23</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q7, Rangpur Q7</span>
+    <label class="done"><input type="checkbox" data-id="2024-416"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In the Math Olympiad this year, each participant gets chocolates whose count is equal to the total number of participants. Just before the start, 20 more participants joined. But the Math Olympiad committee only had 100 extra chocolates. Though chocolates per participant were reduced, all the chocolates were equally divided among the participants. Maximum how many participants were there in this year?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">এ বছর ম্যাথ অলিম্পিয়াডে যতজন অংশগ্রহণ করেছে, তারা সবাই ঠিক ততটি করে চকলেট পাবে। পরীক্ষা শুরুর ঠিক কিছুক্ষণ আগে আরো 20 জন অংশগ্রহণকারী যুক্ত হল। তবে ম্যাথ অলিম্পিয়াড কমিটির কাছে অতিরিক্ত আর 100 টি চকলেট ছিল। মাথাপিছু চকলেটের পরিমাণ কমলেও চকলেটগুলো সবার মাঝে সমানভাবে ভাগ করে দেয়া সম্ভব হয়েছিল। এ বছর সর্বোচ্চ কতজন অংশগ্রহণ করেছিল?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-416.png" alt="Original printed question 2024-416 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-431" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q24</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Narayanganj Q6</span>
+    <label class="done"><input type="checkbox" data-id="2024-431"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">3bcd‾ is a four-digit odd number and all of its factors are odd. The number is completely divisible by 3 and 7. If c + d = b, then find the number.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">3bcd‾ একটি চার অংকের বিজোড় সংখ্যা যার সকল উৎপাদক বিজোড় সংখ্যা। সংখ্যাটি 3 এবং 7 দিয়ে নিঃশেষে বিভাজ্য । c + d = b হলে, সংখ্যাটি নির্ণয় কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-431.png" alt="Original printed question 2024-431 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-434" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q25</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Sylhet Q1</span>
+    <label class="done"><input type="checkbox" data-id="2024-434"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Tahmid calls a 6-digit number ABCABC‾ a magic number, where A, B, C are three digits. Among the common factors of all the magic numbers, what is the maximum factor?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটা 6 অংকের সংখ্যা ABCABC‾ কে তাহমিদ ম্যাজিক সংখ্যা বলে, যেখানে A, B, C তিনটা অংক। সবগুলো ম্যাজিক সংখ্যার যে সাধারণ উৎপাদকগুলো আছে তাদের মধ্যে সর্বোচ্চ উৎপাদকটি কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-434.png" alt="Original printed question 2024-434 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-479" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q26</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram &amp; Cumilla Q6, Dhaka Q3, Sylhet Q3</span>
+    <label class="done"><input type="checkbox" data-id="2026-479"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Let τ(n) denote the number of positive divisors of an integer n. Find the sum of all positive integers n strictly less than 400 that satisfy the equation:<br>√n = τ(n)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ধরি τ(n) হলো কোনো ধনাত্মক পূর্ণসংখ্যা n-এর মোট উৎপাদকের সংখ্যা। 400-এর চেয়ে ছোট এমন সকল ধনাত্মক পূর্ণসংখ্যা n-এর যোগফল নির্ণয় করো যা নিচের সমীকরণটি মেনে চলে:<br>√n = τ(n)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-479.png" alt="Original printed question 2026-479 from BdMO 2026">
+  </details>
+</article><article class="q" id="2026-513" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q27</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q8</span>
+    <label class="done"><input type="checkbox" data-id="2026-513"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Let S be the set of all integers n in {1, 2, 3, ...., 1000} such that both ⌊√n⌋ and ⌈√n⌉ divide n. Find the number of elements in the set S.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ধরি S এমন একটি সেট যা {1, 2, 3, ...., 1000} এর অন্তর্গত সকল পূর্ণসংখ্যা n নিয়ে গঠিত, যেন ⌊√n⌋ এবং ⌈√n⌉ উভয়ই n-এর উৎপাদক হয়। S সেটের উপাদান সংখ্যা নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-513.png" alt="Original printed question 2026-513 from BdMO 2026">
+  </details>
+</article><article class="q" id="2016-038" data-level="3" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q28</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 5 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2016-038"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A function f: ℕ → ℕ is defined such that f(x) is equal to the number of divisors of x. For example, f(6) = 4. The least value of x, which satisfies the equation f(x) = 2016can be written as a × b², where, a has no square divisors. Find the value ofb.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটা ফাংশন f: ℕ → ℕ কে এভাবে সংজ্ঞায়িত করা হলো যাতে f(x) , x এর ভাজক সংখ্যার সমান। উদাহরন স্বরূপ, f(6) = 4। x এর সর্বনিম্ন মান যার জন্য f(x) = 2016 কে a × b², আকারে লেখা যায়, যেখানে a এর কোন এমন ভাজক নেই যা বর্গসংখ্যা। b এর মান বের কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-038.png" alt="Original printed question 2016-038 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-053" data-level="3" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q29</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q8</span>
+    <label class="done"><input type="checkbox" data-id="2017-053"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The ‘energy’ of an ordered triple (a, b, c) formed by three positive integers a, b, and c is said to be n, if the following a ≤ b ≤ c , gcd(a, b, c) = 1, and (aⁿ + bⁿ + cⁿ) is divisible by (a + b + c). How many ordered triples are possible whose ‘energy’ can be of all values n ≥ 1 ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">a, b, c তিনটি ধনাত্মক পূর্ণসংখ্যা দ্বারা গঠিত একটি ত্রয়ী (a, b, c) এর শক্তির মান ধনাত্মক পূর্ণসংখ্যা n হবে যদি a ≤ b ≤ c হয় ,a, b, c এর গসাগু 1 হয় এবং ,(aⁿ + bⁿ + cⁿ), (a + b + c) দ্বারা নিঃশেষে বিভাজ্য হয়। এমন কতগুলো ত্রয়ী সম্ভব যাদের শক্তি সকল n ≥ 1 মানের হতে পারে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-053.png" alt="Original printed question 2017-053 from BdMO 2017">
+  </details>
+</article><article class="q" id="2023-320" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q30</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 14 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2023-320"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">There are 2023 light-bulbs in a line with indexing 1, 2, 3,…, 2023. Initially, all of them are switched off. Zahin, switches on evey even indexed light-bulb. In the next step, he alters each light-bulb with index divisible by 4. He continues this process until he does not have any light-bulb to alter (in his kth step, he alters each light-bulbs with index divisible by 2ᵏ). After Zahin is done, how many light-bulbs will be switched on? (An alteration means: if the light bulb is off, Zahin will switch it on, and if it is switched off, he will switch it on.)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1,2,3,...,2023 নাম্বার দেয়া 2023 টি লাইট বালব শুরুতে বন্ধ অবস্থায় আছে। জাহিন 2 দিয়ে ভাগ যায় এমন লাইট বালব গুলা অন করে দেয়। পরের ধাপে, 4 দিয়ে ভাগ যায় এমন লাইট বালব গুলা অফ থাকলে অন করে, অন থাকলে অফ করে দেয়। সে এই কাজটি ততক্ষণ করতে থাকে যতক্ষণ অফ/অন করার মত লাইট বালব থাকে। (k তম ধাপে, যেসব বালব 2ᵏ দিয়ে ভাগ যায়, সেগুলা শুধু অফ/অন করে)। জাহিন এর কাজ শেষে, কতটি লাইট বালব অন অবস্থায় থাকবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-320.png" alt="Original printed question 2023-320 from BdMO 2023">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="arithmetic-word-problems.html">❮ Previous</a><a class="nav-btn" href="prime-numbers.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

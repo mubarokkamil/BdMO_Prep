@@ -1,0 +1,548 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Functions &amp; Functional Equations – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a class="active" href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="sets.html">❮ Previous</a><a class="nav-btn" href="angles.html">Next ❯</a></div>
+<h1>Functions &amp; Functional Equations <span class="h-bn">ফাংশন ও ফাংশনাল সমীকরণ</span></h1>
+<p class="lead">Function rules, composition, and functional equations solved by clever substitution.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>Try x = 0, x = 1, y = x, y = −x and similar substitutions</li><li>Replace x by 1/x or by a − x to get a second equation</li><li>Compute small values to discover a pattern or a period</li><li>f applied k times: look for a cycle</li></ul></div>
+<div class="stats">
+  <div><b>22</b> questions</div>
+  <div><b>4</b> easy</div><div><b>12</b> medium</div><div><b>6</b> hard</div>
+  <div class="progress" data-sec="functions"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2016">2016</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2020">2020</option><option value="2022">2022</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2017-066" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q1, Cumilla Q1</span>
+    <label class="done"><input type="checkbox" data-id="2017-066"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If f(x) = 2017,then, what is the value f²⁰¹⁷(2017) ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(x) = 2017 হলে f²⁰¹⁷(2017) এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-066.png" alt="Original printed question 2017-066 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-128" data-level="1" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Rajshahi Q2, Rangpur Q2</span>
+    <label class="done"><input type="checkbox" data-id="2017-128"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">HABIZABI is a function that tells power of 2 for any number. If the number is not a power of 2, then it answers 2. ABOLTABOL is a function which adds 31 with a number and then HABIZABI it.<br>HABIZABI(HABIZABI(ABOLTABOL(ABOLTABOL(2017))))= ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">হাবিজাবি এমন একটি ফাংশন যা কোন ,সংখ্যা 2 এর কত তম ঘাত তা বলে দেয়। যদি তা ,2 এর পূর্ণসাংখ্যিক ঘাত না হয়, তবে উত্তর দেয় 2। আবোলতাবোল এমন একটি ফাংশন যা কোন সংখ্যার সাথে 31 যোগ করে তার হাবিজাবি করে।<br>হাবিজাবি (হাবিজাবি (আবোলতাবোল (আবোলতাবোল (2017))))= ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-128.png" alt="Original printed question 2017-128 from BdMO 2017">
+  </details>
+</article><article class="q" id="2019-226" data-level="1" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q8</span>
+    <label class="done"><input type="checkbox" data-id="2019-226"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(4x-3) = 2x+5. f(2x+1) = ax+b<br>a+b = ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(4x-3) = 2x+5. f(2x+1) = ax+b<br>a+b = ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-226.png" alt="Original printed question 2019-226 from BdMO 2019">
+  </details>
+</article><article class="q" id="2020-449" data-level="1" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv1">Easy · সহজ</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q8</span>
+    <label class="done"><input type="checkbox" data-id="2020-449"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If f(x)=3x-2, then what is the value of x in the following equation? x=f(f(f(...f(x)...))) [2020 times]</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">যদি f(x)=3x-2 হয়, তাহলে নিচের সমীকরণে x এর মান কত? x=f(f(f(...f(x)...))) [2020 বার]</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-449.png" alt="Original printed question 2020-449 from BdMO 2020">
+  </details>
+</article><article class="q" id="2016-016" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2016-016"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">F: N → N, F(1) = 1, F(X) = F(X/2016). How many elements are there in the range of the relation?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">F: N → N, F(1) = 1, F(X) = F(X/2016)। অন্বয়টির রেঞ্জে কয়টি উপাদান আছে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-016.png" alt="Original printed question 2016-016 from BdMO 2016">
+  </details>
+</article><article class="q" id="2016-022" data-level="2" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2016-022"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(3m) = mf(m)/3;<br>f(3m+2) = (m+2)f(m+2)/3;<br>f(3m+1) = (m+1)f(m+1)/3;<br>f(2016) = ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(3m) = mf(m)/3;<br>f(3m+2) = (m+2)f(m+2)/3;<br>f(3m+1) = (m+1)f(m+1)/3;<br>f(2016) = ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-022.png" alt="Original printed question 2016-022 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-082" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Chattogram Q7</span>
+    <label class="done"><input type="checkbox" data-id="2017-082"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If F₀(x)= 1/(1−x) and Fₙ(x)=F₀(Fₙ₋₁(x)); Find F₂₀₁₈(2017)=?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">যদি F₀(x)= 1/(1−x) এবং Fₙ(x)=F₀(Fₙ₋₁(x)) তাহলে F₂₀₁₈(2017)=?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-082.png" alt="Original printed question 2017-082 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-113" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q7, Moulvibazar Q8, Jashore Q7</span>
+    <label class="done"><input type="checkbox" data-id="2017-113"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(3n) = 3f(n)<br>f(3n + 1) = 3f(n) − 1<br>f(3n + 2) = 3f(n) − 2<br>f(1) = f(2) = 2<br>f(251) =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(3n) = 3f(n)<br>f(3n + 1) = 3f(n) − 1<br>f(3n + 2) = 3f(n) − 2<br>f(1) = f(2) = 2<br>f(251) =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-113.png" alt="Original printed question 2017-113 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-144" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 1 Q10</span>
+    <label class="done"><input type="checkbox" data-id="2018-144"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Suppose f(x) is a function. It is given that f(2n − 1) = f(2n − 2) − 1 and f(2n) = 2f(2n − 1). If f(1) = n, then what is the value of n such that f(1971) − f(1952) = −1 ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ধরি f(x) একটি ফাংশন।দেয়া আছে f(2n − 1) = f(2n − 2) − 1 এবং f(2n) = 2f(2n − 1)। যদি f(1) = n হয়, তবে n এর এমন মান বের করো যেন f(1971) − f(1952) = −1হয়।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-144.png" alt="Original printed question 2018-144 from BdMO 2018">
+  </details>
+</article><article class="q" id="2018-154" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 2 Q10</span>
+    <label class="done"><input type="checkbox" data-id="2018-154"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(x) = g(x+1)<br>f(y) = 2018y + 2016y +. . . . .+ 2y<br>g(x) = h(2x)-x<br>If h(2018) = a³ and a is an integer , 3a = ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(x) = g(x+1)<br>f(y) = 2018y + 2016y +. . . . .+ 2y<br>g(x) = h(2x)-x<br>h(2018) = a³ যেখানে a পূর্ণসংখ্যা, তাহলে 3a = ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-154.png" alt="Original printed question 2018-154 from BdMO 2018">
+  </details>
+</article><article class="q" id="2018-172" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 4 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2018-172"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If f(x² − 2017x) = xf(x) + 2017 what is the value of (2018) ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">যদি f(x² − 2017x) = xf(x) + 2017 তাহলে f(2018)এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-172.png" alt="Original printed question 2018-172 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-202" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q8, Dhaka Q8, Sylhet Q8</span>
+    <label class="done"><input type="checkbox" data-id="2019-202"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(x + y) = xf(x) + 2f(y) − x − y,<br>f(2019) = a/b; a+b = ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(x + y) = xf(x) + 2f(y) − x − y,<br>f(2019) = a/b; a+b = ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2019-202.png" alt="Original printed question 2019-202 from BdMO 2019">
+  </details>
+</article><article class="q" id="2022-244" data-level="2" data-year="2022">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2022</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q2</span>
+    <label class="done"><input type="checkbox" data-id="2022-244"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(x) is a function that has the set of rational numbers as its domain and range. The function satisfies the following condition - f(a − b + c) + b = f(a + c) It is given that, f(2512) = 2021. f(1971) =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(x) একটি ফাংশন যার ডোমেইন ও রেঞ্জ দুইটিই মূলদ সংখ্যার সেট। ফাংশনটি নিচের শর্তটি পূরণ করে – f(a − b + c) + b = f(a + c) দেওয়া আছে, f(2512) = 2021 f(1971) = ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2022-244.png" alt="Original printed question 2022-244 from BdMO 2022">
+  </details>
+</article><article class="q" id="2023-296" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 8 Q6, Paper 9 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2023-296"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(x) is a function such that, (x − 5)f(x) + 2f(1/x) = 5 . f(7) = a/b , where a, b are co-primes. Find the value of a + b.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(x) এমন একটি ফাংশন যেন, (x − 5)f(x) + 2f(1/x) = 5 । f(7) = a/b, যেখানে a, b পরস্পর সহমৌলিক। a + b এর মান নির্ণয় কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-296.png" alt="Original printed question 2023-296 from BdMO 2023">
+  </details>
+</article><article class="q" id="2026-493" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia, Rajshahi &amp; Rangpur Q3</span>
+    <label class="done"><input type="checkbox" data-id="2026-493"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Let f(x) be a function such that for all x, f(x) = f(x + 1) + f(x −1). Given that f(15) = 20 and f(20) = 15, compute the value of f(2026).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ধরি, f(x) এমন একটি ফাংশন যে সকল x-এর জন্য f(x) = f(x + 1) + f(x − 1) শর্তটি সত্য। যদি f(15) = 20 এবং f(20) = 15 হয়, তবে f(2026)-এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-493.png" alt="Original printed question 2026-493 from BdMO 2026">
+  </details>
+</article><article class="q" id="2026-511" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q6</span>
+    <label class="done"><input type="checkbox" data-id="2026-511"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Let f : ℤ → ℤ be a function satisfying the following conditions:<br>For all integers x, y ∈ ℤ, f(x + y) = f(x) + f(y) + 2xy<br>f(0) = 0, f(100) = 10700, then find the value of f(26).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f : ℤ → ℤ একটি ফাংশন যা নিচের শর্তগুলো মেনে চলে:<br>যেকোনো পূর্ণসংখ্যা x, y ∈ ℤ এর জন্য, f(x + y) = f(x) + f(y) + 2xy<br>f(0) = 0, f(100) = 10700, তবে f(26) এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-511.png" alt="Original printed question 2026-511 from BdMO 2026">
+  </details>
+</article><article class="q" id="2017-052" data-level="3" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q7</span>
+    <label class="done"><input type="checkbox" data-id="2017-052"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">For any rational numbers x, y, function f(x) is a real number and f(x + y) = f(x)f(y) − f(xy) + 1. Again, f(2017) ≠ f(2018), f(2017/2018) = a/b, where a, b are co-prime. a − b =?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">যেকোন মূলদ সংখ্যা x, y এর জন্য ফাংশন f(x) একটি বাস্তব সংখ্যা এবং f(x + y) = f(x)f(y) − f(xy) + 1 ।আবার ,f(2017) ≠ f(2018)। f(2017/2018) = a/b, যেখানে a, b সহমৌলিক সংখ্যা , a − b =?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-052.png" alt="Original printed question 2017-052 from BdMO 2017">
+  </details>
+</article><article class="q" id="2023-280" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q18</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 6 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2023-280"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(x) ≠ 0. f(x² + y²) × f(x² − y²) = f(x + y + xy); f(−2) + f(−3)=? [x ∈ ℝ]</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(x) ≠ 0. f(x² + y²) × f(x² − y²) = f(x + y + xy); f(−2) + f(−3)=? [x ∈ ℝ]</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-280.png" alt="Original printed question 2023-280 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-325" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q19</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 15 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2023-325"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f(x, y) = x + [y × f(y, x)]. If Yₘ is the maximum integer value of y such that, 0 &lt; f(t, Yₘ) &lt; 1, then find the value of Yₘ + 4t. [t = 2023]</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f(x, y) = x + [y × f(y, x)]। যদি Yₘ, y এর সর্বোচ্চ পূর্ণসাংখ্যিক মান হয় যেন, 0 &lt; f(t, Yₘ) &lt; 1, তাহলে, Yₘ + 4t এর মান কত? [t = 2023]</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-325.png" alt="Original printed question 2023-325 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-441" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q20</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Sylhet Q8</span>
+    <label class="done"><input type="checkbox" data-id="2024-441"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">f and g are two functions such that f(n) = ⁷√(n³), g(n) = ⁵√(n²) and f₁ = f(n), f₂ = f(f(n)), f₃ = f(f(f(n))) . Similarly, if g₁ = g(n), g₂ = g(g(n)), g₃ = g(g(g(n))), then find the value of g₁(f₁·f₂ … f∞(25)) g₂(f₁·f₂ … f∞(25)) … … g∞(f₁·f₂ … f∞(25)).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f ও g দুটি ফাংশন, যেন f(n) = ⁷√(n³), g(n) = ⁵√(n²) এবং f₁ = f(n), f₂ = f(f(n)), f₃ = f(f(f(n))) । অনুরূপভাবে, g₁ = g(n), g₂ = g(g(n)), g₃ = g(g(g(n))) হলে, g₁(f₁·f₂ … f∞(25)) g₂(f₁·f₂ … f∞(25)) … … g∞(f₁·f₂ … f∞(25)) এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-441.png" alt="Original printed question 2024-441 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-487" data-level="3" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q21</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q7, Sylhet Q7</span>
+    <label class="done"><input type="checkbox" data-id="2026-487"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">If f : ℝ → ℝ is a function such that for all real y and all real x ≠ 1<br>f(1/(1−x) + y) + f(1/(1−x) − y) = 2f(1/(1−x)) cos y<br>and f(π/2) = 0, f(0) = 1.<br>Find the value of |f(π)|.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">f : ℝ → ℝ এমন একটি ফাংশন আছে যেটি সকল বাস্তব y এবং x ≠ 1 এর জন্য<br>f(1/(1−x) + y) + f(1/(1−x) − y) = 2f(1/(1−x)) cos y<br>এই শর্ত মেনে চলে। এখন f(π/2) = 0, f(0) = 1 হলে |f(π)| এর মান কত?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-487.png" alt="Original printed question 2026-487 from BdMO 2026">
+  </details>
+</article><article class="q" id="2026-503" data-level="3" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q22</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Mymensingh &amp; Barishal Q5</span>
+    <label class="done"><input type="checkbox" data-id="2026-503"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Let f(z) be a function defined on the complex numbers such that for all z, f(z) = (f(4040 − z))². Given that f(2026) ≠ 0 and f(2026) ≠ 1, compute the product of all possible values of f(2026).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ধরা যাক f(z) একটি জটিল সংখ্যার উপর সংজ্ঞায়িত ফাংশন, যেন সকল z-এর জন্য f(z) = (f(4040 − z))²। দেওয়া আছে যে f(2026) ≠ 0 এবং f(2026) ≠ 1। f(2026)−এর সকল সম্ভাব্য মানের গুণফল নির্ণয় কর।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-503.png" alt="Original printed question 2026-503 from BdMO 2026">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="sets.html">❮ Previous</a><a class="nav-btn" href="angles.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>

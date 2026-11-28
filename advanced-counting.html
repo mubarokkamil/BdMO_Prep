@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Advanced Counting – BdMO HS Regional</title>
+<meta name="description" content="Bangladesh Mathematical Olympiad (BdMO) Higher Secondary regional round questions 2016–2026, organised by topic, in Bangla and English.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;600&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/style.css">
+
+</head>
+<body>
+<header class="topbar">
+  <button class="menu-btn" id="menuBtn" aria-label="Open topic menu">☰</button>
+  <a class="logo" href="index.html">BdMO<span>HS</span></a>
+  <span class="tagline">Regional Round Question Bank · 2016–2026</span>
+  <a class="top-link" href="search.html">Search</a>
+</header>
+<div class="layout">
+<nav class="sidebar" id="sidebar"><a class="side-home" href="index.html">Home</a><a class="side-home" href="search.html">Search all questions</a>
+<div class="side-group">Number Theory<span class="bn">সংখ্যাতত্ত্ব</span></div>
+<a href="arithmetic-word-problems.html" data-sec="arithmetic-word-problems">Arithmetic &amp; Word Problems<span class="count">20</span></a>
+<a href="divisibility-divisors.html" data-sec="divisibility-divisors">Divisibility &amp; Divisors<span class="count">30</span></a>
+<a href="prime-numbers.html" data-sec="prime-numbers">Prime Numbers<span class="count">18</span></a>
+<a href="gcd-lcm.html" data-sec="gcd-lcm">GCD &amp; LCM<span class="count">16</span></a>
+<a href="calendar-clock-time.html" data-sec="calendar-clock-time">Calendar, Clock &amp; Time<span class="count">6</span></a>
+<a href="digits-number-systems.html" data-sec="digits-number-systems">Digits &amp; Number Systems<span class="count">31</span></a>
+<a href="remainders-last-digits.html" data-sec="remainders-last-digits">Remainders &amp; Last Digits<span class="count">23</span></a>
+<a href="squares-powers-factorials.html" data-sec="squares-powers-factorials">Squares, Powers &amp; Factorials<span class="count">26</span></a>
+<div class="side-group">Counting &amp; Probability<span class="bn">গণনা ও সম্ভাবনা</span></div>
+<a href="counting-basics.html" data-sec="counting-basics">Counting Basics<span class="count">28</span></a>
+<a href="probability.html" data-sec="probability">Probability<span class="count">24</span></a>
+<div class="side-group">Algebra<span class="bn">বীজগণিত</span></div>
+<a href="sequences-series.html" data-sec="sequences-series">Sequences &amp; Series<span class="count">32</span></a>
+<a href="equations-identities.html" data-sec="equations-identities">Equations &amp; Identities<span class="count">13</span></a>
+<a href="sets.html" data-sec="sets">Sets<span class="count">2</span></a>
+<a href="functions.html" data-sec="functions">Functions &amp; Functional Equations<span class="count">22</span></a>
+<div class="side-group">Geometry<span class="bn">জ্যামিতি</span></div>
+<a href="angles.html" data-sec="angles">Angles &amp; Angle Chasing<span class="count">8</span></a>
+<a href="triangles.html" data-sec="triangles">Triangles<span class="count">28</span></a>
+<a href="quadrilaterals-polygons.html" data-sec="quadrilaterals-polygons">Quadrilaterals &amp; Polygons<span class="count">22</span></a>
+<a href="circles.html" data-sec="circles">Circles<span class="count">43</span></a>
+<a href="shaded-areas.html" data-sec="shaded-areas">Shaded Areas &amp; Composite Figures<span class="count">19</span></a>
+<a href="coordinate-geometry.html" data-sec="coordinate-geometry">Coordinate Geometry<span class="count">5</span></a>
+<a href="solid-geometry-3d.html" data-sec="solid-geometry-3d">Solid Geometry (3D)<span class="count">8</span></a>
+<div class="side-group">Challenge Topics<span class="bn">চ্যালেঞ্জিং টপিক</span></div>
+<a href="integer-equations.html" data-sec="integer-equations">Integer (Diophantine) Equations<span class="count">17</span></a>
+<a class="active" href="advanced-counting.html" data-sec="advanced-counting">Advanced Counting<span class="count">29</span></a>
+<a href="logic-games-pigeonhole.html" data-sec="logic-games-pigeonhole">Logic, Games &amp; Pigeonhole<span class="count">17</span></a>
+<a href="polynomials-roots.html" data-sec="polynomials-roots">Polynomials &amp; Roots<span class="count">7</span></a>
+<a href="inequalities-max-min.html" data-sec="inequalities-max-min">Inequalities, Maximum &amp; Minimum<span class="count">11</span></a>
+</nav>
+<main class="main">
+<div class="nav-row"><a class="nav-btn" href="integer-equations.html">❮ Previous</a><a class="nav-btn" href="logic-games-pigeonhole.html">Next ❯</a></div>
+<h1>Advanced Counting <span class="h-bn">উচ্চতর গণনা</span></h1>
+<p class="lead">Counting with restrictions: stars and bars, derangements, inclusion–exclusion, paths and recursion.</p>
+<div class="info-box"><h2>Key ideas to revise</h2><ul><li>Stars and bars: x₁ + … + xₖ = n has C(n + k − 1, k − 1) non-negative solutions</li><li>Derangements: D₄ = 9, D₅ = 44, D₆ = 265</li><li>Inclusion–exclusion: |A ∪ B| = |A| + |B| − |A ∩ B|</li><li>Build a recursion from small cases when direct counting is hard</li></ul></div>
+<div class="stats">
+  <div><b>29</b> questions</div>
+  <div><b>0</b> easy</div><div><b>18</b> medium</div><div><b>11</b> hard</div>
+  <div class="progress" data-sec="advanced-counting"><span class="bar"><i></i></span><span class="ptext"></span></div>
+</div>
+<div class="filters">
+  <span>Level:</span>
+  <button class="chip active" data-level="all">All</button>
+  <button class="chip" data-level="1">Easy</button>
+  <button class="chip" data-level="2">Medium</button>
+  <button class="chip" data-level="3">Hard</button>
+  <span>Year:</span>
+  <select id="yearSel"><option value="all">All years</option><option value="2016">2016</option><option value="2017">2017</option><option value="2018">2018</option><option value="2019">2019</option><option value="2020">2020</option><option value="2021">2021</option><option value="2023">2023</option><option value="2024">2024</option><option value="2026">2026</option></select>
+  <label class="hide-done"><input type="checkbox" id="hideDone"> Hide solved</label>
+</div>
+<p class="hint">Questions go from easy to hard. Try each one before moving on; tick <b>Solved</b> to track your progress (saved in this browser).</p>
+<div class="qs">
+<article class="q" id="2017-048" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q1</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q3</span>
+    <label class="done"><input type="checkbox" data-id="2017-048"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In how many ways can 1000000 be expressed as a product of three integers where each integer is greater than 1? Here a × b × c , b × a × c, ... are considered to be same.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">কতভাবে 1000000 কে 1 এর চেয়ে বড় তিনটি পূর্ণসংখ্যার গুণফল আকারে প্রকাশ করা যায় ? এখানে a × b × c , b × a × c, ... কে একই বিবেচনা করা হয়।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-048.png" alt="Original printed question 2017-048 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-065" data-level="2" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q2</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q10, Mymensingh Q10</span>
+    <label class="done"><input type="checkbox" data-id="2017-065"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">In a 16 × 16 chessboard, from the cross signed cell a king starts to move. In one step, he can move up, down, right, or left one cell. How many ways are there such that he can come back to the cross signed cell in six steps?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি 16 × 16 দাবাবোর্ডের মাঝখানের ক্রস চিহ্নিত ঘরটি থেকে একজন রাজা চলতে শুরু করে। এক ধাপে সে কেবল ডানে, বায়ে, সামনে, বা পেছনে এক ঘর যেতে পারে। ছয় ধাপ চলার মাধ্যমে সে আবার ক্রস চিহ্নিত ঘরটিতে কতভাবে আসতে পারে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2017-065.png" alt="Original printed question 2017-065 from BdMO 2017">
+  </details>
+</article><article class="q" id="2018-158" data-level="2" data-year="2018">
+  <div class="q-head">
+    <span class="q-num">Q3</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2018</span>
+    <span class="src" title="Regional papers where this question appeared">Set 3 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2018-158"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many ways are there to divide 50 people into 3 groups so that each group contains members equal to any prime number?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">50 জন মানুষকে 3 টা গ্রুপে কয়ভাবে ভাগ করা যায় যাতে প্রতিটা গ্রুপে মৌলিক সংখ্যার সমান সদস্য থাকে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2018-158.png" alt="Original printed question 2018-158 from BdMO 2018">
+  </details>
+</article><article class="q" id="2019-225" data-level="2" data-year="2019">
+  <div class="q-head">
+    <span class="q-num">Q4</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2019</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q7</span>
+    <label class="done"><input type="checkbox" data-id="2019-225"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">On the figure at the right, every point corresponds to a city and every line segment corresponds to a road. In how many ways is it possible to travel from city A to city E without using any city or any road more than once?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">পাশের চিত্রে, প্রতিটি বিন্দু একটি শহর এবং প্রতিটি রেখা একটি রাস্তা নির্দেশ করে।কোন রাস্তা বা শহরে একবারের বেশি না গিয়ে, A থেকে E তে মোট কতভাবে যাওয়া যায়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2019-225.png" alt="Original printed question 2019-225 from BdMO 2019">
+  </details>
+</article><article class="q" id="2020-460" data-level="2" data-year="2020">
+  <div class="q-head">
+    <span class="q-num">Q5</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2020</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q19</span>
+    <label class="done"><input type="checkbox" data-id="2020-460"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A hospital is built to fight Corona. That hospital has 1010 rows each row containing 2020 number of beds. Now the rule is, in every row, you have to keep x number of beds empty and in every column, you have to keep y number of beds empty. Now following this rule how many different number of (x,y) we can get?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">করোনা মোকাবেলায় একটি হাসপাতাল তৈরি করা হল, যেখানে মোট 1010 সারির প্রত্যেক সারিতে 2020 সংখ্যক বেড রয়েছে। এখন সেখানকার নিয়ম হলো, প্রত্যেক সারিতে অবশ্যই x সংখ্যক বেড এবং প্রত্যেক স্তম্ভে/কলামে y সংখ্যক বেড খালি রাখতে হবে। নিয়ম অনুযায়ী কতগুলো ভিন্ন ভিন্ন (x,y) পাওয়া যাবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2020-460.png" alt="Original printed question 2020-460 from BdMO 2020">
+  </details>
+</article><article class="q" id="2021-240" data-level="2" data-year="2021">
+  <div class="q-head">
+    <span class="q-num">Q6</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2021</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q6</span>
+    <label class="done"><input type="checkbox" data-id="2021-240"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Let S = {1, 2, ···, 10}. How many sets X ⊆ S are there such that if x ∈ X and 2x ∈ S, then 2x ∈ X? (3 points)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">ধরো, S = {1, 2, ···, 10}। কতগুলো সেট X ⊆ S আছে যেন যদি x ∈ X আর 2x ∈ S হয়, তাহলে 2x ∈ X হবে? (3 পয়েন্ট)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2021-240.png" alt="Original printed question 2021-240 from BdMO 2021">
+  </details>
+</article><article class="q" id="2023-267" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q7</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 4 Q1, Paper 5 Q1</span>
+    <label class="done"><input type="checkbox" data-id="2023-267"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many distinct positive four-digit integers can be formed using the digits 1, 2, 3 and 4 each once, such that no adjacent digits differ by more than 2?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1, 2, 3 এবং 4 একবার করে ব্যবহার করে এমন কয়টি চার অঙ্কের পূর্ণসংখ্যা বানানো যাবে, যাতে পাশাপাশি দুটি অঙ্কের পার্থক্য 2 এর বেশি না হয়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-267.png" alt="Original printed question 2023-267 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-272" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q8</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 4 Q6, Paper 5 Q6</span>
+    <label class="done"><input type="checkbox" data-id="2023-272"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many ways can anyone go from A to B? (You cannot move downward or left from any point)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">A থেকে B বিন্দুতে কতভাবে যাওয়া যাবে? (তুমি কোনো বিন্দু থেকে নিচে বা বামে সরতে পারবে না)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2023-272.png" alt="Original printed question 2023-272 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-279" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q9</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 6 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2023-279"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">You went to the shop to buy 15 cakes. In the shop there are only 5 chocolate cakes and many cakes of 2 other types. In how many ways you can buy 15 cakes?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তুমি 15 টি কেক কিনার জন্য একটি দোকানে গেলে , তবে দোকানটিতে চকলেট কেক মাত্র 5 টি আছে আর অন্য দুই ধরনের অসংখ্য কেক আছে। তুমি কত ভাবে 15টি কেক কিনতে পারবে ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-279.png" alt="Original printed question 2023-279 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-295" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q10</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 8 Q5, Paper 9 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2023-295"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Miraz has a big square with an area of 16. He wants to fill the big square with some small squares. The sum of the area of all the small squares is equal to the area of the big square. How many ways can he do that? (Here, the arrangement or the order of the small squares is not considered)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">মিরাজের কাছে 16 ক্ষেত্রফলবিশিষ্ট বড় বর্গক্ষেত্র আছে। সে চায় বর্গক্ষেত্রটি কিছু ছোট বর্গক্ষেত্র দিয়ে পূরণ করতে। ছোট বর্গক্ষেত্রগুলোর মোট ক্ষেত্রফল, বড় বর্গক্ষেত্রের ক্ষেত্রফলের সমান। সে কতভাবে সেটা করতে পারবে? (এখানে, ছোট বর্গক্ষেত্রগুলো কিভাবে বা কি ক্রমে সাজানো আছে সেটা বিবেচ্য নয়)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-295.png" alt="Original printed question 2023-295 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-302" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q11</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 10 Q4, Paper 11 Q4</span>
+    <label class="done"><input type="checkbox" data-id="2023-302"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A number is called alternately increasing and decreasing if the even placed digits are increasing and odd placed digits are decreasing. How many 5-digit alternately increasing and decreasing numbers are there?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি সংখ্যাকে alternately increasing and decreasing বলা হবে যদি এর জোড় স্থানীয় অংকগুলো increasing হয় এবং বিজোড় স্থানীয় অংকগুলো decreasing হয়। 5 অংকের কতগুলো alternately increasing and decreasing সংখ্যা আছে ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-302.png" alt="Original printed question 2023-302 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-303" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q12</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 10 Q5, Paper 11 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2023-303"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Let x, y, z be three natural numbers, where x is even, y is odd and z is divisible by 7. How many solutions does the equation x + y + z = 2022 have?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">x, y, z তিনটি স্বাভাবিক সংখ্যা যেন, x জোড়, y বিজোড় ও z, 7 দ্বারা নিশেঃষে বিভাজ্য। x + y + z = 2022 সমীকরণটির কতগুলো সমাধান রয়েছে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-303.png" alt="Original printed question 2023-303 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-335" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q13</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 16 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2023-335"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Juty likes Malpowa and Niloy likes Vapa Pitha. In how many ways 9 Vapa Pitha and 12 Malpowa can be distributed among them such that, each of them receives at least 1 of each food and at least 1 person receives his/her favourite food more than the other person?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">জ্যোতি মালপোয়া পছন্দ করে আর নিলয় ভাপা পিঠা পছন্দ করে। 9 টি ভাপা পিঠা ও 12 টি মালপোয়া পিঠা কতভাবে দুইজনের মধ্যে ভাগ করা যাবে যেখানে সকলে দুই প্রকারের অন্তত একটি পিঠা পাবে এবং অন্তত একজন তার পছন্দের পিঠা অপরজনের তুলনায় অধিক সংখ্যায় পাবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-335.png" alt="Original printed question 2023-335 from BdMO 2023">
+  </details>
+</article><article class="q" id="2023-340" data-level="2" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q14</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 17 Q5</span>
+    <label class="done"><input type="checkbox" data-id="2023-340"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many 4-digit numbers are there such that the sum of their digits is 15?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">এমন কতগুলো 4 অংকের সংখ্যা রয়েছে যাদের যোগফল 15?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-340.png" alt="Original printed question 2023-340 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-394" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q15</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Dinajpur Q1, Gazipur Q1</span>
+    <label class="done"><input type="checkbox" data-id="2024-394"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Final score of a football match is 3-2. After halftime, what is the possible number of score lines that can appear if the goal difference is always 1?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একটি ফুটবল খেলায় ফাইনাল স্কোর 3-2। খেলার হাফটাইমে স্কোরগুলো কত রকম হতে পারে যেন সর্বদাই গোলের ব্যবধান 1 হয়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-394.png" alt="Original printed question 2024-394 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-411" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q16</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q2, Rangpur Q2</span>
+    <label class="done"><input type="checkbox" data-id="2024-411"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Like the following figure, in how many ways we can arrange these seven balls with number 1 to 7?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিত্রের মত করে কত উপায়ে 1 থেকে 7 চিহ্নিত সাতটি বল-কে সাজানো যায়?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-411.png" alt="Original printed question 2024-411 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-414" data-level="2" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q17</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia Q5, Rangpur Q5</span>
+    <label class="done"><input type="checkbox" data-id="2024-414"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Chingku has made a machine, where an English word (not necessarily meaningful) is given as input, placing the numbers that each letter represents sequentially one after another comes as output. For example, if “abc” is the input, then output is 123. If the input is “dydx”, then output is 425424. How many words can Chingku possibly give as input if the output is to be 21121221?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">চিংকু একটা মেশিন বানিয়েছে, যেখানে একটা ইংরেজি শব্দ (অর্থপূর্ণ হওয়া জরুরি না) ইনপুট দিলে প্রতিটা অক্ষর ধারাবাহিকভাবে অক্ষরের ক্রমের যেই সংখ্যা নির্দেশ করে সেই সংখ্যাগুলো পাশাপাশি লিখে আউটপুট হিসেবে দেখায়। যেমন, “abc” ইনপুট দিলে আউটপুট আসে 123, ইনপুট “dydx” হলে আউটপুট হয় 425424। চিংকুর পক্ষে মোট কতগুলো শব্দ ইনপুট দেয়া সম্ভব যেন আউটপুট 21121221 আসে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-414.png" alt="Original printed question 2024-414 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-468" data-level="2" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q18</span>
+    <span class="badge lv2">Medium · মাঝারি</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Khulna &amp; Sirajganj Q3</span>
+    <label class="done"><input type="checkbox" data-id="2026-468"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A postman has 6 letters meant for 6 different addressees. He delivers one letter to each addressee randomly. In how many distinct ways can exactly 2 letters be delivered to the correct addresses, while the remaining 4 letters are delivered to incorrect addresses?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">একজন পিয়নের কাছে 6টি ভিন্ন ভিন্ন ঠিকানায় পাঠানোর জন্য 6টি ভিন্ন ভিন্ন চিঠি আছে। সে যদি প্রতিটি ঠিকানায় দৈবচয়নভাবে একটি করে চিঠি বিলি করে, তবে কত উপায়ে ঠিক 2টি চিঠি তাদের সঠিক ঠিকানায় এবং অবশিষ্ট 4টি চিঠি ভুল ঠিকানায় পৌঁছাতে পারে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-468.png" alt="Original printed question 2026-468 from BdMO 2026">
+  </details>
+</article><article class="q" id="2016-008" data-level="3" data-year="2016">
+  <div class="q-head">
+    <span class="q-num">Q19</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2016</span>
+    <span class="src" title="Regional papers where this question appeared">Set 1 Q8</span>
+    <label class="done"><input type="checkbox" data-id="2016-008"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many nine digit number can be formed by using the digits 1, 2, 3, 4, 5, 6, 7, 8, 9 so that each number has 7 digits in such place where that digit is less than the next digit?<br>Example: In number 2314; 2, 1 are two digits such that each of them is less than the next digit.</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">1, 2, 3, 4, 5, 6, 7, 8, 9 অংকগুলো ব্যবহার করে 9 অংকের এমন কতটি সংখ্যা বানানো যায়, যাতে করে প্রতিটি সংখ্যায় 7 টি এমন অংক থাকবে যারা প্রত্যেকে তাদের পরের অংকটি থেকে ছোট?<br>যেমনঃ 2314 সংখ্যাটিতে 2, 1 এমন দুটি অংক যারা প্রত্যেকে তাদের পরের অংক থেকে ছোট।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2016-008.png" alt="Original printed question 2016-008 from BdMO 2016">
+  </details>
+</article><article class="q" id="2017-055" data-level="3" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q20</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Dhaka Q10</span>
+    <label class="done"><input type="checkbox" data-id="2017-055"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A = {1, 2, 3, ... ..., 2016, 2017, 2018}. S is a set whose elements are the subsets of A such that one element of S cannot be a subset of another element. Let, S has maximum possible number of elements. In this case, what is the number of elements of S?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">A = {1, 2, 3, ... ..., 2016, 2017, 2018}। S, A এর উপসেট নিয়ে গঠিত এমন একটি সেট যাতে করে S এর কোন সদস্য অপর কোন সদস্যের উপসেট না হয়। সর্বোচ্চ সংখ্যক সদস্য বিশিষ্ট S এর সদস্য সংখ্যা কত হবে ?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-055.png" alt="Original printed question 2017-055 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-064" data-level="3" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q21</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Barishal Q9</span>
+    <label class="done"><input type="checkbox" data-id="2017-064"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">You have 4 different colors. You have to color the cube such a way that no two adjacent sides have same color map. In how many way you can color the cube?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">তোমার কাছে 4টা রং আছে, যেগুলো দিয়ে তোমাকে এমনভাবে ঘনকটার পৃষ্ঠগুলো রং করতে হবে যেন পাশাপাশি দুটো পৃষ্ঠে একই রং না থাকে।কতভাবে রং করা সম্ভব?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2017-064.png" alt="Original printed question 2017-064 from BdMO 2017">
+  </details>
+</article><article class="q" id="2017-105" data-level="3" data-year="2017">
+  <div class="q-head">
+    <span class="q-num">Q22</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2017</span>
+    <span class="src" title="Regional papers where this question appeared">Faridpur Q9, Khulna Q9</span>
+    <label class="done"><input type="checkbox" data-id="2017-105"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The numbers 1 to 8 are written on seven balls. Miyad took five balls from there such that if he multiplies the numbers of the balls and than say it to Mursalin, then Mursalin can’t say the number of the balls surely. In how many ways Miyad can do this?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">সাতটি বলে 1 থেকে 8 পর্যন্ত সংখ্যাগুলো লেখা। মিয়াদ এমনভাবে সেখান থেকে পাঁচটি বল নিল, যাতে বলগুলোতে লেখা সংখ্যাগুলোর গুণফল মুরসালিনকে জানালে মুরসালিন বলগুলোর নাম্বার নিশ্চিতভাবে বলতে পারে না। মিয়াদ কতভাবে এ কাজটি করতে পারে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2017-105.png" alt="Original printed question 2017-105 from BdMO 2017">
+  </details>
+</article><article class="q" id="2021-242" data-level="3" data-year="2021">
+  <div class="q-head">
+    <span class="q-num">Q23</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2021</span>
+    <span class="src" title="Regional papers where this question appeared">Online round Q8</span>
+    <label class="done"><input type="checkbox" data-id="2021-242"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Let S = {1, 2, 3, ···, 12}. How many functions f : S → S are there such that f(f(x)) = x and f(x) − x is not divisible by 3? (6 points)</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">মনে করো, S = {1, 2, 3, ···, 12}। কতগুলো ফাংশন f : S → S আছে যেন f(f(x)) = x হয় আর f(x) − x, 3 দিয়ে বিভাজ্য না হয়? (6 পয়েন্ট)</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2021-242.png" alt="Original printed question 2021-242 from BdMO 2021">
+  </details>
+</article><article class="q" id="2023-289" data-level="3" data-year="2023">
+  <div class="q-head">
+    <span class="q-num">Q24</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2023</span>
+    <span class="src" title="Regional papers where this question appeared">Paper 7 Q7</span>
+    <label class="done"><input type="checkbox" data-id="2023-289"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">8 giants of height 5, 6, 7, 8, 9, 10, 11 and 12 meters respectively, have decided to stand by making a circle. They want to stand in such a way that there stand 2 shorter giants on both sides of a comparatively taller giant, and there stand 2 taller giants on both sides of a comparatively shorter giant. In how many ways can they stand?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">5, 6, 7, 8, 9, 10, 11, 12 মিটার উচ্চতার 8 টি দৈত্য একটি বৃত্ত বানিয়ে দাঁড়ানোর সিদ্ধান্ত নিলো। তারা এমনভাবে দাঁড়াতে চায় যেন একটি লম্বা দৈত্যের উভয়পাশে তুলনামূলকভাবে খাটো 2 জন দৈত্য দাঁড়ায়, এবং একটি খাটো দৈত্যের উভয়পাশে তুলনামূলকভাবে লম্বা 2 জন দৈত্য দাঁড়ায়। তারা মোট কতভাবে দাঁড়াতে পারে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2023-289.png" alt="Original printed question 2023-289 from BdMO 2023">
+  </details>
+</article><article class="q" id="2024-361" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q25</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Bogura Q8, Feni Q8, Rajshahi Q8</span>
+    <label class="done"><input type="checkbox" data-id="2024-361"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">How many ordered tuples (a, b, c, d) exist such that 5|(ad − bc + 2024), where a, b, c, d ∈ {0, 1, 2, 3...24} ?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">কতগুলো ক্রমিক টাপল (a, b, c, d) পাওয়া সম্ভব যেন 5|(ad − bc + 2024), যেখানে a, b, c, d ∈ {0, 1, 2, 3...24}?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-361.png" alt="Original printed question 2024-361 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-408" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q26</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Jashore Q7, Narsingdi Q7</span>
+    <label class="done"><input type="checkbox" data-id="2024-408"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">A non-linear 16 episodes web-series named &quot;Dream&quot; has been released which anyone can watch starting from second episode, ending with last episode and the other episodes can be seen in any order. But the condition is all prime number episodes have to watch together and all even number episodes have to watch together (One can watch any episode after 2). If the total ways of watching this series is (a!)³ × b, then what is the minimum value of a + b, where a and b are integers?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">&quot;Dream&quot; নামে 16 পর্বের একটি মজাদার নন-লিনিয়ার ওয়েব সিরিজ বের হয়েছে যেটি দেখার নিয়ম হলো দ্বিতীয় পর্ব দিয়ে শুরু করে বাকি পর্বগুলো যেকোনো অর্ডার/সিরিয়ালে দেখে শেষ পর্বটি দেখতে হয়। কিন্তু শর্ত হলো মৌলিক সাংখ্যিক পর্বগুলো সব একসাথে দেখতে হবে এবং জোড় সাংখ্যিক পর্বগুলো সব একসাথে দেখতে হবে (2 এর পরে যেকোনো পর্ব দেখা যাবে) । এইভাবে যতভাবে সিরিজটি দেখা সম্ভব সেটিকে (a!)³ × b আকারে লেখা গেলে a + b এর সর্বনিম্ন সম্ভাব্য মান কত, যেখানে a ও b পূর্ণসংখ্যা?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2024-408.png" alt="Original printed question 2024-408 from BdMO 2024">
+  </details>
+</article><article class="q" id="2024-437" data-level="3" data-year="2024">
+  <div class="q-head">
+    <span class="q-num">Q27</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2024</span>
+    <span class="src" title="Regional papers where this question appeared">Sylhet Q4</span>
+    <label class="done"><input type="checkbox" data-id="2024-437"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">Mahtab and Shuvo want to play the 3 × 3 ordered “Tic-Tac-Toe”, where the cells are numbered. Mahtab won the toss and decided to start the game with a cross. In this case, how many total permutations are possible in the 3 × 3 grid where Mahtab can win with 3 or 4 crosses?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">মাহতাব ও শুভ 3 × 3 ক্রমের “Tic-Tac-Toe” খেলতে চায়, যেখানে ঘরগুলো নাম্বারিং করা। টসে জিতে মাহতাব ক্রসের মাধ্যমে খেলা শুরু করার সিদ্ধান্ত নিলো। এক্ষেত্রে 3 × 3 গ্রিডটিতে মোট কয়টি বিন্যাস থাকা সম্ভব যেখানে মাহতাব 3 টি বা 4 টি ক্রস দিয়ে জিততে পারবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig" open><summary>Figure / original question</summary>
+    <img loading="lazy" src="img/2024-437.png" alt="Original printed question 2024-437 from BdMO 2024">
+  </details>
+</article><article class="q" id="2026-473" data-level="3" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q28</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Khulna &amp; Sirajganj Q8</span>
+    <label class="done"><input type="checkbox" data-id="2026-473"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">We form words using only the letters A, B, C, and D. It is assumed that in any word the letter D cannot be placed adjacent to A, and the letter B cannot immediately follow C. Under these conditions, how many 7-letter words can be formed?</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">আমরা শুধুমাত্র A, B, C, D বর্ণ ব্যবহার করে শব্দ গঠন করি। ধরা হলো যে কোনো শব্দে A–এর পাশে D বসতে পারবে না এবং C–এর পরে B বসতে পারবে না। তাহলে এই শর্তগুলো মেনে মোট কতটি 7-অক্ষরের শব্দ গঠন করা যাবে?</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-473.png" alt="Original printed question 2026-473 from BdMO 2026">
+  </details>
+</article><article class="q" id="2026-496" data-level="3" data-year="2026">
+  <div class="q-head">
+    <span class="q-num">Q29</span>
+    <span class="badge lv3">Hard · কঠিন</span>
+    <span class="badge year">BdMO 2026</span>
+    <span class="src" title="Regional papers where this question appeared">Kushtia, Rajshahi &amp; Rangpur Q6</span>
+    <label class="done"><input type="checkbox" data-id="2026-496"> Solved</label>
+  </div>
+  <div class="q-body">
+    <div class="lang"><div class="lang-tag">English</div><p class="en">The number of ways in which the set of integers {1, 2, . . . , 2026} can be partitioned into three nonempty sets so that none of these sets contains two consecutive integers can be expressed as aᵇ + c where a is a prime number. Find the value of (ab + c).</p></div>
+    <div class="lang bn-box"><div class="lang-tag">বাংলা</div><p class="bn">{1, 2, . . . , 2026} এই পূর্ণসংখ্যার সেটটিকে কতভাবে তিনটি অশূন্য সেটে বিভক্ত করা যায় যাতে কোনো সেটেই দুটি ক্রমিক পূর্ণসংখ্যা না থাকে? যদি এই উপায়ের সংখ্যাকে aᵇ + c আকারে প্রকাশ করা যায় (যেখানে a একটি মৌলিক সংখ্যা), তবে (ab + c)-এর মান নির্ণয় করো।</p></div>
+    
+  </div>
+  <div class="q-actions">
+    <button class="btn copy" data-copy="both">Copy question (English + বাংলা)</button>
+    <button class="btn ghost copy" data-copy="en">Copy English</button>
+    <button class="btn ghost copy" data-copy="bn">বাংলা কপি</button>
+  </div>
+  <details class="orig"><summary>Original question (image)</summary>
+    <img loading="lazy" src="img/2026-496.png" alt="Original printed question 2026-496 from BdMO 2026">
+  </details>
+</article>
+</div>
+<p class="empty" hidden>No questions match this filter.</p>
+<div class="nav-row"><a class="nav-btn" href="integer-equations.html">❮ Previous</a><a class="nav-btn" href="logic-games-pigeonhole.html">Next ❯</a></div>
+<footer class="footer">Questions © Bangladesh Mathematical Olympiad Committee. Text transcribed from the published regional papers; check the original image if anything looks wrong.</footer>
+</main>
+</div>
+<div class="toast" id="toast">Copied</div>
+<script src="assets/app.js"></script>
+</body>
+</html>
